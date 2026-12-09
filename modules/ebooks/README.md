@@ -72,7 +72,7 @@
 | 62 | [白银时代 (王小波全集)(AZW3)](https://pan.fullday.cn/r/azw3-431f9438/) | AZW3 · 1 文件 · 1.00 MB | [官网](https://pan.fullday.cn/r/azw3-431f9438/) | [夸克网盘](https://pan.quark.cn/s/e4349ae78450) |
 | 63 | [紫金陈“推理之王”系列(共3册)无证之罪、坏小孩、长夜难明](https://pan.fullday.cn/r/3-17972a8e/) | PDF · 2 文件 · 2.95 MB | [官网](https://pan.fullday.cn/r/3-17972a8e/) | [夸克网盘](https://pan.quark.cn/s/2285e8a824c4) |
 | 64 | [紫金陈作品合集(共15部)(EPUB)](https://pan.fullday.cn/r/15-epub-b2f10d8e/) | EPUB · 1 文件 · 9.19 MB | [官网](https://pan.fullday.cn/r/15-epub-b2f10d8e/) | [夸克网盘](https://pan.quark.cn/s/3232f73f2e15) |
-| 65 | [马伯庸全新作品集](https://pan.fullday.cn/r/res-ae2f9012/) | ZIP · 2 文件 · 11.3 MB | [官网](https://pan.fullday.cn/r/res-ae2f9012/) | [夸克网盘](https://pan.quark.cn/s/98734d33043c) |
+| 65 | [马伯庸全新作品集](../../items/ebooks/%E9%A9%AC%E4%BC%AF%E5%BA%B8%E5%85%A8%E6%96%B0%E4%BD%9C%E5%93%81%E9%9B%86-zip-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | ZIP · 2 文件 · 11.3 MB | [官网](https://pan.fullday.cn/r/res-ae2f9012/) | [夸克网盘](https://pan.quark.cn/s/98734d33043c) |
 | 66 | [东野圭吾 59本经典合集(EPUB)](https://pan.fullday.cn/r/59-epub-fb34a8fc/) | EPUB · 1 文件 · 18.8 MB | [官网](https://pan.fullday.cn/r/59-epub-fb34a8fc/) | [夸克网盘](https://pan.quark.cn/s/77e1b0619103) |
 | 67 | [村上春树新经典主义系列 合集共9册](https://pan.fullday.cn/r/9-ea59725b/) | PDF · 2 文件 · 20.8 MB | [官网](https://pan.fullday.cn/r/9-ea59725b/) | [夸克网盘](https://pan.quark.cn/s/0f21be2808b7) |
 | 68 | [史铁生文集(纪念版•全5册)](https://pan.fullday.cn/r/5-f70d8019/) | AZW3 · 5 文件 · 26.8 MB | [官网](https://pan.fullday.cn/r/5-f70d8019/) | [夸克网盘](https://pan.quark.cn/s/c9c9e11a03bb) |
@@ -80,7 +80,7 @@
 | 70 | [《文明的冲突与演化》【汗青堂丛书套装六册】](https://pan.fullday.cn/r/res-6beb1afb/) | EPUB · 2 文件 · 31.5 MB | [官网](https://pan.fullday.cn/r/res-6beb1afb/) | [夸克网盘](https://pan.quark.cn/s/5d684646eb0b) |
 | 71 | [《人物传记合集》【共28册】](https://pan.fullday.cn/r/28-aa3c2022/) | EPUB · 2 文件 · 69.0 MB | [官网](https://pan.fullday.cn/r/28-aa3c2022/) | [夸克网盘](https://pan.quark.cn/s/00f527a53de4) |
 | 72 | [《汗青堂系列精选集》(套装共19册)](https://pan.fullday.cn/r/19-22790e56/) | EPUB · 3 文件 · 115 MB | [官网](https://pan.fullday.cn/r/19-22790e56/) | [夸克网盘](https://pan.quark.cn/s/5c8ec28ef5c4) |
-| 73 | [《马伯庸作品合集》【套装23册】](https://pan.fullday.cn/r/23-c4bf95da/) | 7Z · 3 文件 · 167 MB | [官网](https://pan.fullday.cn/r/23-c4bf95da/) | [夸克网盘](https://pan.quark.cn/s/94acb27431b9) |
+| 73 | [《马伯庸作品合集》【套装23册】](../../items/ebooks/%E9%A9%AC%E4%BC%AF%E5%BA%B8%E4%BD%9C%E5%93%81%E5%90%88%E9%9B%86-7z-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | 7Z · 3 文件 · 167 MB | [官网](https://pan.fullday.cn/r/23-c4bf95da/) | [夸克网盘](https://pan.quark.cn/s/94acb27431b9) |
 | 74 | [科幻小说合集(1000多本)](https://pan.fullday.cn/r/1000-6b6aa8ad/) | TXT · 1420 文件 · 4.75 GB | [官网](https://pan.fullday.cn/r/1000-6b6aa8ad/) | [夸克网盘](https://pan.quark.cn/s/98cd3d674a8f) |
 | 75 | [中信出版社图书合集2000册](https://pan.fullday.cn/r/2000-828cc249/) | PDF · 1171 文件 · 8.73 GB | [官网](https://pan.fullday.cn/r/2000-828cc249/) | [夸克网盘](https://pan.quark.cn/s/c7e0f877b9fa) |
 | 76 | [《企鹅经典：小黑书·第二辑》中英双语对照全 10 册精排电子书（EPUB）](https://pan.fullday.cn/r/penguin-little-black-classics-2-epub-44268f7a/) | EPUB · 2 文件 · 5.44 MB | [官网](https://pan.fullday.cn/r/penguin-little-black-classics-2-epub-44268f7a/) | [夸克网盘](https://pan.quark.cn/s/9f8a6e4f712e) |
