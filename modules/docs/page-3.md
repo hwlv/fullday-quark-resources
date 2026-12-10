@@ -2,9 +2,9 @@
 
 [← 返回总导航](../../README.md) · [官网「电子资料」分类](https://pan.fullday.cn/c/docs/) · [全站搜索](https://pan.fullday.cn/search/)
 
-> 行业报告、办公模板、学习笔记与实用文档合集。本模块共 **829** 条索引（当前第 3 / 5 页）。
+> 行业报告、办公模板、学习笔记与实用文档合集。本模块共 **750** 条索引（当前第 3 / 4 页）。
 
-分页：[← 上一页](./page-2.md) · [1](./README.md) · [2](./page-2.md) · **第 3 页** · [4](./page-4.md) · [5](./page-5.md) · [下一页 →](./page-4.md)
+分页：[← 上一页](./page-2.md) · [1](./README.md) · [2](./page-2.md) · **第 3 页** · [4](./page-4.md) · [下一页 →](./page-4.md)
 
 | # | 资源名称 | 规格 | 档案页 | 网盘链接 |
 | ---: | --- | --- | --- | --- |
@@ -209,4 +209,4 @@
 | 599 | [Ethics for A-Level: For AQA Philosophy and OCR Religious Studies](https://pan.fullday.cn/r/ethics-for-a-level-for-aqa-philosoph-3bd198a1/) | 1 文件 | [官网](https://pan.fullday.cn/r/ethics-for-a-level-for-aqa-philosoph-3bd198a1/) | [夸克网盘](https://pan.quark.cn/s/a3c12a27cc8f) |
 | 600 | [Metaethics from a First Person Standpoint: An Introduction to Moral Philosophy](https://pan.fullday.cn/r/metaethics-from-a-first-person-stand-bc3775f9/) | 1 文件 | [官网](https://pan.fullday.cn/r/metaethics-from-a-first-person-stand-bc3775f9/) | [夸克网盘](https://pan.quark.cn/s/e70761e5a930) |
 
-分页：[← 上一页](./page-2.md) · [1](./README.md) · [2](./page-2.md) · **第 3 页** · [4](./page-4.md) · [5](./page-5.md) · [下一页 →](./page-4.md)
+分页：[← 上一页](./page-2.md) · [1](./README.md) · [2](./page-2.md) · **第 3 页** · [4](./page-4.md) · [下一页 →](./page-4.md)

@@ -2,9 +2,9 @@
 
 [← 返回总导航](../../README.md) · [官网「电子资料」分类](https://pan.fullday.cn/c/docs/) · [全站搜索](https://pan.fullday.cn/search/)
 
-> 行业报告、办公模板、学习笔记与实用文档合集。本模块共 **829** 条索引（当前第 1 / 5 页）。
+> 行业报告、办公模板、学习笔记与实用文档合集。本模块共 **750** 条索引（当前第 1 / 4 页）。
 
-分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [5](./page-5.md) · [下一页 →](./page-2.md)
+分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [下一页 →](./page-2.md)
 
 | # | 资源名称 | 规格 | 档案页 | 网盘链接 |
 | ---: | --- | --- | --- | --- |
@@ -12,8 +12,8 @@
 | 2 | [1200 份各行各业实用合同模板大全（2,258 份可编辑 Word 文档）](../../items/docs/1200-%E4%BB%BD%E5%90%84%E8%A1%8C%E5%90%84%E4%B8%9A%E5%AE%9E%E7%94%A8%E5%90%88%E5%90%8C%E6%A8%A1%E6%9D%BF%E5%A4%A7%E5%85%A8-2-258-%E4%BB%BD%E5%8F%AF%E7%BC%96%E8%BE%91-doc-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | DOC · 2258 文件 · 151 MB | [官网](https://pan.fullday.cn/r/1200-practical-business-contract-templates/) | [夸克网盘](https://pan.quark.cn/s/ba07a4561d71) |
 | 3 | [耶鲁大学 + 清华大学《重大断裂事故分析与断裂力学》讲义合集（可编辑 PPT）](https://pan.fullday.cn/r/yale-tsinghua-fracture-mechanics-lectures-ppt/) | XLSX · 8 文件 · 76.7 MB | [官网](https://pan.fullday.cn/r/yale-tsinghua-fracture-mechanics-lectures-ppt/) | [迅雷云盘](https://pan.xunlei.com/s/VP7qyk8AS6l31rUzySfo15igA1)（码:waa3） |
 | 4 | [企业年会盛典、颁奖典礼与年终工作总结 PPT 模板素材大全（881 文件）](../../items/docs/%E4%BC%81%E4%B8%9A%E5%B9%B4%E4%BC%9A%E7%9B%9B%E5%85%B8-%E9%A2%81%E5%A5%96%E5%85%B8%E7%A4%BC%E4%B8%8E%E5%B9%B4%E7%BB%88%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93-PPT-%E6%A8%A1%E6%9D%BF%E7%B4%A0%E6%9D%90%E5%A4%A7%E5%85%A8-881-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | 893 文件 · 17.0 GB | [官网](https://pan.fullday.cn/r/enterprise-annual-gala-ppt-templates-pack/) | [夸克网盘](https://pan.quark.cn/s/60659a6b77b5) |
-| 5 | [500 套职场商务、年终述职与工作总结通用 PPT 模板精品合集](https://pan.fullday.cn/r/500-business-work-summary-ppt-templates/) | 226 文件 · 3.19 GB | [官网](https://pan.fullday.cn/r/500-business-work-summary-ppt-templates/) | [夸克网盘](https://pan.quark.cn/s/15fe937ced11) |
-| 6 | [2026 年终工作总结与企业商务年会开门红汇报 PPT 模板 232 套合集](https://pan.fullday.cn/r/2026-year-end-summary-annual-meeting-ppt-232/) | PPTX · 465 文件 · 3.89 GB | [官网](https://pan.fullday.cn/r/2026-year-end-summary-annual-meeting-ppt-232/) | [夸克网盘](https://pan.quark.cn/s/ab9bb0d8e1ab) |
+| 5 | [500 套职场商务、年终述职与工作总结通用 PPT 模板精品合集](../../items/docs/500-%E5%A5%97%E8%81%8C%E5%9C%BA%E5%95%86%E5%8A%A1-%E5%B9%B4%E7%BB%88%E8%BF%B0%E8%81%8C%E4%B8%8E%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93%E9%80%9A%E7%94%A8-PPT-%E6%A8%A1%E6%9D%BF%E7%B2%BE%E5%93%81%E5%90%88%E9%9B%86-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | 226 文件 · 3.19 GB | [官网](https://pan.fullday.cn/r/500-business-work-summary-ppt-templates/) | [夸克网盘](https://pan.quark.cn/s/15fe937ced11) |
+| 6 | [2026 年终工作总结与企业商务年会开门红汇报 PPT 模板 232 套合集](../../items/docs/2026-%E5%B9%B4%E7%BB%88%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93%E4%B8%8E%E4%BC%81%E4%B8%9A%E5%95%86%E5%8A%A1%E5%B9%B4%E4%BC%9A%E5%BC%80%E9%97%A8%E7%BA%A2%E6%B1%87%E6%8A%A5-PPT-%E6%A8%A1%E6%9D%BF-pptx-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | PPTX · 465 文件 · 3.89 GB | [官网](https://pan.fullday.cn/r/2026-year-end-summary-annual-meeting-ppt-232/) | [夸克网盘](https://pan.quark.cn/s/ab9bb0d8e1ab) |
 | 7 | [商业与职场进阶长文:《怎么才能当上老板和老总?掌控金钱与权力的真相》(PDF)](https://pan.fullday.cn/r/article-leadership-wealth-power-truth/) | PDF · 2 文件 · 1.16 MB | [官网](https://pan.fullday.cn/r/article-leadership-wealth-power-truth/) | [迅雷云盘](https://pan.xunlei.com/s/VP7oZtFDWPkc2cVCIHdLy1-CA1)（码:6btu） |
 | 8 | [社会认知精选长文:《真正的坏人都是西装革履的》](https://pan.fullday.cn/r/article-social-cognition-insight/) | PDF · 3 文件 · 368 KB | [官网](https://pan.fullday.cn/r/article-social-cognition-insight/) | [夸克网盘](https://pan.quark.cn/s/d4085c34a9c6) |
 | 9 | [深度精选文章:《搬家,真的能给孩子“改命”吗》](https://pan.fullday.cn/r/article-moving-house-child-education/) | PDF · 3 文件 · 378 KB | [官网](https://pan.fullday.cn/r/article-moving-house-child-education/) | [夸克网盘](https://pan.quark.cn/s/00974e6b28e5) |
@@ -209,4 +209,4 @@
 | 199 | [小顾聊绘画(EPUB)](https://pan.fullday.cn/r/epub-b1fbb30d/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-b1fbb30d/) | [夸克网盘](https://pan.quark.cn/s/7f8f6ccb03c0) |
 | 200 | [顶尖课课练(PDF)](https://pan.fullday.cn/r/pdf-844718bc/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-844718bc/) | [夸克网盘](https://pan.quark.cn/s/eb357d48490f) |
 
-分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [5](./page-5.md) · [下一页 →](./page-2.md)
+分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [下一页 →](./page-2.md)

@@ -2,9 +2,9 @@
 
 [← 返回总导航](../../README.md) · [官网「外语学习」分类](https://pan.fullday.cn/c/languages/) · [全站搜索](https://pan.fullday.cn/search/) · [天天外语](https://pan-lang.fullday.cn/)
 
-> 英语四六级、考研英语、雅思托福、词典与小语种学习资料。本模块共 **1241** 条索引（当前第 1 / 7 页）。
+> 英语四六级、考研英语、雅思托福、词典与小语种学习资料。本模块共 **851** 条索引（当前第 1 / 5 页）。
 
-分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [5](./page-5.md) · [6](./page-6.md) · [7](./page-7.md) · [下一页 →](./page-2.md)
+分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [5](./page-5.md) · [下一页 →](./page-2.md)
 
 | # | 资源名称 | 规格 | 档案页 | 网盘链接 |
 | ---: | --- | --- | --- | --- |
@@ -24,7 +24,7 @@
 | 14 | [2026年英语四六级作文万能模板与名师预测合集（石雷鹏+瑞思拜+刘晓艳+600+高分写作思路）](https://pan.fullday.cn/r/cet-writing-templates-2026/) | DOCX · 237 文件 · 17.8 GB | [官网](https://pan.fullday.cn/r/cet-writing-templates-2026/) | [夸克网盘](https://pan.quark.cn/s/12ed41a09cc2) |
 | 15 | [英语六级（CET-6）历年真题及详细解析合集（2015.6–2026.6 含原版听力音频+答题卡）](https://pan.fullday.cn/r/cet6-past-papers-2015-2026-06/) | PDF · 177 文件 · 2.15 GB | [官网](https://pan.fullday.cn/r/cet6-past-papers-2015-2026-06/) | [夸克网盘](https://pan.quark.cn/s/8e3334ba8eff) |
 | 16 | [英语四级（CET-4）历年真题及详细解析合集（2015.6–2026.6 含原版听力音频+答题卡）](https://pan.fullday.cn/r/cet4-past-papers-2015-2026-06/) | PDF · 172 文件 · 2.08 GB | [官网](https://pan.fullday.cn/r/cet4-past-papers-2015-2026-06/) | [夸克网盘](https://pan.quark.cn/s/ac7036a91c1e) |
-| 17 | [2026年英语四六级（CET-4/6）一站式通关全套大合集（2015-2026.6真题听力+四大专项+作文模板+核心词汇+名师精讲）](https://pan.fullday.cn/r/cet-4-6-all-in-one-2026-pack/) | PDF · 862 文件 · 9.72 GB | [官网](https://pan.fullday.cn/r/cet-4-6-all-in-one-2026-pack/) | [官网解锁](https://pan.fullday.cn/r/cet-4-6-all-in-one-2026-pack/) |
+| 17 | [2026年英语四六级（CET-4/6）一站式通关全套大合集（2015-2026.6真题听力+四大专项+作文模板+核心词汇+名师精讲）](https://pan.fullday.cn/r/cet-4-6-all-in-one-2026-pack/) | PDF · 862 文件 · 9.72 GB | [官网](https://pan.fullday.cn/r/cet-4-6-all-in-one-2026-pack/) | [夸克网盘](https://pan.quark.cn/s/1d035575e47b) |
 | 18 | [2026-2027 雅思全阶段备考精选合集（剑桥雅思1-21 A+G类真题+名师核心课 · 47.9GB）](https://pan.fullday.cn/r/ielts-full-stage-c1-21-bundle-78857f83/) | JPG · 2096 文件 · 47.9 GB | [官网](https://pan.fullday.cn/r/ielts-full-stage-c1-21-bundle-78857f83/) | [夸克网盘](https://pan.quark.cn/s/78857f8320c0) |
 | 19 | [【2027 考研英语】琦妈题源外刊精读班（16 文件 · 3.71 GB）](https://pan.fullday.cn/r/2027-kaoyan-english-qima-foreign-press/) | MP4 · 16 文件 · 3.71 GB | [官网](https://pan.fullday.cn/r/2027-kaoyan-english-qima-foreign-press/) | [夸克网盘](https://pan.quark.cn/s/6a78c90990ac) |
 | 20 | [《100 个句子记完 3500 个高考单词》配套学习资料合集](https://pan.fullday.cn/r/100-sentences-3500-gaokao-english-words/) | EPUB · 3 文件 · 27.5 MB | [官网](https://pan.fullday.cn/r/100-sentences-3500-gaokao-english-words/) | [夸克网盘](https://pan.quark.cn/s/a8286e286ce2) |
@@ -41,7 +41,7 @@
 | 31 | [剑雅1-19真题合集+独家解析+听力原声(高清PDF+音频)](https://pan.fullday.cn/r/1-19-pdf-16b205e4/) | 469 文件 · 3.93 GB | [官网](https://pan.fullday.cn/r/1-19-pdf-16b205e4/) | [夸克网盘](https://pan.quark.cn/s/544e66c6542b) |
 | 32 | [《最好英语合集》【TED-ED 700集】 刷一遍绝对能让你英语口语起飞!](https://pan.fullday.cn/r/ted-ed-700-c0ddd44e/) | MP4 · 248 文件 · 5.32 GB | [官网](https://pan.fullday.cn/r/ted-ed-700-c0ddd44e/) | [夸克网盘](https://pan.quark.cn/s/9a1d68780d9f) |
 | 33 | [最最日语-N1全程班-梦子全套](https://pan.fullday.cn/r/n1-2882f8bf/) | 2202 文件 · 8.53 GB | [官网](https://pan.fullday.cn/r/n1-2882f8bf/) | [夸克网盘](https://pan.quark.cn/s/ab4351900cb8) |
-| 34 | [RAZ分级阅读绘本大全套](https://pan.fullday.cn/r/raz-a0bcf92a/) | PDF · 3130 文件 · 83.0 GB | [官网](https://pan.fullday.cn/r/raz-a0bcf92a/) | [官网解锁](https://pan.fullday.cn/r/raz-a0bcf92a/) |
+| 34 | [RAZ分级阅读绘本大全套](https://pan.fullday.cn/r/raz-a0bcf92a/) | PDF · 3130 文件 · 83.0 GB | [官网](https://pan.fullday.cn/r/raz-a0bcf92a/) | [夸克网盘](https://pan.quark.cn/s/6a4e59e39cc3) |
 | 35 | [零基础韩语自学系统视频教程合集（韩语发音入门 + 观光韩国语 · 130 文件）](https://pan.fullday.cn/r/korean-language-beginner-video-pack-b5042002/) | 6 文件 · 2.43 GB | [官网](https://pan.fullday.cn/r/korean-language-beginner-video-pack-b5042002/) | [夸克网盘](https://pan.quark.cn/s/ec0847464cf1) |
 | 36 | [日语能力考 JLPT N1 历年真题、详尽解析与听力原文完整备考资料包](https://pan.fullday.cn/r/jlpt-n1-past-exams-listening-pack-9b7bf4c6/) | 5 文件 · 1.90 GB | [官网](https://pan.fullday.cn/r/jlpt-n1-past-exams-listening-pack-9b7bf4c6/) | [夸克网盘](https://pan.quark.cn/s/2cca8b969b8a) |
 | 37 | [《新版标准日本语》初级下册讲练结合高清系统视频教程（词汇 + 语法 + 课文）](https://pan.fullday.cn/r/standard-japanese-elementary-2-video-70a8f8f2/) | MP4 · 77 文件 · 23.4 GB | [官网](https://pan.fullday.cn/r/standard-japanese-elementary-2-video-70a8f8f2/) | [夸克网盘](https://pan.quark.cn/s/a7831be31408) |
@@ -65,8 +65,8 @@
 | 55 | [1980–2025 历年考研英语真题与解析完整归档合集](https://pan.fullday.cn/r/kaoyan-english-1980-2025-726d91c0/) | PDF · 316 文件 · 10.2 GB | [官网](https://pan.fullday.cn/r/kaoyan-english-1980-2025-726d91c0/) | [夸克网盘](https://pan.quark.cn/s/726d91c0b994) |
 | 56 | [《走遍德国》欧标 B2 进阶教学课件与语法资料](https://pan.fullday.cn/r/passwort-deutsch-b2-course-218c4782/) | TXT · 443 文件 · 18.0 GB | [官网](https://pan.fullday.cn/r/passwort-deutsch-b2-course-218c4782/) | [夸克网盘](https://pan.quark.cn/s/218c47820ecd) |
 | 57 | [《走遍德国》欧标 B1 系统教学课件与课程资料](https://pan.fullday.cn/r/passwort-deutsch-b1-course-88a0e594/) | TXT · 66 文件 · 5.56 GB | [官网](https://pan.fullday.cn/r/passwort-deutsch-b1-course-88a0e594/) | [夸克网盘](https://pan.quark.cn/s/88a0e5941cba) |
-| 58 | [《你好！法语》欧标原版法语教材与配套资料（PDF）](https://pan.fullday.cn/r/bonjour-french-textbook-pdf-c9c91e72/) | TXT · 9 文件 · 623 MB | [官网](https://pan.fullday.cn/r/bonjour-french-textbook-pdf-c9c91e72/) | [夸克网盘](https://pan.quark.cn/s/c9c91e7289d1) |
-| 59 | [《延世韩国语》1–6 册高清电子课本套装（共六册）](https://pan.fullday.cn/r/yonsei-korean-textbooks-6-6cd56217/) | DOCX · 8 文件 · 1.07 GB | [官网](https://pan.fullday.cn/r/yonsei-korean-textbooks-6-6cd56217/) | [官网解锁](https://pan.fullday.cn/r/yonsei-korean-textbooks-6-6cd56217/) |
+| 58 | [《你好！法语》欧标原版法语教材与配套资料（PDF）](../../items/languages/%E4%BD%A0%E5%A5%BD-%E6%B3%95%E8%AF%AD-txt-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | TXT · 9 文件 · 623 MB | [官网](https://pan.fullday.cn/r/bonjour-french-textbook-pdf-c9c91e72/) | [夸克网盘](https://pan.quark.cn/s/c9c91e7289d1) |
+| 59 | [《延世韩国语》1–6 册高清电子课本套装（共六册）](../../items/languages/%E5%BB%B6%E4%B8%96%E9%9F%A9%E5%9B%BD%E8%AF%AD-docx-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | DOCX · 8 文件 · 1.07 GB | [官网](https://pan.fullday.cn/r/yonsei-korean-textbooks-6-6cd56217/) | [夸克网盘](https://pan.quark.cn/s/6cd562173b5c) |
 | 60 | [褚进《新标准日本语》中级下册讲练结合 76 讲课程](https://pan.fullday.cn/r/standard-japanese-mid-2-76-2967ee1b/) | MP4 · 97 文件 · 2.99 GB | [官网](https://pan.fullday.cn/r/standard-japanese-mid-2-76-2967ee1b/) | [夸克网盘](https://pan.quark.cn/s/2967ee1bfa81) |
 | 61 | [《新标准日本语》初级上册讲练结合系统视频课程](https://pan.fullday.cn/r/standard-japanese-basic-1-dfdf7ce5/) | MP4 · 121 文件 · 6.81 GB | [官网](https://pan.fullday.cn/r/standard-japanese-basic-1-dfdf7ce5/) | [夸克网盘](https://pan.quark.cn/s/dfdf7ce5660c) |
 | 62 | [《经济学人·商论》科技新知系列双语合辑全九册(PDF+MOBI)](https://pan.fullday.cn/r/pdf-mobi-afdc1349/) | TXT · 4 文件 · 34.8 MB | [官网](https://pan.fullday.cn/r/pdf-mobi-afdc1349/) | [夸克网盘](https://pan.quark.cn/s/890d9c8b6631) |
@@ -175,38 +175,38 @@
 | 165 | [100句记完7000个雅思词汇](https://pan.fullday.cn/r/100-7000-770b6079/) | DOCX · 1 文件 · 60.7 KB | [官网](https://pan.fullday.cn/r/100-7000-770b6079/) | [夸克网盘](https://pan.quark.cn/s/f753a26da552) |
 | 166 | [100个句子记完7000个雅思单词](https://pan.fullday.cn/r/100-7000-210e1b88/) | PDF · 1 文件 · 79.3 MB | [官网](https://pan.fullday.cn/r/100-7000-210e1b88/) | [夸克网盘](https://pan.quark.cn/s/6ad8d19b26d6) |
 | 167 | [20个单词走天下-王建南 著](https://pan.fullday.cn/r/20-9a808e4d/) | EPUB · 1 文件 · 2.49 MB | [官网](https://pan.fullday.cn/r/20-9a808e4d/) | [夸克网盘](https://pan.quark.cn/s/ff6e972f87dc) |
-| 168 | [China Daily-2020-09-28(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-28-pdf-9ffe49ef/) | PDF · 1 文件 · 8.95 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-28-pdf-9ffe49ef/) | [夸克网盘](https://pan.quark.cn/s/f57483aecc0e) |
-| 169 | [China Daily-2020-09-26&27(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-26-27-pdf-8d524412/) | PDF · 1 文件 · 23.0 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-26-27-pdf-8d524412/) | [夸克网盘](https://pan.quark.cn/s/c4df5f9ac914) |
-| 170 | [China Daily-2020-09-25(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-25-pdf-517316df/) | PDF · 1 文件 · 6.98 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-25-pdf-517316df/) | [夸克网盘](https://pan.quark.cn/s/b91268126516) |
-| 171 | [China Daily-2020-09-24(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-24-pdf-259dd70e/) | PDF · 1 文件 · 10.7 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-24-pdf-259dd70e/) | [夸克网盘](https://pan.quark.cn/s/2225370bf139) |
-| 172 | [China Daily-2020-09-23(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-23-pdf-c0d36563/) | PDF · 1 文件 · 8.64 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-23-pdf-c0d36563/) | [夸克网盘](https://pan.quark.cn/s/69bd47712822) |
-| 173 | [China Daily-2020-09-22(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-22-pdf-aa337cb9/) | PDF · 1 文件 · 4.89 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-22-pdf-aa337cb9/) | [夸克网盘](https://pan.quark.cn/s/a565a8afaa11) |
-| 174 | [China Daily-2020-09-19&20(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-19-20-pdf-3a29960c/) | PDF · 1 文件 · 3.91 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-19-20-pdf-3a29960c/) | [夸克网盘](https://pan.quark.cn/s/a238d91aac3c) |
-| 175 | [China Daily-2020-09-21(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-21-pdf-cfa17d04/) | PDF · 1 文件 · 8.01 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-21-pdf-cfa17d04/) | [夸克网盘](https://pan.quark.cn/s/0aaace19d3f6) |
-| 176 | [China Daily-2020-09-18(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-18-pdf-9854c314/) | PDF · 1 文件 · 6.71 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-18-pdf-9854c314/) | [夸克网盘](https://pan.quark.cn/s/ad703b7e9f2b) |
-| 177 | [China Daily-2020-09-17(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-17-pdf-63a781eb/) | PDF · 1 文件 · 5.65 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-17-pdf-63a781eb/) | [夸克网盘](https://pan.quark.cn/s/e310893fa54e) |
-| 178 | [China Daily-2020-09-16(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-16-pdf-f6b1b5fc/) | PDF · 1 文件 · 8.42 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-16-pdf-f6b1b5fc/) | [夸克网盘](https://pan.quark.cn/s/197f2e9f2339) |
-| 179 | [China Daily-2020-09-09(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-09-pdf-45442ca5/) | PDF · 1 文件 · 5.54 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-09-pdf-45442ca5/) | [夸克网盘](https://pan.quark.cn/s/92477153508d) |
-| 180 | [China Daily-2020-09-14(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-14-pdf-535f78c1/) | PDF · 1 文件 · 8.14 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-14-pdf-535f78c1/) | [夸克网盘](https://pan.quark.cn/s/94e1d3494f13) |
-| 181 | [China Daily-2020-09-15(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-15-pdf-23fa2d83/) | PDF · 1 文件 · 6.73 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-15-pdf-23fa2d83/) | [夸克网盘](https://pan.quark.cn/s/de24127f1d1c) |
-| 182 | [China Daily-2020-09-10(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-10-pdf-22feffd3/) | PDF · 1 文件 · 5.43 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-10-pdf-22feffd3/) | [夸克网盘](https://pan.quark.cn/s/0fc84d8da1cb) |
-| 183 | [China Daily-2020-09-12&13(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-12-13-pdf-2e815a02/) | PDF · 1 文件 · 3.85 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-12-13-pdf-2e815a02/) | [夸克网盘](https://pan.quark.cn/s/3037cb46d5b7) |
-| 184 | [China Daily-2020-09-11(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-11-pdf-cb535ac2/) | PDF · 1 文件 · 6.98 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-11-pdf-cb535ac2/) | [夸克网盘](https://pan.quark.cn/s/8aebbc986f5c) |
-| 185 | [China Daily-2020-09-07(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-07-pdf-ff7c4faf/) | PDF · 1 文件 · 7.25 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-07-pdf-ff7c4faf/) | [夸克网盘](https://pan.quark.cn/s/7f2791b4d84d) |
-| 186 | [China Daily-2020-09-05&06(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-05-06-pdf-e505685d/) | PDF · 1 文件 · 20.4 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-05-06-pdf-e505685d/) | [夸克网盘](https://pan.quark.cn/s/5cfbe68b9f41) |
-| 187 | [China Daily-2020-09-08(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-08-pdf-3bf2ba0f/) | PDF · 1 文件 · 6.64 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-08-pdf-3bf2ba0f/) | [夸克网盘](https://pan.quark.cn/s/fcf3847d9778) |
-| 188 | [China Daily-2020-09-04(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-04-pdf-9f1d8dd6/) | PDF · 1 文件 · 6.65 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-04-pdf-9f1d8dd6/) | [夸克网盘](https://pan.quark.cn/s/53dcfa06fdd7) |
-| 189 | [China Daily-2020-09-02(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-02-pdf-6d4b4a6c/) | PDF · 1 文件 · 4.74 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-02-pdf-6d4b4a6c/) | [夸克网盘](https://pan.quark.cn/s/f0d1fd6fb9d4) |
-| 190 | [China Daily-2020-09-01(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-01-pdf-9fc6d64d/) | PDF · 1 文件 · 6.63 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-01-pdf-9fc6d64d/) | [夸克网盘](https://pan.quark.cn/s/b549851d9ae9) |
-| 191 | [China Daily-2020-09-03(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-03-pdf-654e0193/) | PDF · 1 文件 · 6.06 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-03-pdf-654e0193/) | [夸克网盘](https://pan.quark.cn/s/9ccd7d0ef8aa) |
-| 192 | [China Daily-2020-08-31(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-08-31-pdf-a6d65004/) | PDF · 1 文件 · 5.96 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-08-31-pdf-a6d65004/) | [夸克网盘](https://pan.quark.cn/s/0d49539aa53a) |
-| 193 | [China Daily-2020-08-29&30(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-08-29-30-pdf-db32fa2e/) | PDF · 1 文件 · 3.88 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-08-29-30-pdf-db32fa2e/) | [夸克网盘](https://pan.quark.cn/s/3f72ca9beb4b) |
-| 194 | [China Daily-2020-08-28(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-08-28-pdf-b8ddd7c0/) | PDF · 1 文件 · 6.54 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-08-28-pdf-b8ddd7c0/) | [夸克网盘](https://pan.quark.cn/s/03c770dbc745) |
-| 195 | [China Daily-2020-08-27(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-08-27-pdf-3866be98/) | PDF · 1 文件 · 5.92 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-08-27-pdf-3866be98/) | [夸克网盘](https://pan.quark.cn/s/8de02b015df4) |
-| 196 | [China Daily-2020-08-26(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-08-26-pdf-98d9fd69/) | PDF · 1 文件 · 6.69 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-08-26-pdf-98d9fd69/) | [夸克网盘](https://pan.quark.cn/s/4bcae8b974fe) |
-| 197 | [China Daily-2020-08-25(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-08-25-pdf-cdb4bb3f/) | PDF · 1 文件 · 7.76 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-08-25-pdf-cdb4bb3f/) | [夸克网盘](https://pan.quark.cn/s/2bded8ee7abb) |
-| 198 | [China Daily-2020-08-22-23(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-08-22-23-pdf-49a73cc8/) | PDF · 1 文件 · 4.34 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-08-22-23-pdf-49a73cc8/) | [夸克网盘](https://pan.quark.cn/s/219c568bcbf9) |
-| 199 | [China Daily-2020-08-24(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-08-24-pdf-b2ed3f50/) | PDF · 1 文件 · 7.61 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-08-24-pdf-b2ed3f50/) | [夸克网盘](https://pan.quark.cn/s/29e04e9fd4c4) |
-| 200 | [China Daily-2020-08-21(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-08-21-pdf-da0dee6d/) | PDF · 1 文件 · 7.10 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-08-21-pdf-da0dee6d/) | [夸克网盘](https://pan.quark.cn/s/27de1b7dc235) |
+| 168 | [China Daily-2020-09-24(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-24-pdf-259dd70e/) | PDF · 1 文件 · 10.7 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-24-pdf-259dd70e/) | [夸克网盘](https://pan.quark.cn/s/2225370bf139) |
+| 169 | [China Daily-2019-12-18(报刊PDF)](https://pan.fullday.cn/r/china-daily-2019-12-18-pdf-48dfa2a1/) | PDF · 1 文件 · 6.95 MB | [官网](https://pan.fullday.cn/r/china-daily-2019-12-18-pdf-48dfa2a1/) | [夸克网盘](https://pan.quark.cn/s/aa120534e5d0) |
+| 170 | [ChinaDaily英语精读·2022·大宗商品价格的持续上涨,将如何影响中国的经济?(上下篇)](https://pan.fullday.cn/r/chinadaily-2022-a85453b0/) | DOCX · 8 文件 | [官网](https://pan.fullday.cn/r/chinadaily-2022-a85453b0/) | [夸克网盘](https://pan.quark.cn/s/29087c23c0d1) |
+| 171 | [ChinaDaily英语精读·2022·0318 理解中国“动态清零”背后的逻辑](https://pan.fullday.cn/r/chinadaily-2022-0318-267e0b97/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/chinadaily-2022-0318-267e0b97/) | [夸克网盘](https://pan.quark.cn/s/41fa696d14aa) |
+| 172 | [ChinaDaily英语精读·2021·1210 沉睡3000多年的美女,背后藏着什么秘密?](https://pan.fullday.cn/r/chinadaily-2021-1210-3000-33ff211d/) | DOCX · 6 文件 | [官网](https://pan.fullday.cn/r/chinadaily-2021-1210-3000-33ff211d/) | [夸克网盘](https://pan.quark.cn/s/d6c07aeff97d) |
+| 173 | [汉语言文学专业知识(DOCX)](https://pan.fullday.cn/r/docx-f8590864/) | DOCX · 1 文件 · 28.4 KB | [官网](https://pan.fullday.cn/r/docx-f8590864/) | [夸克网盘](https://pan.quark.cn/s/291546bf60f4) |
+| 174 | [汉语言文学专业基础知识(TXT)](https://pan.fullday.cn/r/txt-a3bdc279/) | TXT · 1 文件 · 29.1 KB | [官网](https://pan.fullday.cn/r/txt-a3bdc279/) | [夸克网盘](https://pan.quark.cn/s/86f09d1cd5a8) |
+| 175 | [汉语言文学名词解释(TXT)](https://pan.fullday.cn/r/txt-ef23fd4c/) | TXT · 1 文件 · 12.3 KB | [官网](https://pan.fullday.cn/r/txt-ef23fd4c/) | [夸克网盘](https://pan.quark.cn/s/a8c35c09bab1) |
+| 176 | [汉语言文学基本常识(DOC)](https://pan.fullday.cn/r/doc-32e9f5ea/) | DOC · 1 文件 · 33.0 KB | [官网](https://pan.fullday.cn/r/doc-32e9f5ea/) | [夸克网盘](https://pan.quark.cn/s/dee0629a6184) |
+| 177 | [汉语言文学-论文选题(DOC)](https://pan.fullday.cn/r/doc-b9ac64f6/) | DOC · 1 文件 · 318 KB | [官网](https://pan.fullday.cn/r/doc-b9ac64f6/) | [夸克网盘](https://pan.quark.cn/s/96aade6c26a3) |
+| 178 | [中国少数民族语言(PDF)](https://pan.fullday.cn/r/pdf-0354b3de/) | PDF · 1 文件 · 18.1 MB | [官网](https://pan.fullday.cn/r/pdf-0354b3de/) | [夸克网盘](https://pan.quark.cn/s/bbac1e42c6d0) |
+| 179 | [中国京语词典(PDF)](https://pan.fullday.cn/r/pdf-e13a0c95/) | PDF · 1 文件 · 166 MB | [官网](https://pan.fullday.cn/r/pdf-e13a0c95/) | [夸克网盘](https://pan.quark.cn/s/cc6d3982ae82) |
+| 180 | [中国的多种民族文字与文献(魏忠)(PDF)](https://pan.fullday.cn/r/pdf-ac6244d7/) | PDF · 1 文件 · 38.7 MB | [官网](https://pan.fullday.cn/r/pdf-ac6244d7/) | [夸克网盘](https://pan.quark.cn/s/492d6b4b148b) |
+| 181 | [云南规范彝文彝汉词典(PDF)](https://pan.fullday.cn/r/pdf-d43f9c0f/) | PDF · 1 文件 · 230 MB | [官网](https://pan.fullday.cn/r/pdf-d43f9c0f/) | [夸克网盘](https://pan.quark.cn/s/ae9ff19e5001) |
+| 182 | [西夏文汉文字典(PDF)](https://pan.fullday.cn/r/pdf-fec60426/) | PDF · 1 文件 · 173 MB | [官网](https://pan.fullday.cn/r/pdf-fec60426/) | [夸克网盘](https://pan.quark.cn/s/db71511b4df9) |
+| 183 | [新满汉大词典(PDF)](https://pan.fullday.cn/r/pdf-3547927f/) | PDF · 1 文件 · 42.3 MB | [官网](https://pan.fullday.cn/r/pdf-3547927f/) | [夸克网盘](https://pan.quark.cn/s/b25360efa1e0) |
+| 184 | [锡汉教学词典(PDF)](https://pan.fullday.cn/r/pdf-70e6fb17/) | PDF · 1 文件 · 3.08 MB | [官网](https://pan.fullday.cn/r/pdf-70e6fb17/) | [夸克网盘](https://pan.quark.cn/s/6e40861f3a75) |
+| 185 | [水书常用字典(PDF)](https://pan.fullday.cn/r/pdf-d5e2fdc7/) | PDF · 1 文件 · 12.0 MB | [官网](https://pan.fullday.cn/r/pdf-d5e2fdc7/) | [夸克网盘](https://pan.quark.cn/s/844652b7d0a9) |
+| 186 | [女真文辞典(PDF)](https://pan.fullday.cn/r/pdf-90f58ea9/) | PDF · 1 文件 · 7.57 MB | [官网](https://pan.fullday.cn/r/pdf-90f58ea9/) | [夸克网盘](https://pan.quark.cn/s/2d1d3af83202) |
+| 187 | [纳西族象形标音文字字典(PDF)](https://pan.fullday.cn/r/pdf-5a395360/) | PDF · 1 文件 · 21.8 MB | [官网](https://pan.fullday.cn/r/pdf-5a395360/) | [夸克网盘](https://pan.quark.cn/s/4a8888d2f5f6) |
+| 188 | [布依-汉词典(PDF)](https://pan.fullday.cn/r/pdf-adec076d/) | PDF · 1 文件 · 183 MB | [官网](https://pan.fullday.cn/r/pdf-adec076d/) | [夸克网盘](https://pan.quark.cn/s/286e9230a4d8) |
+| 189 | [保安语常用词汉英词典(莫超)(PDF)](https://pan.fullday.cn/r/pdf-4dfae423/) | PDF · 1 文件 · 10.1 MB | [官网](https://pan.fullday.cn/r/pdf-4dfae423/) | [夸克网盘](https://pan.quark.cn/s/1d7b0584ee10) |
+| 190 | [状语通论(PDF)](https://pan.fullday.cn/r/pdf-87705344/) | PDF · 1 文件 · 9.15 MB | [官网](https://pan.fullday.cn/r/pdf-87705344/) | [夸克网盘](https://pan.quark.cn/s/36cbc463b3dc) |
+| 191 | [壮语简志(PDF)](https://pan.fullday.cn/r/pdf-ebfe4599/) | PDF · 1 文件 · 3.16 MB | [官网](https://pan.fullday.cn/r/pdf-ebfe4599/) | [夸克网盘](https://pan.quark.cn/s/0d21ca152c64) |
+| 192 | [壮语方言研究(PDF)](https://pan.fullday.cn/r/pdf-acf0ba4c/) | PDF · 1 文件 · 12.6 MB | [官网](https://pan.fullday.cn/r/pdf-acf0ba4c/) | [夸克网盘](https://pan.quark.cn/s/db6e78752611) |
+| 193 | [壮语900句(PDF)](https://pan.fullday.cn/r/900-pdf-07ccccb5/) | PDF · 1 文件 · 10.2 MB | [官网](https://pan.fullday.cn/r/900-pdf-07ccccb5/) | [夸克网盘](https://pan.quark.cn/s/448813671352) |
+| 194 | [维吾尔语英语简明词典(PDF)](https://pan.fullday.cn/r/pdf-7fcd8049/) | PDF · 1 文件 · 65.3 MB | [官网](https://pan.fullday.cn/r/pdf-7fcd8049/) | [夸克网盘](https://pan.quark.cn/s/abe9429aa374) |
+| 195 | [维吾尔语方言词典(PDF)](https://pan.fullday.cn/r/pdf-38bfcf97/) | PDF · 1 文件 · 4.15 MB | [官网](https://pan.fullday.cn/r/pdf-38bfcf97/) | [夸克网盘](https://pan.quark.cn/s/09553b9f5869) |
+| 196 | [维汉大词典(PDF)](https://pan.fullday.cn/r/pdf-465f68fe/) | PDF · 1 文件 · 98.6 MB | [官网](https://pan.fullday.cn/r/pdf-465f68fe/) | [夸克网盘](https://pan.quark.cn/s/f5fdbfc9dd3a) |
+| 197 | [突厥语大词典 第3卷(PDF)](https://pan.fullday.cn/r/3-pdf-97b274f4/) | PDF · 1 文件 · 8.69 MB | [官网](https://pan.fullday.cn/r/3-pdf-97b274f4/) | [夸克网盘](https://pan.quark.cn/s/2f181ce21920) |
+| 198 | [突厥语大词典 第2卷(PDF)](https://pan.fullday.cn/r/2-pdf-e150eb43/) | PDF · 1 文件 · 8.32 MB | [官网](https://pan.fullday.cn/r/2-pdf-e150eb43/) | [夸克网盘](https://pan.quark.cn/s/ae0694d38190) |
+| 199 | [突厥语大词典 第1卷(PDF)](https://pan.fullday.cn/r/1-pdf-bd296f67/) | PDF · 1 文件 · 10.9 MB | [官网](https://pan.fullday.cn/r/1-pdf-bd296f67/) | [夸克网盘](https://pan.quark.cn/s/43d4cfdb3c7e) |
+| 200 | [土家语汉语词典(PDF)](https://pan.fullday.cn/r/pdf-e5c08ac7/) | PDF · 1 文件 · 9.80 MB | [官网](https://pan.fullday.cn/r/pdf-e5c08ac7/) | [夸克网盘](https://pan.quark.cn/s/bbe812838769) |
 
-分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [5](./page-5.md) · [6](./page-6.md) · [7](./page-7.md) · [下一页 →](./page-2.md)
+分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [5](./page-5.md) · [下一页 →](./page-2.md)

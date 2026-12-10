@@ -6,7 +6,7 @@
 
 | # | 资源名称 | 规格 | 档案页 | 网盘链接 |
 | ---: | --- | --- | --- | --- |
-| 1 | [情侣升温互动桌游合集（情侣飞行棋/CoupleGame/网页版+安卓多版本）](https://pan.fullday.cn/r/couplegame-f27c6eba/) | APK · 11 文件 · 205 MB | [官网](https://pan.fullday.cn/r/couplegame-f27c6eba/) | [夸克网盘](https://pan.quark.cn/s/927b9798c0b7) |
+| 1 | [情侣升温互动桌游合集（情侣飞行棋/CoupleGame/网页版+安卓多版本）](../../items/games-party/%E6%83%85%E4%BE%A3%E5%8D%87%E6%B8%A9%E4%BA%92%E5%8A%A8%E6%A1%8C%E6%B8%B8%E5%90%88%E9%9B%86-%E6%83%85%E4%BE%A3%E9%A3%9E%E8%A1%8C%E6%A3%8B-CoupleGame-apk-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | APK · 11 文件 · 205 MB | [官网](https://pan.fullday.cn/r/couplegame-f27c6eba/) | [夸克网盘](https://pan.quark.cn/s/927b9798c0b7) |
 | 2 | [《潜水员戴夫》Dave the Diver v1.0.4.1637 豪华中文版（含一番的休日全DLC+修改器）](https://pan.fullday.cn/r/dave-the-diver-v1-0-4-1637-dlc-4dfe5ec2/) | EXE · 3 文件 · 2.97 GB | [官网](https://pan.fullday.cn/r/dave-the-diver-v1-0-4-1637-dlc-4dfe5ec2/) | [夸克网盘](https://pan.quark.cn/s/11ae257af7ec) |
 | 3 | [剧本杀剧本资源合集](https://pan.fullday.cn/r/res-3554259b/) | TXT · 4 文件 · 42.2 GB | [官网](https://pan.fullday.cn/r/res-3554259b/) | [夸克网盘](https://pan.quark.cn/s/acd8d7e2210b) |
 | 4 | [GTA6《侠盗猎车手6》Grand Theft Auto VI v1.0.21 免安装中文版（含 1.31 VIctory 补丁）](../../items/games-party/%E4%BE%A0%E7%9B%97%E7%8C%8E%E8%BD%A6%E6%89%8B6-rar-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | RAR · 52 文件 · 195 GB | [官网](https://pan.fullday.cn/r/gta6-v1-0-21-cn-victory-131-95da0d51/) | [夸克网盘](https://pan.quark.cn/s/95da0d514636) |

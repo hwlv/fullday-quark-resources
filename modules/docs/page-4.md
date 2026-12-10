@@ -2,9 +2,9 @@
 
 [← 返回总导航](../../README.md) · [官网「电子资料」分类](https://pan.fullday.cn/c/docs/) · [全站搜索](https://pan.fullday.cn/search/)
 
-> 行业报告、办公模板、学习笔记与实用文档合集。本模块共 **829** 条索引（当前第 4 / 5 页）。
+> 行业报告、办公模板、学习笔记与实用文档合集。本模块共 **750** 条索引（当前第 4 / 4 页）。
 
-分页：[← 上一页](./page-3.md) · [1](./README.md) · [2](./page-2.md) · [3](./page-3.md) · **第 4 页** · [5](./page-5.md) · [下一页 →](./page-5.md)
+分页：[← 上一页](./page-3.md) · [1](./README.md) · [2](./page-2.md) · [3](./page-3.md) · **第 4 页**
 
 | # | 资源名称 | 规格 | 档案页 | 网盘链接 |
 | ---: | --- | --- | --- | --- |
@@ -146,67 +146,17 @@
 | 736 | [anki-PC端快捷键--花花整理(APKG)](https://pan.fullday.cn/r/anki-pc-apkg-6f244f50/) | APKG · 1 文件 · 11.9 KB | [官网](https://pan.fullday.cn/r/anki-pc-apkg-6f244f50/) | [夸克网盘](https://pan.quark.cn/s/cc7d07da5abd) |
 | 737 | [TEF(APKG)](https://pan.fullday.cn/r/tef-apkg-64424f4e/) | APKG · 1 文件 · 1.30 MB | [官网](https://pan.fullday.cn/r/tef-apkg-64424f4e/) | [夸克网盘](https://pan.quark.cn/s/11d7fba657f5) |
 | 738 | [暖色系可爱MBE演示模板(22页)](https://pan.fullday.cn/r/mbe-22-fdb65236/) | PPTX · 3 文件 · 938 KB | [官网](https://pan.fullday.cn/r/mbe-22-fdb65236/) | [夸克网盘](https://pan.quark.cn/s/957ae8fa24c5) |
-| 739 | [简约毕业论文答辩模板(23页)](https://pan.fullday.cn/r/23-fea847d5/) | PPTX · 3 文件 · 7.23 MB | [官网](https://pan.fullday.cn/r/23-fea847d5/) | [夸克网盘](https://pan.quark.cn/s/1c23c864beed) |
-| 740 | [2018上半年工作总结模板(24页)](https://pan.fullday.cn/r/2018-24-d2e4fa8e/) | PPTX · 3 文件 · 5.35 MB | [官网](https://pan.fullday.cn/r/2018-24-d2e4fa8e/) | [夸克网盘](https://pan.quark.cn/s/8cc79d435950) |
-| 741 | [卡通手绘演示模板·29号(23页)](https://pan.fullday.cn/r/29-23-bdb5b8f5/) | PPTX · 3 文件 · 10.4 MB | [官网](https://pan.fullday.cn/r/29-23-bdb5b8f5/) | [夸克网盘](https://pan.quark.cn/s/03eb87008e95) |
-| 742 | [MBE风格通用演示模板·28号(25页)](https://pan.fullday.cn/r/mbe-28-25-cd854f4e/) | PPTX · 3 文件 · 3.03 MB | [官网](https://pan.fullday.cn/r/mbe-28-25-cd854f4e/) | [夸克网盘](https://pan.quark.cn/s/b4d26a13546a) |
-| 743 | [MBE教育教学课件模板(24页)](https://pan.fullday.cn/r/mbe-24-5f71b8c1/) | PPTX · 3 文件 · 1.46 MB | [官网](https://pan.fullday.cn/r/mbe-24-5f71b8c1/) | [夸克网盘](https://pan.quark.cn/s/183a6ca5ce28) |
-| 744 | [MBE风格工作汇报模板(24页)](https://pan.fullday.cn/r/mbe-24-b483f670/) | PPTX · 3 文件 · 5.20 MB | [官网](https://pan.fullday.cn/r/mbe-24-b483f670/) | [夸克网盘](https://pan.quark.cn/s/e3f2dd6edbf6) |
-| 745 | [MBE风格演示模板·25号(26页)](https://pan.fullday.cn/r/mbe-25-26-4114349a/) | PPTX · 3 文件 · 7.67 MB | [官网](https://pan.fullday.cn/r/mbe-25-26-4114349a/) | [夸克网盘](https://pan.quark.cn/s/4cceb17df077) |
-| 746 | [黄边清新MBE演示模板(25页)](https://pan.fullday.cn/r/mbe-25-d340b38a/) | PPTX · 3 文件 · 13.9 MB | [官网](https://pan.fullday.cn/r/mbe-25-d340b38a/) | [夸克网盘](https://pan.quark.cn/s/43003365c4ee) |
-| 747 | [拥抱201X主题演示模板(26页)](https://pan.fullday.cn/r/201x-26-2d915d71/) | PPTX · 3 文件 · 10.5 MB | [官网](https://pan.fullday.cn/r/201x-26-2d915d71/) | [夸克网盘](https://pan.quark.cn/s/3fabf0816e37) |
-| 748 | [MBE清新毕业答辩模板(18页)](https://pan.fullday.cn/r/mbe-18-af75ed28/) | PPTX · 3 文件 · 966 KB | [官网](https://pan.fullday.cn/r/mbe-18-af75ed28/) | [夸克网盘](https://pan.quark.cn/s/bbfb5ca8cc8c) |
-| 749 | [MBE通用汇报模板·21号(20页)](https://pan.fullday.cn/r/mbe-21-20-f5a48909/) | PPTX · 3 文件 · 7.49 MB | [官网](https://pan.fullday.cn/r/mbe-21-20-f5a48909/) | [夸克网盘](https://pan.quark.cn/s/638d8f39ac8e) |
-| 750 | [平面设计师助理求职简历展示模板(13页)](https://pan.fullday.cn/r/13-c557d3ec/) | PPTX · 3 文件 · 1.17 MB | [官网](https://pan.fullday.cn/r/13-c557d3ec/) | [夸克网盘](https://pan.quark.cn/s/da37803cfd9e) |
-| 751 | [MBE儿童学习与教育开发模板(20页)](https://pan.fullday.cn/r/mbe-20-80180250/) | PPTX · 3 文件 · 1.81 MB | [官网](https://pan.fullday.cn/r/mbe-20-80180250/) | [夸克网盘](https://pan.quark.cn/s/62c633e59695) |
-| 752 | [黄色线条MBE通用演示模板(25页)](https://pan.fullday.cn/r/mbe-25-f5fb00fe/) | PPTX · 3 文件 · 9.91 MB | [官网](https://pan.fullday.cn/r/mbe-25-f5fb00fe/) | [夸克网盘](https://pan.quark.cn/s/200d2e97f0df) |
-| 753 | [MBE风格通用演示模板·17号(25页)](https://pan.fullday.cn/r/mbe-17-25-11395d46/) | PPTX · 3 文件 · 10.7 MB | [官网](https://pan.fullday.cn/r/mbe-17-25-11395d46/) | [夸克网盘](https://pan.quark.cn/s/dbf3f83e86d5) |
-| 754 | [创意报告模板(32页)](https://pan.fullday.cn/r/32-4d25f2ed/) | PPTX · 3 文件 · 7.18 MB | [官网](https://pan.fullday.cn/r/32-4d25f2ed/) | [夸克网盘](https://pan.quark.cn/s/1b7040f71a14) |
-| 755 | [粉蓝个人述职与岗位竞聘模板(24页)](https://pan.fullday.cn/r/24-b2f320d3/) | PPTX · 3 文件 · 9.87 MB | [官网](https://pan.fullday.cn/r/24-b2f320d3/) | [夸克网盘](https://pan.quark.cn/s/a64abb966bce) |
-| 756 | [简约商务汇报模板(20页)](https://pan.fullday.cn/r/20-77bc42db/) | PPTX · 3 文件 · 4.85 MB | [官网](https://pan.fullday.cn/r/20-77bc42db/) | [夸克网盘](https://pan.quark.cn/s/52fb13b3fce9) |
-| 757 | [团队凝聚力建设培训模板(34页)](https://pan.fullday.cn/r/34-53973b4d/) | PPTX · 3 文件 · 15.8 MB | [官网](https://pan.fullday.cn/r/34-53973b4d/) | [夸克网盘](https://pan.quark.cn/s/c8c1171e3246) |
-| 758 | [商务计划书演示模板(24页)](https://pan.fullday.cn/r/24-47e7483b/) | PPTX · 3 文件 · 8.72 MB | [官网](https://pan.fullday.cn/r/24-47e7483b/) | [夸克网盘](https://pan.quark.cn/s/68d958940fb4) |
-| 759 | [中国风演示模板(20页)](https://pan.fullday.cn/r/20-356b67a4/) | PPTX · 3 文件 · 19.5 MB | [官网](https://pan.fullday.cn/r/20-356b67a4/) | [夸克网盘](https://pan.quark.cn/s/6a15821636eb) |
-| 760 | [新中国风演示模板(20页)](https://pan.fullday.cn/r/20-271970f9/) | PPTX · 3 文件 · 11.3 MB | [官网](https://pan.fullday.cn/r/20-271970f9/) | [夸克网盘](https://pan.quark.cn/s/7b6338cef07b) |
-| 761 | [MBE小灯泡主题答辩模板(22页)](https://pan.fullday.cn/r/mbe-22-0f1e3e46/) | PPTX · 3 文件 · 13.4 MB | [官网](https://pan.fullday.cn/r/mbe-22-0f1e3e46/) | [夸克网盘](https://pan.quark.cn/s/4f839db6df7e) |
-| 762 | [MBE风格个人汇报模板(23页)](https://pan.fullday.cn/r/mbe-23-55e47a7a/) | PPTX · 3 文件 · 7.07 MB | [官网](https://pan.fullday.cn/r/mbe-23-55e47a7a/) | [夸克网盘](https://pan.quark.cn/s/a397bce0578a) |
-| 763 | [MBE风格通用演示模板·07号(24页)](https://pan.fullday.cn/r/mbe-07-24-ca8385ae/) | PPTX · 3 文件 · 14.1 MB | [官网](https://pan.fullday.cn/r/mbe-07-24-ca8385ae/) | [夸克网盘](https://pan.quark.cn/s/3f7fd1b0d493) |
-| 764 | [MBE风格通用演示模板·06号(25页)](https://pan.fullday.cn/r/mbe-06-25-924413b9/) | PPTX · 3 文件 · 3.82 MB | [官网](https://pan.fullday.cn/r/mbe-06-25-924413b9/) | [夸克网盘](https://pan.quark.cn/s/c3c573603c0d) |
-| 765 | [音乐公开课教学模板(25页)](https://pan.fullday.cn/r/25-71bb3624/) | PPTX · 3 文件 · 14.9 MB | [官网](https://pan.fullday.cn/r/25-71bb3624/) | [夸克网盘](https://pan.quark.cn/s/eb360f94af08) |
-| 766 | [卡通手绘演示模板·04号(23页)](https://pan.fullday.cn/r/04-23-484a4cfd/) | PPTX · 3 文件 · 10.6 MB | [官网](https://pan.fullday.cn/r/04-23-484a4cfd/) | [夸克网盘](https://pan.quark.cn/s/71a53efaa9c4) |
-| 767 | [黑白时尚人物主题演示模板(25页)](https://pan.fullday.cn/r/25-754cf60f/) | PPTX · 3 文件 · 36.1 MB | [官网](https://pan.fullday.cn/r/25-754cf60f/) | [夸克网盘](https://pan.quark.cn/s/53d17d76271f) |
-| 768 | [MBE风格通用演示模板·02号(25页)](https://pan.fullday.cn/r/mbe-02-25-46b58eab/) | PPTX · 3 文件 · 11.7 MB | [官网](https://pan.fullday.cn/r/mbe-02-25-46b58eab/) | [夸克网盘](https://pan.quark.cn/s/da8920eae922) |
-| 769 | [MBE风格时间管理培训模板(24页)](https://pan.fullday.cn/r/mbe-24-9918524b/) | PPTX · 3 文件 · 9.89 MB | [官网](https://pan.fullday.cn/r/mbe-24-9918524b/) | [夸克网盘](https://pan.quark.cn/s/6e1501b28e11) |
-| 770 | [《自然》杂志百年物理经典 1869至今150年 (英汉对照版)](https://pan.fullday.cn/r/1869-150-df45f2a7/) | AZW3 · 2 文件 | [官网](https://pan.fullday.cn/r/1869-150-df45f2a7/) | [夸克网盘](https://pan.quark.cn/s/c74f0604b518) |
-| 771 | [外研社双语读库(套装327本)](https://pan.fullday.cn/r/327-0cc96caf/) | TXT · 10 文件 | [官网](https://pan.fullday.cn/r/327-0cc96caf/) | [夸克网盘](https://pan.quark.cn/s/5100e5102b26) |
-| 772 | [双语译林文库 世界名著 108册](https://pan.fullday.cn/r/108-82f5ce74/) | AZW3 · 2 文件 | [官网](https://pan.fullday.cn/r/108-82f5ce74/) | [夸克网盘](https://pan.quark.cn/s/8f8c584d9d9b) |
-| 773 | [莎士比亚全集(套装39本 英汉双语)](https://pan.fullday.cn/r/39-477d583a/) | TXT · 2 文件 | [官网](https://pan.fullday.cn/r/39-477d583a/) | [夸克网盘](https://pan.quark.cn/s/d2c5142199a5) |
-| 774 | [神奇树屋·故事系列·基础版第1·2辑 1-8册(中英双语版)](https://pan.fullday.cn/r/1-2-1-8-1ddbc5e1/) | EPUB · 2 文件 | [官网](https://pan.fullday.cn/r/1-2-1-8-1ddbc5e1/) | [夸克网盘](https://pan.quark.cn/s/877ddbffe23a) |
-| 775 | [企鹅口袋书系列·伟大的思想系列(中英双语版)(6辑·48册)](https://pan.fullday.cn/r/6-48-55a063dc/) | EPUB · 2 文件 | [官网](https://pan.fullday.cn/r/6-48-55a063dc/) | [夸克网盘](https://pan.quark.cn/s/5a58d38fc0ec) |
-| 776 | [企鹅经典:小黑书(中英双语·全五辑 50册)](https://pan.fullday.cn/r/50-636b399b/) | EPUB · 2 文件 | [官网](https://pan.fullday.cn/r/50-636b399b/) | [夸克网盘](https://pan.quark.cn/s/b54a6d8b7b83) |
-| 777 | [牛津书虫 英汉双语读物 137册](https://pan.fullday.cn/r/137-e9f9aba3/) | AZW3 · 7 文件 | [官网](https://pan.fullday.cn/r/137-e9f9aba3/) | [夸克网盘](https://pan.quark.cn/s/275de9d2fa95) |
-| 778 | [美国语文(英汉双语全译版)(套装6册)](https://pan.fullday.cn/r/6-9f2442cc/) | EPUB · 2 文件 | [官网](https://pan.fullday.cn/r/6-9f2442cc/) | [夸克网盘](https://pan.quark.cn/s/4cb310c0dee7) |
-| 779 | [浙江旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-f13e6bbd/) | PDF · 1 文件 · 15.5 MB | [官网](https://pan.fullday.cn/r/pdf-f13e6bbd/) | [夸克网盘](https://pan.quark.cn/s/ef8d424301b0) |
-| 780 | [西溪湿地旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-65dee910/) | PDF · 1 文件 · 8.96 MB | [官网](https://pan.fullday.cn/r/pdf-65dee910/) | [夸克网盘](https://pan.quark.cn/s/cb7f1fa3cf68) |
-| 781 | [绍兴旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-06dfc808/) | PDF · 1 文件 · 17.1 MB | [官网](https://pan.fullday.cn/r/pdf-06dfc808/) | [夸克网盘](https://pan.quark.cn/s/eaa88e4ac6ea) |
-| 782 | [千岛湖旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-0139565d/) | PDF · 1 文件 · 7.80 MB | [官网](https://pan.fullday.cn/r/pdf-0139565d/) | [夸克网盘](https://pan.quark.cn/s/cb5dab423ea5) |
-| 783 | [杭州旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-743f6e29/) | PDF · 1 文件 · 8.14 MB | [官网](https://pan.fullday.cn/r/pdf-743f6e29/) | [夸克网盘](https://pan.quark.cn/s/99377a6ea349) |
-| 784 | [香格里拉9日旅游攻略(PDF)](https://pan.fullday.cn/r/9-pdf-0424ced3/) | PDF · 1 文件 · 6.86 MB | [官网](https://pan.fullday.cn/r/9-pdf-0424ced3/) | [夸克网盘](https://pan.quark.cn/s/ba96086f5d48) |
-| 785 | [束河旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-b77b012b/) | PDF · 1 文件 · 9.48 MB | [官网](https://pan.fullday.cn/r/pdf-b77b012b/) | [夸克网盘](https://pan.quark.cn/s/c694dc224a14) |
-| 786 | [丽江旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-3d5ec61a/) | PDF · 1 文件 · 7.88 MB | [官网](https://pan.fullday.cn/r/pdf-3d5ec61a/) | [夸克网盘](https://pan.quark.cn/s/709d7887ba90) |
-| 787 | [泸沽湖旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-0ab6c2d3/) | PDF · 1 文件 · 7.77 MB | [官网](https://pan.fullday.cn/r/pdf-0ab6c2d3/) | [夸克网盘](https://pan.quark.cn/s/920c95fe0741) |
-| 788 | [昆明旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-2d5d63a5/) | PDF · 1 文件 · 9.71 MB | [官网](https://pan.fullday.cn/r/pdf-2d5d63a5/) | [夸克网盘](https://pan.quark.cn/s/393124810488) |
-| 789 | [黔东南旅游攻略(西南地区目录版本)(PDF)](https://pan.fullday.cn/r/pdf-8252a890/) | PDF · 1 文件 · 19.2 MB | [官网](https://pan.fullday.cn/r/pdf-8252a890/) | [夸克网盘](https://pan.quark.cn/s/1dbecb3e8acb) |
-| 790 | [林芝旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-3e1e97d5/) | PDF · 1 文件 · 22.3 MB | [官网](https://pan.fullday.cn/r/pdf-3e1e97d5/) | [夸克网盘](https://pan.quark.cn/s/504b396e2fc7) |
-| 791 | [拉萨旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-10e0adbd/) | PDF · 1 文件 · 14.9 MB | [官网](https://pan.fullday.cn/r/pdf-10e0adbd/) | [夸克网盘](https://pan.quark.cn/s/9b1002dfbd17) |
-| 792 | [西安旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-81e46457/) | PDF · 1 文件 · 20.7 MB | [官网](https://pan.fullday.cn/r/pdf-81e46457/) | [夸克网盘](https://pan.quark.cn/s/71c288b5eb4d) |
-| 793 | [乌鲁木齐旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-dd347206/) | PDF · 1 文件 · 22.4 MB | [官网](https://pan.fullday.cn/r/pdf-dd347206/) | [夸克网盘](https://pan.quark.cn/s/4c1af3e5ebcd) |
-| 794 | [敦煌旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-b0598aff/) | PDF · 1 文件 · 17.8 MB | [官网](https://pan.fullday.cn/r/pdf-b0598aff/) | [夸克网盘](https://pan.quark.cn/s/7f2aa80f113c) |
-| 795 | [长岛旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-39b19bce/) | PDF · 1 文件 · 15.7 MB | [官网](https://pan.fullday.cn/r/pdf-39b19bce/) | [夸克网盘](https://pan.quark.cn/s/a678e22786ad) |
-| 796 | [泰山旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-40cad756/) | PDF · 1 文件 · 7.35 MB | [官网](https://pan.fullday.cn/r/pdf-40cad756/) | [夸克网盘](https://pan.quark.cn/s/70226549c76e) |
-| 797 | [青岛旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-493bf5a9/) | PDF · 1 文件 · 7.77 MB | [官网](https://pan.fullday.cn/r/pdf-493bf5a9/) | [夸克网盘](https://pan.quark.cn/s/2e3b8b4a2df7) |
-| 798 | [四姑娘山旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-a7357f33/) | PDF · 1 文件 · 12.4 MB | [官网](https://pan.fullday.cn/r/pdf-a7357f33/) | [夸克网盘](https://pan.quark.cn/s/538f52de0bdc) |
-| 799 | [无锡旅游攻略(PDF)](https://pan.fullday.cn/r/pdf-e9c5ee9f/) | PDF · 1 文件 · 9.53 MB | [官网](https://pan.fullday.cn/r/pdf-e9c5ee9f/) | [夸克网盘](https://pan.quark.cn/s/38ba09ff2966) |
-| 800 | [连云港旅游攻略(江苏地区目录版本)(PDF)](https://pan.fullday.cn/r/pdf-b51d612d/) | PDF · 1 文件 · 22.6 MB | [官网](https://pan.fullday.cn/r/pdf-b51d612d/) | [夸克网盘](https://pan.quark.cn/s/6b116ab00919) |
+| 739 | [《自然》杂志百年物理经典 1869至今150年 (英汉对照版)](https://pan.fullday.cn/r/1869-150-df45f2a7/) | AZW3 · 2 文件 | [官网](https://pan.fullday.cn/r/1869-150-df45f2a7/) | [夸克网盘](https://pan.quark.cn/s/c74f0604b518) |
+| 740 | [外研社双语读库(套装327本)](https://pan.fullday.cn/r/327-0cc96caf/) | TXT · 10 文件 | [官网](https://pan.fullday.cn/r/327-0cc96caf/) | [夸克网盘](https://pan.quark.cn/s/5100e5102b26) |
+| 741 | [双语译林文库 世界名著 108册](https://pan.fullday.cn/r/108-82f5ce74/) | AZW3 · 2 文件 | [官网](https://pan.fullday.cn/r/108-82f5ce74/) | [夸克网盘](https://pan.quark.cn/s/8f8c584d9d9b) |
+| 742 | [莎士比亚全集(套装39本 英汉双语)](https://pan.fullday.cn/r/39-477d583a/) | TXT · 2 文件 | [官网](https://pan.fullday.cn/r/39-477d583a/) | [夸克网盘](https://pan.quark.cn/s/d2c5142199a5) |
+| 743 | [神奇树屋·故事系列·基础版第1·2辑 1-8册(中英双语版)](https://pan.fullday.cn/r/1-2-1-8-1ddbc5e1/) | EPUB · 2 文件 | [官网](https://pan.fullday.cn/r/1-2-1-8-1ddbc5e1/) | [夸克网盘](https://pan.quark.cn/s/877ddbffe23a) |
+| 744 | [企鹅口袋书系列·伟大的思想系列(中英双语版)(6辑·48册)](https://pan.fullday.cn/r/6-48-55a063dc/) | EPUB · 2 文件 | [官网](https://pan.fullday.cn/r/6-48-55a063dc/) | [夸克网盘](https://pan.quark.cn/s/5a58d38fc0ec) |
+| 745 | [企鹅经典:小黑书(中英双语·全五辑 50册)](https://pan.fullday.cn/r/50-636b399b/) | EPUB · 2 文件 | [官网](https://pan.fullday.cn/r/50-636b399b/) | [夸克网盘](https://pan.quark.cn/s/b54a6d8b7b83) |
+| 746 | [牛津书虫 英汉双语读物 137册](https://pan.fullday.cn/r/137-e9f9aba3/) | AZW3 · 7 文件 | [官网](https://pan.fullday.cn/r/137-e9f9aba3/) | [夸克网盘](https://pan.quark.cn/s/275de9d2fa95) |
+| 747 | [美国语文(英汉双语全译版)(套装6册)](https://pan.fullday.cn/r/6-9f2442cc/) | EPUB · 2 文件 | [官网](https://pan.fullday.cn/r/6-9f2442cc/) | [夸克网盘](https://pan.quark.cn/s/4cb310c0dee7) |
+| 748 | [国内旅游攻略合集](https://pan.fullday.cn/r/res-ad0631ce/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-ad0631ce/) | [夸克网盘](https://pan.quark.cn/s/5848d897bf32) |
+| 749 | [零基础知识变现实操课](https://pan.fullday.cn/r/res-327da9c9/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-327da9c9/) | [夸克网盘](https://pan.quark.cn/s/7f177118bf96) |
+| 750 | [2026 外贸业务员实操课程](https://pan.fullday.cn/r/2026-0e0ca6df/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-0e0ca6df/) | [夸克网盘](https://pan.quark.cn/s/21250bf00274) |
 
-分页：[← 上一页](./page-3.md) · [1](./README.md) · [2](./page-2.md) · [3](./page-3.md) · **第 4 页** · [5](./page-5.md) · [下一页 →](./page-5.md)
+分页：[← 上一页](./page-3.md) · [1](./README.md) · [2](./page-2.md) · [3](./page-3.md) · **第 4 页**

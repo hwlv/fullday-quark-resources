@@ -2,9 +2,9 @@
 
 [← 返回总导航](../../README.md) · [官网「电子资料」分类](https://pan.fullday.cn/c/docs/) · [全站搜索](https://pan.fullday.cn/search/)
 
-> 行业报告、办公模板、学习笔记与实用文档合集。本模块共 **829** 条索引（当前第 2 / 5 页）。
+> 行业报告、办公模板、学习笔记与实用文档合集。本模块共 **750** 条索引（当前第 2 / 4 页）。
 
-分页：[← 上一页](./README.md) · [1](./README.md) · **第 2 页** · [3](./page-3.md) · [4](./page-4.md) · [5](./page-5.md) · [下一页 →](./page-3.md)
+分页：[← 上一页](./README.md) · [1](./README.md) · **第 2 页** · [3](./page-3.md) · [4](./page-4.md) · [下一页 →](./page-3.md)
 
 | # | 资源名称 | 规格 | 档案页 | 网盘链接 |
 | ---: | --- | --- | --- | --- |
@@ -209,4 +209,4 @@
 | 399 | [耶鲁文学小历史(EPUB)](https://pan.fullday.cn/r/epub-b83cbcb8/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-b83cbcb8/) | [夸克网盘](https://pan.quark.cn/s/ac80b1285975) |
 | 400 | [第四次管理革命(EPUB)](https://pan.fullday.cn/r/epub-a885eb11/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-a885eb11/) | [夸克网盘](https://pan.quark.cn/s/f003bef54de3) |
 
-分页：[← 上一页](./README.md) · [1](./README.md) · **第 2 页** · [3](./page-3.md) · [4](./page-4.md) · [5](./page-5.md) · [下一页 →](./page-3.md)
+分页：[← 上一页](./README.md) · [1](./README.md) · **第 2 页** · [3](./page-3.md) · [4](./page-4.md) · [下一页 →](./page-3.md)

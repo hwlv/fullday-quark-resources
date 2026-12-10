@@ -2,7 +2,7 @@
 
 [← 返回总导航](../../README.md) · [官网「电子书刊」分类](https://pan.fullday.cn/c/ebooks/) · [全站搜索](https://pan.fullday.cn/search/) · [天天书阁](https://pan-books.fullday.cn/)
 
-> 经管社科、文学历史、人物传记、期刊杂志与多格式电子书索引。本模块共 **1287** 条索引（当前第 1 / 7 页）。
+> 经管社科、文学历史、人物传记、期刊杂志与多格式电子书索引。本模块共 **1279** 条索引（当前第 1 / 7 页）。
 
 分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [5](./page-5.md) · [6](./page-6.md) · [7](./page-7.md) · [下一页 →](./page-2.md)
 
@@ -117,8 +117,8 @@
 | 107 | [刘慈欣《三体》全集套装共 3 册（读客经典文库全格式）](https://pan.fullday.cn/r/three-body-trilogy-complete-01952ada/) | ZIP · 2 文件 · 15.0 MB | [官网](https://pan.fullday.cn/r/three-body-trilogy-complete-01952ada/) | [夸克网盘](https://pan.quark.cn/s/01952ada78cc) |
 | 108 | [《王小波全集》经典小说与杂文套装全 10 册](https://pan.fullday.cn/r/wang-xiaobo-complete-10-books-80b6222a/) | EPUB · 1 文件 · 7.26 MB | [官网](https://pan.fullday.cn/r/wang-xiaobo-complete-10-books-80b6222a/) | [夸克网盘](https://pan.quark.cn/s/80b6222a7438) |
 | 109 | [《阿加莎·克里斯蒂推理小说全集》人民文学版（AZW3）](https://pan.fullday.cn/r/agatha-christie-complete-azw3-3bba84b4/) | AZW3 · 1 文件 · 44.2 MB | [官网](https://pan.fullday.cn/r/agatha-christie-complete-azw3-3bba84b4/) | [夸克网盘](https://pan.quark.cn/s/3bba84b4235c) |
-| 110 | [《金庸作品全集》世纪新修版精校电子书合集（AZW3）](https://pan.fullday.cn/r/jinyong-complete-revised-azw3-0093fcda/) | RAR · 2 文件 · 238 MB | [官网](https://pan.fullday.cn/r/jinyong-complete-revised-azw3-0093fcda/) | [夸克网盘](https://pan.quark.cn/s/0093fcdac548) |
-| 111 | [《金庸作品全集》精排三联经典版全套电子书（PDF+EPUB）](https://pan.fullday.cn/r/jinyong-complete-sanlian-epub-29693f0a/) | AZW3 · 6 文件 · 88.9 MB | [官网](https://pan.fullday.cn/r/jinyong-complete-sanlian-epub-29693f0a/) | [夸克网盘](https://pan.quark.cn/s/29693f0af3cb) |
+| 110 | [《金庸作品全集》世纪新修版精校电子书合集（AZW3）](../../items/ebooks/%E9%87%91%E5%BA%B8%E4%BD%9C%E5%93%81%E5%85%A8%E9%9B%86-rar-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | RAR · 2 文件 · 238 MB | [官网](https://pan.fullday.cn/r/jinyong-complete-revised-azw3-0093fcda/) | [夸克网盘](https://pan.quark.cn/s/0093fcdac548) |
+| 111 | [《金庸作品全集》精排三联经典版全套电子书（PDF+EPUB）](../../items/ebooks/%E9%87%91%E5%BA%B8%E4%BD%9C%E5%93%81%E5%85%A8%E9%9B%86-azw3-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | AZW3 · 6 文件 · 88.9 MB | [官网](https://pan.fullday.cn/r/jinyong-complete-sanlian-epub-29693f0a/) | [夸克网盘](https://pan.quark.cn/s/29693f0af3cb) |
 | 112 | [上海译文《译文纪实系列》高分非虚构套装共 10 册](https://pan.fullday.cn/r/yiwen-nonfiction-10-books-f1e94d30/) | AZW3 · 6 文件 · 93.6 MB | [官网](https://pan.fullday.cn/r/yiwen-nonfiction-10-books-f1e94d30/) | [夸克网盘](https://pan.quark.cn/s/f1e94d30f18c) |
 | 113 | [上海译文《睿文馆书系》人文社科精选套装 15 册（多格式）](https://pan.fullday.cn/r/shanghai-yiwen-ruiwenguan-15-223b62a6/) | ZIP · 2 文件 · 134 MB | [官网](https://pan.fullday.cn/r/shanghai-yiwen-ruiwenguan-15-223b62a6/) | [夸克网盘](https://pan.quark.cn/s/223b62a66f1a) |
 | 114 | [《理想国纪实系列》深度非虚构经典套装共 5 册](https://pan.fullday.cn/r/imaginist-nonfiction-5-books-a96a69f5/) | EPUB · 2 文件 · 4.39 MB | [官网](https://pan.fullday.cn/r/imaginist-nonfiction-5-books-a96a69f5/) | [夸克网盘](https://pan.quark.cn/s/a96a69f56dc6) |

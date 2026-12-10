@@ -2,7 +2,7 @@
 
 [← 返回总导航](../../README.md) · [官网「AI 与软件」分类](https://pan.fullday.cn/c/ai-tech/) · [全站搜索](https://pan.fullday.cn/search/) · [天天技库](https://pan-tech.fullday.cn/)
 
-> AI 工具、开源软件镜像、Mac/Win 效率应用与编程开发资料。本模块共 **370** 条索引（当前第 1 / 2 页）。
+> AI 工具、开源软件镜像、Mac/Win 效率应用与编程开发资料。本模块共 **298** 条索引（当前第 1 / 2 页）。
 
 分页：**第 1 页** · [2](./page-2.md) · [下一页 →](./page-2.md)
 
@@ -69,7 +69,7 @@
 | 59 | [PDF 水印添加与去除工具 v3.1.2(批量加去水印实用软件)](https://pan.fullday.cn/r/pdf-watermark-tool-v312/) | ZIP · 3 文件 · 97.3 MB | [官网](https://pan.fullday.cn/r/pdf-watermark-tool-v312/) | [夸克网盘](https://pan.quark.cn/s/e5630a3ff1cc) |
 | 60 | [美图秀秀人像精修与修图工具包（安卓+苹果双端整理版）](https://pan.fullday.cn/r/res-98fbf82b/) | JPG · 14 文件 · 3.07 GB | [官网](https://pan.fullday.cn/r/res-98fbf82b/) | [夸克网盘](https://pan.quark.cn/s/dcc5d42b8652) |
 | 61 | [AI 短剧漫剧一键生成软件（MacOS+Windows双版·角色场景分镜合成+官方教程）](../../items/ai-tech/AI-%E7%9F%AD%E5%89%A7%E6%BC%AB%E5%89%A7%E4%B8%80%E9%94%AE%E7%94%9F%E6%88%90%E8%BD%AF%E4%BB%B6-MacOS%2BWindows%E5%8F%8C%E7%89%88-mp4-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | MP4 · 6 文件 · 276 MB | [官网](https://pan.fullday.cn/r/ai-macos-windows-5074746a/) | [夸克网盘](https://pan.quark.cn/s/4b7a4d09cfcb) |
-| 62 | [抖音80万粉丝博主《AI漫剧制作实战教学课程》（9天全流程高清视频）](https://pan.fullday.cn/r/80-ai-9-4e185234/) | MP4 · 11 文件 · 4.35 GB | [官网](https://pan.fullday.cn/r/80-ai-9-4e185234/) | [夸克网盘](https://pan.quark.cn/s/dc25b9edf035) |
+| 62 | [抖音80万粉丝博主《AI漫剧制作实战教学课程》（9天全流程高清视频）](../../items/ai-tech/AI%E6%BC%AB%E5%89%A7%E5%88%B6%E4%BD%9C%E5%AE%9E%E6%88%98%E6%95%99%E5%AD%A6%E8%AF%BE%E7%A8%8B-mp4-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | MP4 · 11 文件 · 4.35 GB | [官网](https://pan.fullday.cn/r/80-ai-9-4e185234/) | [夸克网盘](https://pan.quark.cn/s/dc25b9edf035) |
 | 63 | [视频批量自动剪辑大师（短视频批量剪辑/合并/特效处理工具）](https://pan.fullday.cn/r/res-c6389bed/) | RAR · 2 文件 · 362 MB | [官网](https://pan.fullday.cn/r/res-c6389bed/) | [夸克网盘](https://pan.quark.cn/s/a1a00372f282) |
 | 64 | [Windows 电脑 C 盘深度清理工具合集（C盘AI清理大师 + 系统垃圾清理）](https://pan.fullday.cn/r/windows-c-c-ai-f8b94ac2/) | EXE · 3 文件 · 169 MB | [官网](https://pan.fullday.cn/r/windows-c-c-ai-f8b94ac2/) | [夸克网盘](https://pan.quark.cn/s/8a54e71bb723) |
 | 65 | [全网音乐免费听歌与离线下载工具合集（Windows/安卓/iOS/网页版/车机）](https://pan.fullday.cn/r/windows-ios-7ecc57bb/) | JPG · 21 文件 · 697 MB | [官网](https://pan.fullday.cn/r/windows-ios-7ecc57bb/) | [夸克网盘](https://pan.quark.cn/s/12e44a9e2024) |
@@ -175,7 +175,7 @@
 | 165 | [ShangGuiGu Cursor AI编程助手使用指南与代码实战资料包(27文件)](https://pan.fullday.cn/r/cursor-ai-27-a9c2dc31/) | 25 文件 · 1.03 GB | [官网](https://pan.fullday.cn/r/cursor-ai-27-a9c2dc31/) | [夸克网盘](https://pan.quark.cn/s/543043120f0c) |
 | 166 | [MCP协议实战指南完整视频与PDF配套资料包(26文件)](https://pan.fullday.cn/r/mcp-pdf-26-cfa86d68/) | ZIP · 26 文件 · 1.16 GB | [官网](https://pan.fullday.cn/r/mcp-pdf-26-cfa86d68/) | [夸克网盘](https://pan.quark.cn/s/56c2d48eab52) |
 | 167 | [AI Agent + MCP 从0到1打造商业级编程智能体实战课程(193文件)](https://pan.fullday.cn/r/ai-agent-mcp-0-1-193-9df4d367/) | 193 文件 · 6.99 GB | [官网](https://pan.fullday.cn/r/ai-agent-mcp-0-1-193-9df4d367/) | [夸克网盘](https://pan.quark.cn/s/6abe352ea369) |
-| 168 | [零基础玩转AI智能体：自动做周报、合并表格、一键生成工具（WorkBuddy+Codex+飞书自动化提效14讲）](https://pan.fullday.cn/r/ai-agent-workbuddy-codex-feishu-b1929acb/) | MP4 · 16 文件 · 175 MB | [官网](https://pan.fullday.cn/r/ai-agent-workbuddy-codex-feishu-b1929acb/) | [夸克网盘](https://pan.quark.cn/s/b1929acb0fcd) |
+| 168 | [零基础玩转AI智能体：自动做周报、合并表格、一键生成工具（WorkBuddy+Codex+飞书自动化提效14讲）](../../items/ai-tech/%E9%9B%B6%E5%9F%BA%E7%A1%80%E7%8E%A9%E8%BD%ACAI%E6%99%BA%E8%83%BD%E4%BD%93-%E8%87%AA%E5%8A%A8%E5%81%9A%E5%91%A8%E6%8A%A5-%E5%90%88%E5%B9%B6%E8%A1%A8%E6%A0%BC-%E4%B8%80%E9%94%AE%E7%94%9F%E6%88%90%E5%B7%A5%E5%85%B7-mp4-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | MP4 · 16 文件 · 175 MB | [官网](https://pan.fullday.cn/r/ai-agent-workbuddy-codex-feishu-b1929acb/) | [夸克网盘](https://pan.quark.cn/s/b1929acb0fcd) |
 | 169 | [《Python 数据分析与算法指南》套装共 8 册(EPUB)](https://pan.fullday.cn/r/python-8-epub-cd631b24/) | EPUB · 2 文件 · 343 MB | [官网](https://pan.fullday.cn/r/python-8-epub-cd631b24/) | [夸克网盘](https://pan.quark.cn/s/e0af32715cfc) |
 | 170 | [图灵编程电子书合集:229 本 Python、机器学习与全栈开发技术指南(PDF)](https://pan.fullday.cn/r/229-python-pdf-c929b40b/) | PDF · 230 文件 · 3.57 GB | [官网](https://pan.fullday.cn/r/229-python-pdf-c929b40b/) | [夸克网盘](https://pan.quark.cn/s/e412ac156970) |
 | 171 | [《Go 语言编程(完整版)》经典电子书(AZW3)](https://pan.fullday.cn/r/go-azw3-998edc67/) | AZW3 · 1 文件 · 7.40 MB | [官网](https://pan.fullday.cn/r/go-azw3-998edc67/) | [夸克网盘](https://pan.quark.cn/s/fa3744fddc75) |

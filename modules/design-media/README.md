@@ -2,7 +2,7 @@
 
 [← 返回总导航](../../README.md) · [官网「设计素材」分类](https://pan.fullday.cn/c/design-media/) · [全站搜索](https://pan.fullday.cn/search/)
 
-> 字体图标、UI/平面模板、剪辑音效与创意设计素材。本模块共 **198** 条索引（当前第 1 / 1 页）。
+> 字体图标、UI/平面模板、剪辑音效与创意设计素材。本模块共 **174** 条索引（当前第 1 / 1 页）。
 
 | # | 资源名称 | 规格 | 档案页 | 网盘链接 |
 | ---: | --- | --- | --- | --- |
@@ -21,7 +21,7 @@
 | 13 | [地理赛道 TikTok 中视频 3D 地图动画实战课(零基础爆款制作全流程)](https://pan.fullday.cn/r/tiktok-3d-map-animation-ae-course/) | JPG · 9 文件 · 970 MB | [官网](https://pan.fullday.cn/r/tiktok-3d-map-animation-ae-course/) | [夸克网盘](https://pan.quark.cn/s/cf055ea2f3b2) |
 | 14 | [小红书爆款封面 PS 模板合集（PSD 源文件+预览图可直接修改）](https://pan.fullday.cn/r/ps-psd-39a954f8/) | JPG · 3 文件 · 1.68 GB | [官网](https://pan.fullday.cn/r/ps-psd-39a954f8/) | [夸克网盘](https://pan.quark.cn/s/b47b2f5fd8cb) |
 | 15 | [电影游戏转场音效大合集（自媒体专用单次/循环音频素材库）](https://pan.fullday.cn/r/res-104f2361/) | JPG · 3 文件 · 3.23 GB | [官网](https://pan.fullday.cn/r/res-104f2361/) | [夸克网盘](https://pan.quark.cn/s/25060ba8fcef) |
-| 16 | [搞笑幽默视频与表情包素材大合集（转场视频/短视频/图片/搞笑对话）](https://pan.fullday.cn/r/res-4fa9d546/) | JPG · 6 文件 · 4.26 GB | [官网](https://pan.fullday.cn/r/res-4fa9d546/) | [夸克网盘](https://pan.quark.cn/s/b989e48baed6) |
+| 16 | [搞笑幽默视频与表情包素材大合集（转场视频/短视频/图片/搞笑对话）](../../items/design-media/%E6%90%9E%E7%AC%91%E5%B9%BD%E9%BB%98%E8%A7%86%E9%A2%91%E4%B8%8E%E8%A1%A8%E6%83%85%E5%8C%85%E7%B4%A0%E6%9D%90%E5%A4%A7%E5%90%88%E9%9B%86-%E8%BD%AC%E5%9C%BA%E8%A7%86%E9%A2%91-%E7%9F%AD%E8%A7%86%E9%A2%91-%E5%9B%BE%E7%89%87-%E6%90%9E%E7%AC%91%E5%AF%B9%E8%AF%9D-jpg-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | JPG · 6 文件 · 4.26 GB | [官网](https://pan.fullday.cn/r/res-4fa9d546/) | [夸克网盘](https://pan.quark.cn/s/b989e48baed6) |
 | 17 | [精选高端商务年终总结与工作汇报 PPT 模板合集（58 套）](../../items/design-media/%E7%B2%BE%E9%80%89%E9%AB%98%E7%AB%AF%E5%95%86%E5%8A%A1%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93%E4%B8%8E%E5%B7%A5%E4%BD%9C%E6%B1%87%E6%8A%A5-PPT-%E6%A8%A1%E6%9D%BF%E5%90%88%E9%9B%86-58-%E5%A5%97-pptx-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | PPTX · 60 文件 · 561 MB | [官网](https://pan.fullday.cn/r/ppt-58-6b7b4028/) | [夸克网盘](https://pan.quark.cn/s/0e03ea17e092) |
 | 18 | [设计师凯文figma设计系统全攻略](https://pan.fullday.cn/r/figma-9cb52c50/) | MP4 · 20 文件 · 806 MB | [官网](https://pan.fullday.cn/r/figma-9cb52c50/) | [夸克网盘](https://pan.quark.cn/s/346ba7160102) |
 | 19 | [PS模版—— 2024新年春节红包封面PSD源文件模板合集](https://pan.fullday.cn/r/ps-2024-psd-899d9260/) | 33 文件 · 1.13 GB | [官网](https://pan.fullday.cn/r/ps-2024-psd-899d9260/) | [夸克网盘](https://pan.quark.cn/s/7b8da1b8e25a) |
@@ -47,7 +47,7 @@
 | 39 | [125 套现代 App 界面 UI 设计规范与高颜值组件素材包](https://pan.fullday.cn/r/app-ui-design-125-kits-70a19e40/) | 19 文件 · 1.24 GB | [官网](https://pan.fullday.cn/r/app-ui-design-125-kits-70a19e40/) | [夸克网盘](https://pan.quark.cn/s/70a19e4042e1) |
 | 40 | [1,200+ 款好莱坞电影预告片配乐与转场影视级音效素材库](https://pan.fullday.cn/r/hollywood-trailer-sfx-1200-a832b1f2/) | ZIP · 3 文件 · 5.61 GB | [官网](https://pan.fullday.cn/r/hollywood-trailer-sfx-1200-a832b1f2/) | [夸克网盘](https://pan.quark.cn/s/a832b1f2f323) |
 | 41 | [免费可商用中英文字体精选大合集（无版权风险设计字库）](https://pan.fullday.cn/r/commercial-free-fonts-pack-57286807/) | JPG · 14 文件 · 13.8 GB | [官网](https://pan.fullday.cn/r/commercial-free-fonts-pack-57286807/) | [夸克网盘](https://pan.quark.cn/s/57286807a39f) |
-| 42 | [2025 剪映专业版短视频剪辑从入门到精通全套实战课](https://pan.fullday.cn/r/jianying-pro-2025-editing-52c8257f/) | PNG · 164 文件 · 14.6 GB | [官网](https://pan.fullday.cn/r/jianying-pro-2025-editing-52c8257f/) | [夸克网盘](https://pan.quark.cn/s/52c8257fd4cd) |
+| 42 | [2025 剪映专业版短视频剪辑从入门到精通全套实战课](../../items/design-media/2025-%E5%89%AA%E6%98%A0%E4%B8%93%E4%B8%9A%E7%89%88%E7%9F%AD%E8%A7%86%E9%A2%91%E5%89%AA%E8%BE%91%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E7%B2%BE%E9%80%9A%E5%85%A8%E5%A5%97%E5%AE%9E%E6%88%98%E8%AF%BE-png-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | PNG · 164 文件 · 14.6 GB | [官网](https://pan.fullday.cn/r/jianying-pro-2025-editing-52c8257f/) | [夸克网盘](https://pan.quark.cn/s/52c8257fd4cd) |
 | 43 | [iPad Procreate 商业综合插画与手绘专业系统教程](https://pan.fullday.cn/r/procreate-illustration-pro-438d3687/) | MP4 · 62 文件 · 5.56 GB | [官网](https://pan.fullday.cn/r/procreate-illustration-pro-438d3687/) | [夸克网盘](https://pan.quark.cn/s/438d36870232) |
 | 44 | [达芬奇 DaVinci Resolve 影视调色从零基础到专业进阶教程](https://pan.fullday.cn/r/davinci-resolve-color-grading-38a50b69/) | MP4 · 31 文件 · 739 MB | [官网](https://pan.fullday.cn/r/davinci-resolve-color-grading-38a50b69/) | [夸克网盘](https://pan.quark.cn/s/38a50b698857) |
 | 45 | [《百变古风美少女素描技法》古风少女手绘线稿与造型教程(高清 PDF)](https://pan.fullday.cn/r/gufeng-girl-sketch-techniques-pdf-af4b8cf7/) | PDF · 2 文件 · 68.0 MB | [官网](https://pan.fullday.cn/r/gufeng-girl-sketch-techniques-pdf-af4b8cf7/) | [夸克网盘](https://pan.quark.cn/s/af4b8cf7fa6b) |
@@ -177,30 +177,6 @@
 | 169 | [Blender概念动画全流程教程:吉卜力风格场景制作](https://pan.fullday.cn/r/blender-8323d11e/) | MP4 · 49 文件 · 4.37 GB | [官网](https://pan.fullday.cn/r/blender-8323d11e/) | [夸克网盘](https://pan.quark.cn/s/7fc71dfc59ad) |
 | 170 | [3D建模代做与Blender定制制作](https://pan.fullday.cn/r/3d-blender-eb9ec033/) | 1 文件 | [官网](https://pan.fullday.cn/r/3d-blender-eb9ec033/) | [夸克网盘](https://pan.quark.cn/s/fd43758b97f9) |
 | 171 | [剪映中文精选手写字体合集(一键导入让视频字幕更有温度)](https://pan.fullday.cn/r/res-c63d1f83/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-c63d1f83/) | [夸克网盘](https://pan.quark.cn/s/fa920fe11fa2) |
-| 172 | [转场音效素材包(来源目录标450款)](https://pan.fullday.cn/r/450-838d467f/) | MP3 · 12 文件 | [官网](https://pan.fullday.cn/r/450-838d467f/) | [夸克网盘](https://pan.quark.cn/s/f89640e89959) |
-| 173 | [战争,战斗,刀剑,打架·音效素材包](https://pan.fullday.cn/r/res-af5ffead/) | MP3 · 12 文件 | [官网](https://pan.fullday.cn/r/res-af5ffead/) | [夸克网盘](https://pan.quark.cn/s/a5bd12ddd939) |
-| 174 | [综艺,搞笑,娱乐·音效素材包](https://pan.fullday.cn/r/res-9ef17e1d/) | TXT · 12 文件 | [官网](https://pan.fullday.cn/r/res-9ef17e1d/) | [夸克网盘](https://pan.quark.cn/s/a54bac72e6a9) |
-| 175 | [转场音效·音效素材包](https://pan.fullday.cn/r/res-5cf8d77c/) | MP3 · 12 文件 | [官网](https://pan.fullday.cn/r/res-5cf8d77c/) | [夸克网盘](https://pan.quark.cn/s/ccd473e9be59) |
-| 176 | [游戏正错误提示音·音效素材包](https://pan.fullday.cn/r/res-a6dda150/) | WAV · 12 文件 | [官网](https://pan.fullday.cn/r/res-a6dda150/) | [夸克网盘](https://pan.quark.cn/s/6432b994a7ef) |
-| 177 | [雨声专辑·音效素材包](https://pan.fullday.cn/r/res-c8d28cae/) | MP3 · 6 文件 | [官网](https://pan.fullday.cn/r/res-c8d28cae/) | [夸克网盘](https://pan.quark.cn/s/2101e8698ce4) |
-| 178 | [写字,学习,学生,校园·音效素材包](https://pan.fullday.cn/r/res-dfba6f11/) | WAV · 12 文件 | [官网](https://pan.fullday.cn/r/res-dfba6f11/) | [夸克网盘](https://pan.quark.cn/s/910aba5ae8cd) |
-| 179 | [学校铃声专辑·音效素材包](https://pan.fullday.cn/r/res-c1067630/) | MP3 · 12 文件 | [官网](https://pan.fullday.cn/r/res-c1067630/) | [夸克网盘](https://pan.quark.cn/s/5e3bd96936ba) |
-| 180 | [笑声合集·音效素材包](https://pan.fullday.cn/r/res-8a6e9492/) | WAV · 8 文件 | [官网](https://pan.fullday.cn/r/res-8a6e9492/) | [夸克网盘](https://pan.quark.cn/s/bd28dbd03a60) |
-| 181 | [水声专辑·音效素材包](https://pan.fullday.cn/r/res-d095ca5e/) | WAV · 12 文件 | [官网](https://pan.fullday.cn/r/res-d095ca5e/) | [夸克网盘](https://pan.quark.cn/s/3ab028faf454) |
-| 182 | [手机,相机,短信,铃声·音效素材包](https://pan.fullday.cn/r/res-b2ce0bb2/) | MP3 · 12 文件 | [官网](https://pan.fullday.cn/r/res-b2ce0bb2/) | [夸克网盘](https://pan.quark.cn/s/f1f909cea079) |
-| 183 | [生活,人类相关·音效素材包](https://pan.fullday.cn/r/res-08e3621d/) | MP3 · 12 文件 | [官网](https://pan.fullday.cn/r/res-08e3621d/) | [夸克网盘](https://pan.quark.cn/s/8be926484000) |
-| 184 | [沙沙(MP3)](https://pan.fullday.cn/r/mp3-01899cf7/) | MP3 · 1 文件 · 47.8 KB | [官网](https://pan.fullday.cn/r/mp3-01899cf7/) | [夸克网盘](https://pan.quark.cn/s/e41bc23d7882) |
-| 185 | [燃烧之火(MP3)](https://pan.fullday.cn/r/mp3-e1e17933/) | MP3 · 1 文件 · 118 KB | [官网](https://pan.fullday.cn/r/mp3-e1e17933/) | [夸克网盘](https://pan.quark.cn/s/9d71d5868835) |
-| 186 | [静音1分钟(MP3)](https://pan.fullday.cn/r/1-mp3-c8f49366/) | MP3 · 1 文件 · 235 KB | [官网](https://pan.fullday.cn/r/1-mp3-c8f49366/) | [夸克网盘](https://pan.quark.cn/s/fcfadb6d87eb) |
-| 187 | [刺耳的噪音声(WAV)](https://pan.fullday.cn/r/wav-71a533ce/) | WAV · 1 文件 · 87.9 KB | [官网](https://pan.fullday.cn/r/wav-71a533ce/) | [夸克网盘](https://pan.quark.cn/s/6bca023cc245) |
-| 188 | [ASMR【鸡皮疙瘩】小姐姐 触摸 刮擦 挤压 刷涂 声音 - 1.【鸡皮疙瘩】小姐姐 触摸 刮擦 挤压 刷涂(Av37397710,P1)(MP3)](https://pan.fullday.cn/r/asmr-1-av37397710-p1-mp3-7f733419/) | MP3 · 1 文件 · 41.7 MB | [官网](https://pan.fullday.cn/r/asmr-1-av37397710-p1-mp3-7f733419/) | [夸克网盘](https://pan.quark.cn/s/568dd2c31137) |
-| 189 | [五一劳动节海报PSD素材包(2024目录)](https://pan.fullday.cn/r/psd-2024-e4e5f508/) | PSD · 12 文件 | [官网](https://pan.fullday.cn/r/psd-2024-e4e5f508/) | [夸克网盘](https://pan.quark.cn/s/96caff2f468e) |
-| 190 | [酷炫,电影,预告片·音效素材包](https://pan.fullday.cn/r/res-3c1b86ea/) | MP3 · 12 文件 | [官网](https://pan.fullday.cn/r/res-3c1b86ea/) | [夸克网盘](https://pan.quark.cn/s/a68cc01d06f7) |
-| 191 | [科幻,机器人,电磁脉冲·音效素材包](https://pan.fullday.cn/r/res-21890f45/) | MP3 · 12 文件 | [官网](https://pan.fullday.cn/r/res-21890f45/) | [夸克网盘](https://pan.quark.cn/s/28e84a2d8103) |
-| 192 | [交通工具合集·音效素材包](https://pan.fullday.cn/r/res-d10a27ea/) | MP3 · 12 文件 | [官网](https://pan.fullday.cn/r/res-d10a27ea/) | [夸克网盘](https://pan.quark.cn/s/5f42dcbd5b45) |
-| 193 | [大自然,下雨,刮风·音效素材包](https://pan.fullday.cn/r/res-698e31cd/) | WAV · 12 文件 | [官网](https://pan.fullday.cn/r/res-698e31cd/) | [夸克网盘](https://pan.quark.cn/s/e40323683bc1) |
-| 194 | [动物专辑·音效素材包](https://pan.fullday.cn/r/res-9cafe39b/) | MP3 · 12 文件 | [官网](https://pan.fullday.cn/r/res-9cafe39b/) | [夸克网盘](https://pan.quark.cn/s/4572611ccde0) |
-| 195 | [叮的一声·音效素材包](https://pan.fullday.cn/r/res-57626db0/) | MP3 · 8 文件 | [官网](https://pan.fullday.cn/r/res-57626db0/) | [夸克网盘](https://pan.quark.cn/s/c3151718c749) |
-| 196 | [城市,街道·音效素材包](https://pan.fullday.cn/r/res-85b03370/) | MP3 · 12 文件 | [官网](https://pan.fullday.cn/r/res-85b03370/) | [夸克网盘](https://pan.quark.cn/s/4a5796d24aba) |
-| 197 | [全能剪辑训练营资料(思维、调色与拍摄)](https://pan.fullday.cn/r/res-297b7c30/) | MP4 · 17 文件 · 2.50 GB | [官网](https://pan.fullday.cn/r/res-297b7c30/) | [夸克网盘](https://pan.quark.cn/s/df08e776b171) |
-| 198 | [达芬奇全流程核心课程(视频+素材)](https://pan.fullday.cn/r/res-f7566b7f/) | 9 文件 · 37.8 GB | [官网](https://pan.fullday.cn/r/res-f7566b7f/) | [夸克网盘](https://pan.quark.cn/s/4cf4f670ee45) |
+| 172 | [综艺,搞笑,娱乐·音效素材包](https://pan.fullday.cn/r/res-9ef17e1d/) | TXT · 12 文件 | [官网](https://pan.fullday.cn/r/res-9ef17e1d/) | [夸克网盘](https://pan.quark.cn/s/a54bac72e6a9) |
+| 173 | [全能剪辑训练营资料(思维、调色与拍摄)](https://pan.fullday.cn/r/res-297b7c30/) | MP4 · 17 文件 · 2.50 GB | [官网](https://pan.fullday.cn/r/res-297b7c30/) | [夸克网盘](https://pan.quark.cn/s/df08e776b171) |
+| 174 | [达芬奇全流程核心课程(视频+素材)](https://pan.fullday.cn/r/res-f7566b7f/) | 9 文件 · 37.8 GB | [官网](https://pan.fullday.cn/r/res-f7566b7f/) | [夸克网盘](https://pan.quark.cn/s/4cf4f670ee45) |
