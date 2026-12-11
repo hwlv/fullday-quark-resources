@@ -65,7 +65,7 @@
 | 255 | [正面管教(EPUB/PDF)](https://pan.fullday.cn/r/epub-pdf-70f9d663/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-pdf-70f9d663/) | [夸克网盘](https://pan.quark.cn/s/cf6c01926271) |
 | 256 | [经济学(PDF)](https://pan.fullday.cn/r/pdf-21d5fd0c/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-21d5fd0c/) | [夸克网盘](https://pan.quark.cn/s/46ebc8cd58ab) |
 | 257 | [第一本经济学(PDF)](https://pan.fullday.cn/r/pdf-04bb4186/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-04bb4186/) | [夸克网盘](https://pan.quark.cn/s/4784ceebb6bf) |
-| 258 | [薛兆丰经济学讲义(PDF)](https://pan.fullday.cn/r/pdf-88589979/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-88589979/) | [夸克网盘](https://pan.quark.cn/s/b784e2335e22) |
+| 258 | [薛兆丰经济学讲义(PDF)](../../items/docs/%E8%96%9B%E5%85%86%E4%B8%B0%E7%BB%8F%E6%B5%8E%E5%AD%A6%E8%AE%B2%E4%B9%89-PDF-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-88589979/) | [夸克网盘](https://pan.quark.cn/s/b784e2335e22) |
 | 259 | [AI时代生存手册:零基础掌握DeepSeek(EPUB)](https://pan.fullday.cn/r/ai-deepseek-epub-370cfe0a/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-deepseek-epub-370cfe0a/) | [夸克网盘](https://pan.quark.cn/s/898fe4285e59) |
 | 260 | [从0到1:开启商业与未来的秘密(EPUB)](https://pan.fullday.cn/r/0-1-epub-589c3547/) | 1 文件 | [官网](https://pan.fullday.cn/r/0-1-epub-589c3547/) | [夸克网盘](https://pan.quark.cn/s/2aa2200b6591) |
 | 261 | [齐民要术(EPUB)](https://pan.fullday.cn/r/epub-9891f654/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-9891f654/) | [夸克网盘](https://pan.quark.cn/s/710c1ac9b432) |

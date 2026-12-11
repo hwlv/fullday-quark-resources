@@ -6,7 +6,7 @@
 
 | # | 资源名称 | 规格 | 档案页 | 网盘链接 |
 | ---: | --- | --- | --- | --- |
-| 1 | [P站（Pixiv）精选日系美图壁纸全集（3670张 / 16GB）](https://pan.fullday.cn/r/pixiv-jp-illustrations-3670p-16gb/) | JPG · 3669 文件 · 16.2 GB | [官网](https://pan.fullday.cn/r/pixiv-jp-illustrations-3670p-16gb/) | [夸克网盘](https://pan.quark.cn/s/78e7d5a4e3be) |
+| 1 | [P站（Pixiv）精选日系美图壁纸全集（3670张 / 16GB）](../../items/photos/P%E7%AB%99-Pixiv-%E7%B2%BE%E9%80%89%E6%97%A5%E7%B3%BB%E7%BE%8E%E5%9B%BE%E5%A3%81%E7%BA%B8%E5%85%A8%E9%9B%86-3670%E5%BC%A0-16GB-jpg-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | JPG · 3669 文件 · 16.2 GB | [官网](https://pan.fullday.cn/r/pixiv-jp-illustrations-3670p-16gb/) | [夸克网盘](https://pan.quark.cn/s/78e7d5a4e3be) |
 | 2 | [westofworld 韩系胶片人像写真摄影全集（1282P）](../../items/photos/westofworld-%E9%9F%A9%E7%B3%BB%E8%83%B6%E7%89%87%E4%BA%BA%E5%83%8F%E5%86%99%E7%9C%9F%E6%91%84%E5%BD%B1%E5%85%A8%E9%9B%86-1282P-jpg-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | JPG · 1285 文件 · 392 MB | [官网](https://pan.fullday.cn/r/westofworld-kr-film-portraits-1282p/) | [夸克网盘](https://pan.quark.cn/s/c25495c19471) |
 | 3 | [《欧美时尚摆姿精选 Pose 500》超模人像造型画册PDF](https://pan.fullday.cn/r/western-fashion-pose-500-album/) | PDF · 1 文件 · 26.2 MB | [官网](https://pan.fullday.cn/r/western-fashion-pose-500-album/) | [夸克网盘](https://pan.quark.cn/s/b4dc88cdbeb3) |
 | 4 | [欧美外模女装时尚穿搭摄影高清原片（JPG+CR2原片）](https://pan.fullday.cn/r/western-model-fashion-lookbook-photos/) | JPG · 24 文件 · 366 MB | [官网](https://pan.fullday.cn/r/western-model-fashion-lookbook-photos/) | [夸克网盘](https://pan.quark.cn/s/cf9c3cf6dcdc) |
