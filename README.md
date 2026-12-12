@@ -1,6 +1,6 @@
 # 天天资源 · 夸克网盘分模块资源索引库
 
-> 收录 **4,747** 条有效归档索引（最近更新：**2026-12-10**） · 主站检索：**[pan.fullday.cn](https://pan.fullday.cn/)** · [全站搜索](https://pan.fullday.cn/search/) · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 收录 **4,261** 条有效归档索引（最近更新：**2026-12-12**） · 主站检索：**[pan.fullday.cn](https://pan.fullday.cn/)** · [全站搜索](https://pan.fullday.cn/search/) · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 本仓库为 **[天天资源（pan.fullday.cn）](https://pan.fullday.cn/)** 的 GitHub 分模块纯静态索引镜像，每日自动增量同步有效 **夸克网盘 / 迅雷云盘** 分享链接与目录摘要：
 
@@ -14,37 +14,37 @@
 
 | 模块 | 收录数 | 内容说明 | GitHub 目录 | 官网入口 |
 | --- | ---: | --- | --- | --- |
-| **热门小说 TXT** | 247 | 完结网络小说与精校分章 TXT 目录索引（仅索引与网盘链接，不含正文文件） | [浏览全部](./modules/novels/README.md) | [主站](https://pan.fullday.cn/t/hot-novels-txt/) |
-| **电子书刊** | 1279 | 经管社科、文学历史、人物传记、期刊杂志与多格式电子书索引 | [浏览全部](./modules/ebooks/README.md) | [主站](https://pan.fullday.cn/c/ebooks/) · [天天书阁](https://pan-books.fullday.cn/) |
-| **外语学习** | 851 | 英语四六级、考研英语、雅思托福、词典与小语种学习资料 | [浏览全部](./modules/languages/README.md) | [主站](https://pan.fullday.cn/c/languages/) · [天天外语](https://pan-lang.fullday.cn/) |
-| **AI 与软件** | 298 | AI 工具、开源软件镜像、Mac/Win 效率应用与编程开发资料 | [浏览全部](./modules/ai-tech/README.md) | [主站](https://pan.fullday.cn/c/ai-tech/) · [天天技库](https://pan-tech.fullday.cn/) |
+| **热门小说 TXT** | 151 | 完结网络小说与精校分章 TXT 目录索引（仅索引与网盘链接，不含正文文件） | [浏览全部](./modules/novels/README.md) | [主站](https://pan.fullday.cn/t/hot-novels-txt/) |
+| **电子书刊** | 1107 | 经管社科、文学历史、人物传记、期刊杂志与多格式电子书索引 | [浏览全部](./modules/ebooks/README.md) | [主站](https://pan.fullday.cn/c/ebooks/) · [天天书阁](https://pan-books.fullday.cn/) |
+| **外语学习** | 843 | 英语四六级、考研英语、雅思托福、词典与小语种学习资料 | [浏览全部](./modules/languages/README.md) | [主站](https://pan.fullday.cn/c/languages/) · [天天外语](https://pan-lang.fullday.cn/) |
+| **AI 与软件** | 293 | AI 工具、开源软件镜像、Mac/Win 效率应用与编程开发资料 | [浏览全部](./modules/ai-tech/README.md) | [主站](https://pan.fullday.cn/c/ai-tech/) · [天天技库](https://pan-tech.fullday.cn/) |
 | **教程考证** | 243 | 职业资格考证、考研真题、建筑财会与系统技术学习资料 | [浏览全部](./modules/courses/README.md) | [主站](https://pan.fullday.cn/c/courses/) · [天天技库](https://pan-tech.fullday.cn/) |
-| **电子资料** | 750 | 行业报告、办公模板、学习笔记与实用文档合集 | [浏览全部](./modules/docs/README.md) | [主站](https://pan.fullday.cn/c/docs/) |
-| **设计素材** | 174 | 字体图标、UI/平面模板、剪辑音效与创意设计素材 | [浏览全部](./modules/design-media/README.md) | [主站](https://pan.fullday.cn/c/design-media/) |
-| **电影与纪录片** | 238 | 高分电影、纪录片与非美剧剧集目录索引（已按规则自动排除全部美剧） | [浏览全部](./modules/movies/README.md) | [主站](https://pan.fullday.cn/c/movies/) · [天天视听](https://pan-media.fullday.cn/) |
-| **动漫漫画** | 177 | 国漫番剧、剧场版动画、少儿启蒙动画与漫画合集索引 | [浏览全部](./modules/anime/README.md) | [主站](https://pan.fullday.cn/c/anime/) · [天天视听](https://pan-media.fullday.cn/) |
+| **电子资料** | 554 | 行业报告、办公模板、学习笔记与实用文档合集 | [浏览全部](./modules/docs/README.md) | [主站](https://pan.fullday.cn/c/docs/) |
+| **设计素材** | 172 | 字体图标、UI/平面模板、剪辑音效与创意设计素材 | [浏览全部](./modules/design-media/README.md) | [主站](https://pan.fullday.cn/c/design-media/) |
+| **电影与纪录片** | 236 | 高分电影、纪录片与非美剧剧集目录索引（已按规则自动排除全部美剧） | [浏览全部](./modules/movies/README.md) | [主站](https://pan.fullday.cn/c/movies/) · [天天视听](https://pan-media.fullday.cn/) |
+| **动漫漫画** | 178 | 国漫番剧、剧场版动画、少儿启蒙动画与漫画合集索引 | [浏览全部](./modules/anime/README.md) | [主站](https://pan.fullday.cn/c/anime/) · [天天视听](https://pan-media.fullday.cn/) |
 | **音乐有声** | 331 | 无损音乐合辑、车载热歌歌单、经典专辑与有声读物 | [浏览全部](./modules/music/README.md) | [主站](https://pan.fullday.cn/c/music/) |
-| **游戏桌游** | 136 | 经典单机资源、桌游聚会玩法资料与攻略合集 | [浏览全部](./modules/games-party/README.md) | [主站](https://pan.fullday.cn/c/games-party/) |
+| **游戏桌游** | 130 | 经典单机资源、桌游聚会玩法资料与攻略合集 | [浏览全部](./modules/games-party/README.md) | [主站](https://pan.fullday.cn/c/games-party/) |
 | **精选图集** | 23 | 高清壁纸、摄影作品与视觉参考图集 | [浏览全部](./modules/photos/README.md) | [主站](https://pan.fullday.cn/c/photos/) |
 
 ## 最近每日更新
 
 > 完整归档见 [daily/README.md](./daily/README.md)
 
+- **2026-12-12**（+3 条）：[查看当日夸克清单](./daily/2026-12-12.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-12/)
 - **2026-12-10**（+8 条）：[查看当日夸克清单](./daily/2026-12-10.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-10/)
-- **2026-12-09**（+28 条）：[查看当日夸克清单](./daily/2026-12-09.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-09/)
+- **2026-12-09**（+27 条）：[查看当日夸克清单](./daily/2026-12-09.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-09/)
 - **2026-12-08**（+9 条）：[查看当日夸克清单](./daily/2026-12-08.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-08/)
-- **2026-12-07**（+152 条）：[查看当日夸克清单](./daily/2026-12-07.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-07/)
-- **2026-12-06**（+76 条）：[查看当日夸克清单](./daily/2026-12-06.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-06/)
+- **2026-12-07**（+102 条）：[查看当日夸克清单](./daily/2026-12-07.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-07/)
+- **2026-12-06**（+66 条）：[查看当日夸克清单](./daily/2026-12-06.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-06/)
 - **2026-12-05**（+42 条）：[查看当日夸克清单](./daily/2026-12-05.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-05/)
-- **2026-12-04**（+115 条）：[查看当日夸克清单](./daily/2026-12-04.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-04/)
+- **2026-12-04**（+80 条）：[查看当日夸克清单](./daily/2026-12-04.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-04/)
 - **2026-12-03**（+99 条）：[查看当日夸克清单](./daily/2026-12-03.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-03/)
 - **2026-12-02**（+77 条）：[查看当日夸克清单](./daily/2026-12-02.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-02/)
 - **2026-12-01**（+97 条）：[查看当日夸克清单](./daily/2026-12-01.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-01/)
 - **2026-11-30**（+82 条）：[查看当日夸克清单](./daily/2026-11-30.md) · [官网当日页](https://pan.fullday.cn/daily/2026-11-30/)
 - **2026-11-29**（+99 条）：[查看当日夸克清单](./daily/2026-11-29.md) · [官网当日页](https://pan.fullday.cn/daily/2026-11-29/)
-- **2026-11-28**（+98 条）：[查看当日夸克清单](./daily/2026-11-28.md) · [官网当日页](https://pan.fullday.cn/daily/2026-11-28/)
-- **2026-11-27**（+98 条）：[查看当日夸克清单](./daily/2026-11-27.md) · [官网当日页](https://pan.fullday.cn/daily/2026-11-27/)
+- **2026-11-28**（+97 条）：[查看当日夸克清单](./daily/2026-11-28.md) · [官网当日页](https://pan.fullday.cn/daily/2026-11-28/)
 
 ## 精选单品目录页（每日匀速增补）
 

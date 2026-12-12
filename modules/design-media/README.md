@@ -2,7 +2,7 @@
 
 [← 返回总导航](../../README.md) · [官网「设计素材」分类](https://pan.fullday.cn/c/design-media/) · [全站搜索](https://pan.fullday.cn/search/)
 
-> 字体图标、UI/平面模板、剪辑音效与创意设计素材。本模块共 **174** 条索引（当前第 1 / 1 页）。
+> 字体图标、UI/平面模板、剪辑音效与创意设计素材。本模块共 **172** 条索引（当前第 1 / 1 页）。
 
 | # | 资源名称 | 规格 | 档案页 | 网盘链接 |
 | ---: | --- | --- | --- | --- |
@@ -175,8 +175,6 @@
 | 167 | [Blender三辅二《逃离妖市》场景概念原画创作教程](https://pan.fullday.cn/r/blender-c4ec8124/) | JPG · 120 文件 · 14.4 GB | [官网](https://pan.fullday.cn/r/blender-c4ec8124/) | [夸克网盘](https://pan.quark.cn/s/e9b75ae2cd17) |
 | 168 | [后浪电影:零基础用Blender创作电影分镜设计教程](https://pan.fullday.cn/r/blender-498ebd70/) | MP4 · 9 文件 · 3.39 GB | [官网](https://pan.fullday.cn/r/blender-498ebd70/) | [夸克网盘](https://pan.quark.cn/s/1753efed345a) |
 | 169 | [Blender概念动画全流程教程:吉卜力风格场景制作](https://pan.fullday.cn/r/blender-8323d11e/) | MP4 · 49 文件 · 4.37 GB | [官网](https://pan.fullday.cn/r/blender-8323d11e/) | [夸克网盘](https://pan.quark.cn/s/7fc71dfc59ad) |
-| 170 | [3D建模代做与Blender定制制作](https://pan.fullday.cn/r/3d-blender-eb9ec033/) | 1 文件 | [官网](https://pan.fullday.cn/r/3d-blender-eb9ec033/) | [夸克网盘](https://pan.quark.cn/s/fd43758b97f9) |
-| 171 | [剪映中文精选手写字体合集(一键导入让视频字幕更有温度)](https://pan.fullday.cn/r/res-c63d1f83/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-c63d1f83/) | [夸克网盘](https://pan.quark.cn/s/fa920fe11fa2) |
-| 172 | [综艺,搞笑,娱乐·音效素材包](https://pan.fullday.cn/r/res-9ef17e1d/) | TXT · 12 文件 | [官网](https://pan.fullday.cn/r/res-9ef17e1d/) | [夸克网盘](https://pan.quark.cn/s/a54bac72e6a9) |
-| 173 | [全能剪辑训练营资料(思维、调色与拍摄)](https://pan.fullday.cn/r/res-297b7c30/) | MP4 · 17 文件 · 2.50 GB | [官网](https://pan.fullday.cn/r/res-297b7c30/) | [夸克网盘](https://pan.quark.cn/s/df08e776b171) |
-| 174 | [达芬奇全流程核心课程(视频+素材)](https://pan.fullday.cn/r/res-f7566b7f/) | 9 文件 · 37.8 GB | [官网](https://pan.fullday.cn/r/res-f7566b7f/) | [夸克网盘](https://pan.quark.cn/s/4cf4f670ee45) |
+| 170 | [综艺,搞笑,娱乐·音效素材包](https://pan.fullday.cn/r/res-9ef17e1d/) | TXT · 12 文件 | [官网](https://pan.fullday.cn/r/res-9ef17e1d/) | [夸克网盘](https://pan.quark.cn/s/a54bac72e6a9) |
+| 171 | [全能剪辑训练营资料(思维、调色与拍摄)](https://pan.fullday.cn/r/res-297b7c30/) | MP4 · 17 文件 · 2.50 GB | [官网](https://pan.fullday.cn/r/res-297b7c30/) | [夸克网盘](https://pan.quark.cn/s/df08e776b171) |
+| 172 | [达芬奇全流程核心课程(视频+素材)](https://pan.fullday.cn/r/res-f7566b7f/) | 9 文件 · 37.8 GB | [官网](https://pan.fullday.cn/r/res-f7566b7f/) | [夸克网盘](https://pan.quark.cn/s/4cf4f670ee45) |

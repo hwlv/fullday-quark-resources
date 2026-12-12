@@ -2,7 +2,7 @@
 
 [← 返回总导航](../../README.md) · [官网「游戏桌游」分类](https://pan.fullday.cn/c/games-party/) · [全站搜索](https://pan.fullday.cn/search/)
 
-> 经典单机资源、桌游聚会玩法资料与攻略合集。本模块共 **136** 条索引（当前第 1 / 1 页）。
+> 经典单机资源、桌游聚会玩法资料与攻略合集。本模块共 **130** 条索引（当前第 1 / 1 页）。
 
 | # | 资源名称 | 规格 | 档案页 | 网盘链接 |
 | ---: | --- | --- | --- | --- |
@@ -54,91 +54,85 @@
 | 46 | [名捕4-皇宫 7人开放](https://pan.fullday.cn/r/4-7-5a2c1349/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/4-7-5a2c1349/) | [夸克网盘](https://pan.quark.cn/s/f24ab209c223) |
 | 47 | [幽灵特快 7人开放](https://pan.fullday.cn/r/7-6c37554a/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/7-6c37554a/) | [夸克网盘](https://pan.quark.cn/s/ae60ad05d503) |
 | 48 | [未完结的爱 7人开放](https://pan.fullday.cn/r/7-5d148dc1/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/7-5d148dc1/) | [夸克网盘](https://pan.quark.cn/s/84f9fd81e3f2) |
-| 49 | [丹水山庄 7人开放](https://pan.fullday.cn/r/7-95024675/) | PDF · 1 文件 | [官网](https://pan.fullday.cn/r/7-95024675/) | [夸克网盘](https://pan.quark.cn/s/76652d115d43) |
-| 50 | [弈剑诀 7人开放](https://pan.fullday.cn/r/7-7320f668/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/7-7320f668/) | [夸克网盘](https://pan.quark.cn/s/b8c44e8393e5) |
-| 51 | [血色牌局 7人开放](https://pan.fullday.cn/r/7-13416f82/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/7-13416f82/) | [夸克网盘](https://pan.quark.cn/s/d353b8a56dc4) |
-| 52 | [津门遗云 7人开放](https://pan.fullday.cn/r/7-5a8462d7/) | DOCX · 5 文件 | [官网](https://pan.fullday.cn/r/7-5a8462d7/) | [夸克网盘](https://pan.quark.cn/s/58e875b188e2) |
-| 53 | [禁锢之塔 7人半开放](https://pan.fullday.cn/r/7-83aa6d07/) | PDF · 4 文件 | [官网](https://pan.fullday.cn/r/7-83aa6d07/) | [夸克网盘](https://pan.quark.cn/s/ce7dec754058) |
-| 54 | [修玛疑案 7人半开放](https://pan.fullday.cn/r/7-26419459/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/7-26419459/) | [夸克网盘](https://pan.quark.cn/s/6fc8cadf8eeb) |
-| 55 | [绝命派对 7人封闭](https://pan.fullday.cn/r/7-9386e03c/) | PDF · 4 文件 | [官网](https://pan.fullday.cn/r/7-9386e03c/) | [夸克网盘](https://pan.quark.cn/s/e1877ed84a0d) |
-| 56 | [加勒比海悲剧 7人封闭本](https://pan.fullday.cn/r/7-c12297e6/) | PDF · 2 文件 | [官网](https://pan.fullday.cn/r/7-c12297e6/) | [夸克网盘](https://pan.quark.cn/s/307e04b86aed) |
-| 57 | [南瓜投毒者 7人封闭](https://pan.fullday.cn/r/7-04790a6f/) | PDF · 4 文件 | [官网](https://pan.fullday.cn/r/7-04790a6f/) | [夸克网盘](https://pan.quark.cn/s/640983283d74) |
-| 58 | [奥伯利庄园 7人封闭](https://pan.fullday.cn/r/7-71ebacd4/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/7-71ebacd4/) | [夸克网盘](https://pan.quark.cn/s/e747f22d4827) |
-| 59 | [致命遗嘱 6-11开放](https://pan.fullday.cn/r/6-11-2d1d5f52/) | PDF · 4 文件 | [官网](https://pan.fullday.cn/r/6-11-2d1d5f52/) | [夸克网盘](https://pan.quark.cn/s/00254b29b591) |
-| 60 | [酒红色的谋杀6-8人封闭](https://pan.fullday.cn/r/6-8-0c2b4ca1/) | PDF · 12 文件 | [官网](https://pan.fullday.cn/r/6-8-0c2b4ca1/) | [夸克网盘](https://pan.quark.cn/s/948b644104a9) |
-| 61 | [万灵血6-7人开放](https://pan.fullday.cn/r/6-7-3233d687/) | DOCX · 11 文件 | [官网](https://pan.fullday.cn/r/6-7-3233d687/) | [夸克网盘](https://pan.quark.cn/s/3ea2401f32d7) |
-| 62 | [凝视深渊 6-7人开放](https://pan.fullday.cn/r/6-7-c1e7a7e5/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-c1e7a7e5/) | [夸克网盘](https://pan.quark.cn/s/4ef33fca0a97) |
-| 63 | [古堡迷踪 6-7人开放](https://pan.fullday.cn/r/6-7-fbf2f05f/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-fbf2f05f/) | [夸克网盘](https://pan.quark.cn/s/ded746455790) |
-| 64 | [生死道 6-7人开放](https://pan.fullday.cn/r/6-7-097cdcc3/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-097cdcc3/) | [夸克网盘](https://pan.quark.cn/s/f928bd57f15c) |
-| 65 | [兽心 6-7人开放](https://pan.fullday.cn/r/6-7-75350091/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/6-7-75350091/) | [夸克网盘](https://pan.quark.cn/s/e7b5b24a7ac9) |
-| 66 | [雨中的钟楼 6-7人开放](https://pan.fullday.cn/r/6-7-98bcf4e6/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-98bcf4e6/) | [夸克网盘](https://pan.quark.cn/s/696e9cc8d589) |
-| 67 | [大名青龙街 6~7开放](https://pan.fullday.cn/r/6-7-a9a4ab04/) | DOC · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-a9a4ab04/) | [夸克网盘](https://pan.quark.cn/s/44b5ce4f397a) |
-| 68 | [死去的女儿 6~7开放](https://pan.fullday.cn/r/6-7-aff69d6b/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/6-7-aff69d6b/) | [夸克网盘](https://pan.quark.cn/s/1aa1dfa37a68) |
-| 69 | [人间 6-7人封闭](https://pan.fullday.cn/r/6-7-dd44d875/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-dd44d875/) | [夸克网盘](https://pan.quark.cn/s/8bd0d82b2536) |
-| 70 | [光棍节血案 6人开放](https://pan.fullday.cn/r/6-f4972b86/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-f4972b86/) | [夸克网盘](https://pan.quark.cn/s/6baa15cba876) |
-| 71 | [穿越时空的爱 6人半开放](https://pan.fullday.cn/r/6-bf2792f6/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-bf2792f6/) | [夸克网盘](https://pan.quark.cn/s/4fe029097480) |
-| 72 | [电梯惊魂 6人开放](https://pan.fullday.cn/r/6-f04a76c0/) | DOCX · 1 文件 | [官网](https://pan.fullday.cn/r/6-f04a76c0/) | [夸克网盘](https://pan.quark.cn/s/64f78ad351d6) |
-| 73 | [中央贸易公司杀人事件 6人开放](https://pan.fullday.cn/r/6-8ad3cfea/) | PDF · 1 文件 | [官网](https://pan.fullday.cn/r/6-8ad3cfea/) | [夸克网盘](https://pan.quark.cn/s/c9227f5697a9) |
-| 74 | [怪病侵袭 6人开放](https://pan.fullday.cn/r/6-712aed78/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-712aed78/) | [夸克网盘](https://pan.quark.cn/s/587c097ddf1b) |
-| 75 | [塞西尔迷雾 6人开放](https://pan.fullday.cn/r/6-a1f3c118/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-a1f3c118/) | [夸克网盘](https://pan.quark.cn/s/720fbf939064) |
-| 76 | [神秘研究所 6人开放](https://pan.fullday.cn/r/6-e0877b01/) | DOC · 3 文件 | [官网](https://pan.fullday.cn/r/6-e0877b01/) | [夸克网盘](https://pan.quark.cn/s/7ebd275d3cbe) |
-| 77 | [傀儡的记忆 6人开放](https://pan.fullday.cn/r/6-7916ba2c/) | PDF · 7 文件 | [官网](https://pan.fullday.cn/r/6-7916ba2c/) | [夸克网盘](https://pan.quark.cn/s/c8c049747da5) |
-| 78 | [怒海余生 6人开放](https://pan.fullday.cn/r/6-3a1dcf60/) | PDF · 1 文件 | [官网](https://pan.fullday.cn/r/6-3a1dcf60/) | [夸克网盘](https://pan.quark.cn/s/ae8f2c1c76f0) |
-| 79 | [死亡致意 6人开放](https://pan.fullday.cn/r/6-53d39a47/) | PDF · 5 文件 | [官网](https://pan.fullday.cn/r/6-53d39a47/) | [夸克网盘](https://pan.quark.cn/s/db6060f9cd80) |
-| 80 | [美术室杀人事件 6人开放](https://pan.fullday.cn/r/6-2c58e024/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/6-2c58e024/) | [夸克网盘](https://pan.quark.cn/s/4195c1b6a0c4) |
-| 81 | [电梯恶魔 6人封闭](https://pan.fullday.cn/r/6-53c881ae/) | DOC · 3 文件 | [官网](https://pan.fullday.cn/r/6-53c881ae/) | [夸克网盘](https://pan.quark.cn/s/b4d8887897fe) |
-| 82 | [米兰凶杀案 6人封闭式](https://pan.fullday.cn/r/6-5d5d4371/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/6-5d5d4371/) | [夸克网盘](https://pan.quark.cn/s/85671a147938) |
-| 83 | [夜总会杀人夜 6人封闭本](https://pan.fullday.cn/r/6-07197727/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/6-07197727/) | [夸克网盘](https://pan.quark.cn/s/81bc3699fd0b) |
-| 84 | [老烟枪 6人封闭本](https://pan.fullday.cn/r/6-31aa6e82/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/6-31aa6e82/) | [夸克网盘](https://pan.quark.cn/s/90c2e911e725) |
-| 85 | [愤怒的葡萄 6人封闭](https://pan.fullday.cn/r/6-db80239d/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/6-db80239d/) | [夸克网盘](https://pan.quark.cn/s/a93aa888b648) |
-| 86 | [致命倒计时 6人封闭](https://pan.fullday.cn/r/6-415912cd/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/6-415912cd/) | [夸克网盘](https://pan.quark.cn/s/677dc146427b) |
-| 87 | [马戏团事件 6人封闭](https://pan.fullday.cn/r/6-62c73cba/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/6-62c73cba/) | [夸克网盘](https://pan.quark.cn/s/bc804234813f) |
-| 88 | [血海无涯 5-6人开放](https://pan.fullday.cn/r/5-6-c1b5149a/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-c1b5149a/) | [夸克网盘](https://pan.quark.cn/s/05c1e52ac6ed) |
-| 89 | [诛心太平间 5-6人开放](https://pan.fullday.cn/r/5-6-e8833ea7/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-e8833ea7/) | [夸克网盘](https://pan.quark.cn/s/29ea434b3f11) |
-| 90 | [和平饭店 5-6人开放](https://pan.fullday.cn/r/5-6-098b5676/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-098b5676/) | [夸克网盘](https://pan.quark.cn/s/91da03cf4b7f) |
-| 91 | [红影5-6人开放本](https://pan.fullday.cn/r/5-6-ec3845cc/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-ec3845cc/) | [夸克网盘](https://pan.quark.cn/s/38ce44a3421e) |
-| 92 | [校园不可思议事件 5-6人开放](https://pan.fullday.cn/r/5-6-fce3d0b3/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-fce3d0b3/) | [夸克网盘](https://pan.quark.cn/s/3bd5cb60e007) |
-| 93 | [庆典前夜5-6人开放](https://pan.fullday.cn/r/5-6-ee9b62a5/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-ee9b62a5/) | [夸克网盘](https://pan.quark.cn/s/9489add80f1b) |
-| 94 | [颍汝流风 5-6人开放](https://pan.fullday.cn/r/5-6-66eccae6/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-66eccae6/) | [夸克网盘](https://pan.quark.cn/s/347c5127ce8d) |
-| 95 | [渡厄 5-6人开放](https://pan.fullday.cn/r/5-6-414cff5f/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-414cff5f/) | [夸克网盘](https://pan.quark.cn/s/5384c766ebe3) |
-| 96 | [江夏劫 5-6人开放](https://pan.fullday.cn/r/5-6-3e1df12c/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-3e1df12c/) | [夸克网盘](https://pan.quark.cn/s/d641b2277b60) |
-| 97 | [西门变 5-6人开放](https://pan.fullday.cn/r/5-6-42bbbf09/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-42bbbf09/) | [夸克网盘](https://pan.quark.cn/s/bad5bda1bf2f) |
-| 98 | [雪玉山 5-6人开放](https://pan.fullday.cn/r/5-6-63e9c312/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-63e9c312/) | [夸克网盘](https://pan.quark.cn/s/b3bc737e35e9) |
-| 99 | [长生门 5-6人](https://pan.fullday.cn/r/5-6-8cb3a06c/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-8cb3a06c/) | [夸克网盘](https://pan.quark.cn/s/a271a75e8fe8) |
-| 100 | [富豪之死 5-6人开放](https://pan.fullday.cn/r/5-6-0c27bf8b/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-0c27bf8b/) | [夸克网盘](https://pan.quark.cn/s/94f60d73194a) |
-| 101 | [红楼梦中人 5-6人开放](https://pan.fullday.cn/r/5-6-df8315ca/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-df8315ca/) | [夸克网盘](https://pan.quark.cn/s/8971172d6667) |
-| 102 | [恐怖童谣(下)5-6人开放](https://pan.fullday.cn/r/5-6-c0f8fc87/) | PDF · 5 文件 | [官网](https://pan.fullday.cn/r/5-6-c0f8fc87/) | [夸克网盘](https://pan.quark.cn/s/6ac9b9932561) |
-| 103 | [恐怖童谣(上)5-6人开放](https://pan.fullday.cn/r/5-6-4172a669/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/5-6-4172a669/) | [夸克网盘](https://pan.quark.cn/s/bf4620ce7644) |
-| 104 | [滴血之瞳 5-6人开放](https://pan.fullday.cn/r/5-6-6d527836/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/5-6-6d527836/) | [夸克网盘](https://pan.quark.cn/s/0cf2e7956a14) |
-| 105 | [禁止入内 5-6人](https://pan.fullday.cn/r/5-6-00b5a636/) | PDF · 5 文件 | [官网](https://pan.fullday.cn/r/5-6-00b5a636/) | [夸克网盘](https://pan.quark.cn/s/ab35a85d8754) |
-| 106 | [漫画家之死 5-6开放](https://pan.fullday.cn/r/5-6-3a3fb959/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/5-6-3a3fb959/) | [夸克网盘](https://pan.quark.cn/s/8f08155a03cf) |
-| 107 | [惊魂首映 5-6人封闭](https://pan.fullday.cn/r/5-6-df54ec09/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-df54ec09/) | [夸克网盘](https://pan.quark.cn/s/1c178ab06981) |
-| 108 | [乐声 5-6人封闭](https://pan.fullday.cn/r/5-6-3b418d7e/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-3b418d7e/) | [夸克网盘](https://pan.quark.cn/s/d9d0f83f7c63) |
-| 109 | [夜袭 5-6人封闭](https://pan.fullday.cn/r/5-6-6269876c/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-6269876c/) | [夸克网盘](https://pan.quark.cn/s/3be5bd8e8825) |
-| 110 | [天命 5-6人封闭](https://pan.fullday.cn/r/5-6-d4302b8d/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-d4302b8d/) | [夸克网盘](https://pan.quark.cn/s/2235199f996c) |
-| 111 | [军师1 望明路 5-6人封闭](https://pan.fullday.cn/r/1-5-6-527838d7/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/1-5-6-527838d7/) | [夸克网盘](https://pan.quark.cn/s/a652ed31a6ad) |
-| 112 | [女演员之死 5-6人封闭](https://pan.fullday.cn/r/5-6-ddbfec72/) | PDF · 1 文件 | [官网](https://pan.fullday.cn/r/5-6-ddbfec72/) | [夸克网盘](https://pan.quark.cn/s/f5f13f9eb571) |
-| 113 | [十年 5人开放](https://pan.fullday.cn/r/5-aeafc7d2/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-aeafc7d2/) | [夸克网盘](https://pan.quark.cn/s/8ec084d3e48e) |
-| 114 | [东方之星游轮续集 5人开放](https://pan.fullday.cn/r/5-cd854355/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/5-cd854355/) | [夸克网盘](https://pan.quark.cn/s/45fee5ce716e) |
-| 115 | [东方之星号游轮事件 5人开放](https://pan.fullday.cn/r/5-a38688b8/) | PDF · 5 文件 | [官网](https://pan.fullday.cn/r/5-a38688b8/) | [夸克网盘](https://pan.quark.cn/s/f07f508099b9) |
-| 116 | [魔盗之殇 5人开放](https://pan.fullday.cn/r/5-936d5f82/) | PDF · 5 文件 | [官网](https://pan.fullday.cn/r/5-936d5f82/) | [夸克网盘](https://pan.quark.cn/s/40f22a8be3cb) |
-| 117 | [华丽的背后 5人开放](https://pan.fullday.cn/r/5-f80cba69/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-f80cba69/) | [夸克网盘](https://pan.quark.cn/s/4aee2538ced0) |
-| 118 | [致命圣诞节5人封闭](https://pan.fullday.cn/r/5-54694572/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-54694572/) | [夸克网盘](https://pan.quark.cn/s/caeece43026a) |
-| 119 | [上海滩杀人事件 5人封闭](https://pan.fullday.cn/r/5-93c3a9f7/) | PDF · 4 文件 | [官网](https://pan.fullday.cn/r/5-93c3a9f7/) | [夸克网盘](https://pan.quark.cn/s/ba97b3dd606a) |
-| 120 | [巴德将军的信 5人封闭](https://pan.fullday.cn/r/5-1990bcbb/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/5-1990bcbb/) | [夸克网盘](https://pan.quark.cn/s/c9bdde63b2d6) |
-| 121 | [人生考场 4-5人开放](https://pan.fullday.cn/r/4-5-4d171a14/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/4-5-4d171a14/) | [夸克网盘](https://pan.quark.cn/s/c65d53e7c7c1) |
-| 122 | [绝命阳光号 4-5人开放](https://pan.fullday.cn/r/4-5-896f2ac5/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/4-5-896f2ac5/) | [夸克网盘](https://pan.quark.cn/s/eed36853ab25) |
-| 123 | [无间旅途 4-5人开放](https://pan.fullday.cn/r/4-5-e3089a99/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/4-5-e3089a99/) | [夸克网盘](https://pan.quark.cn/s/089c6975b2fe) |
-| 124 | [致命喷泉 4-5人开放](https://pan.fullday.cn/r/4-5-6fe7cf93/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/4-5-6fe7cf93/) | [夸克网盘](https://pan.quark.cn/s/7db2f2e03aca) |
-| 125 | [病毒 4-5人开放本](https://pan.fullday.cn/r/4-5-7b31e2d4/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/4-5-7b31e2d4/) | [夸克网盘](https://pan.quark.cn/s/af1622a0b278) |
-| 126 | [人吃人 4-5人开放](https://pan.fullday.cn/r/4-5-c8df3336/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/4-5-c8df3336/) | [夸克网盘](https://pan.quark.cn/s/eebbc896f1cb) |
-| 127 | [江湖客栈开放 4人开放](https://pan.fullday.cn/r/4-191d08ba/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/4-191d08ba/) | [夸克网盘](https://pan.quark.cn/s/b432204f6dd4) |
-| 128 | [办公室谋杀案 4-5人封闭](https://pan.fullday.cn/r/4-5-e3fd86b7/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/4-5-e3fd86b7/) | [夸克网盘](https://pan.quark.cn/s/2d986b5b8643) |
-| 129 | [名捕3-龙门客栈 4人开放](https://pan.fullday.cn/r/3-4-abd93be2/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/3-4-abd93be2/) | [夸克网盘](https://pan.quark.cn/s/a5de1af2a3c7) |
-| 130 | [名捕2-千门宫 4人开放](https://pan.fullday.cn/r/2-4-a5b7c0de/) | DOCX · 2 文件 | [官网](https://pan.fullday.cn/r/2-4-a5b7c0de/) | [夸克网盘](https://pan.quark.cn/s/f436959b6a3a) |
-| 131 | [名捕1-铁鸡帮 4人开放](https://pan.fullday.cn/r/1-4-3d5c4339/) | DOCX · 1 文件 | [官网](https://pan.fullday.cn/r/1-4-3d5c4339/) | [夸克网盘](https://pan.quark.cn/s/22c304cb1fd8) |
-| 132 | [相府鱼美人2 4人开放](https://pan.fullday.cn/r/2-4-9c91995f/) | DOC · 2 文件 | [官网](https://pan.fullday.cn/r/2-4-9c91995f/) | [夸克网盘](https://pan.quark.cn/s/d48a26a879f7) |
-| 133 | [相府鱼美人1 4人开放](https://pan.fullday.cn/r/1-4-96faf78c/) | DOC · 2 文件 | [官网](https://pan.fullday.cn/r/1-4-96faf78c/) | [夸克网盘](https://pan.quark.cn/s/dfc9e07591fb) |
-| 134 | [西游记降魔之莲花精 4人封闭](https://pan.fullday.cn/r/4-56290c75/) | DOCX · 2 文件 | [官网](https://pan.fullday.cn/r/4-56290c75/) | [夸克网盘](https://pan.quark.cn/s/e315d0a30623) |
-| 135 | [大明星最后的演出 2人半开放](https://pan.fullday.cn/r/2-5537df8f/) | TXT · 5 文件 | [官网](https://pan.fullday.cn/r/2-5537df8f/) | [夸克网盘](https://pan.quark.cn/s/f572d497dbdc) |
-| 136 | [剧本杀剧本 100 套](https://pan.fullday.cn/r/100-1e024c6e/) | 1 文件 | [官网](https://pan.fullday.cn/r/100-1e024c6e/) | [夸克网盘](https://pan.quark.cn/s/924e2aefb1b2) |
+| 49 | [弈剑诀 7人开放](https://pan.fullday.cn/r/7-7320f668/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/7-7320f668/) | [夸克网盘](https://pan.quark.cn/s/b8c44e8393e5) |
+| 50 | [血色牌局 7人开放](https://pan.fullday.cn/r/7-13416f82/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/7-13416f82/) | [夸克网盘](https://pan.quark.cn/s/d353b8a56dc4) |
+| 51 | [津门遗云 7人开放](https://pan.fullday.cn/r/7-5a8462d7/) | DOCX · 5 文件 | [官网](https://pan.fullday.cn/r/7-5a8462d7/) | [夸克网盘](https://pan.quark.cn/s/58e875b188e2) |
+| 52 | [禁锢之塔 7人半开放](https://pan.fullday.cn/r/7-83aa6d07/) | PDF · 4 文件 | [官网](https://pan.fullday.cn/r/7-83aa6d07/) | [夸克网盘](https://pan.quark.cn/s/ce7dec754058) |
+| 53 | [修玛疑案 7人半开放](https://pan.fullday.cn/r/7-26419459/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/7-26419459/) | [夸克网盘](https://pan.quark.cn/s/6fc8cadf8eeb) |
+| 54 | [绝命派对 7人封闭](https://pan.fullday.cn/r/7-9386e03c/) | PDF · 4 文件 | [官网](https://pan.fullday.cn/r/7-9386e03c/) | [夸克网盘](https://pan.quark.cn/s/e1877ed84a0d) |
+| 55 | [加勒比海悲剧 7人封闭本](https://pan.fullday.cn/r/7-c12297e6/) | PDF · 2 文件 | [官网](https://pan.fullday.cn/r/7-c12297e6/) | [夸克网盘](https://pan.quark.cn/s/307e04b86aed) |
+| 56 | [南瓜投毒者 7人封闭](https://pan.fullday.cn/r/7-04790a6f/) | PDF · 4 文件 | [官网](https://pan.fullday.cn/r/7-04790a6f/) | [夸克网盘](https://pan.quark.cn/s/640983283d74) |
+| 57 | [奥伯利庄园 7人封闭](https://pan.fullday.cn/r/7-71ebacd4/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/7-71ebacd4/) | [夸克网盘](https://pan.quark.cn/s/e747f22d4827) |
+| 58 | [致命遗嘱 6-11开放](https://pan.fullday.cn/r/6-11-2d1d5f52/) | PDF · 4 文件 | [官网](https://pan.fullday.cn/r/6-11-2d1d5f52/) | [夸克网盘](https://pan.quark.cn/s/00254b29b591) |
+| 59 | [酒红色的谋杀6-8人封闭](https://pan.fullday.cn/r/6-8-0c2b4ca1/) | PDF · 12 文件 | [官网](https://pan.fullday.cn/r/6-8-0c2b4ca1/) | [夸克网盘](https://pan.quark.cn/s/948b644104a9) |
+| 60 | [万灵血6-7人开放](https://pan.fullday.cn/r/6-7-3233d687/) | DOCX · 11 文件 | [官网](https://pan.fullday.cn/r/6-7-3233d687/) | [夸克网盘](https://pan.quark.cn/s/3ea2401f32d7) |
+| 61 | [凝视深渊 6-7人开放](https://pan.fullday.cn/r/6-7-c1e7a7e5/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-c1e7a7e5/) | [夸克网盘](https://pan.quark.cn/s/4ef33fca0a97) |
+| 62 | [古堡迷踪 6-7人开放](https://pan.fullday.cn/r/6-7-fbf2f05f/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-fbf2f05f/) | [夸克网盘](https://pan.quark.cn/s/ded746455790) |
+| 63 | [生死道 6-7人开放](https://pan.fullday.cn/r/6-7-097cdcc3/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-097cdcc3/) | [夸克网盘](https://pan.quark.cn/s/f928bd57f15c) |
+| 64 | [兽心 6-7人开放](https://pan.fullday.cn/r/6-7-75350091/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/6-7-75350091/) | [夸克网盘](https://pan.quark.cn/s/e7b5b24a7ac9) |
+| 65 | [雨中的钟楼 6-7人开放](https://pan.fullday.cn/r/6-7-98bcf4e6/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-98bcf4e6/) | [夸克网盘](https://pan.quark.cn/s/696e9cc8d589) |
+| 66 | [大名青龙街 6~7开放](https://pan.fullday.cn/r/6-7-a9a4ab04/) | DOC · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-a9a4ab04/) | [夸克网盘](https://pan.quark.cn/s/44b5ce4f397a) |
+| 67 | [死去的女儿 6~7开放](https://pan.fullday.cn/r/6-7-aff69d6b/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/6-7-aff69d6b/) | [夸克网盘](https://pan.quark.cn/s/1aa1dfa37a68) |
+| 68 | [人间 6-7人封闭](https://pan.fullday.cn/r/6-7-dd44d875/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-7-dd44d875/) | [夸克网盘](https://pan.quark.cn/s/8bd0d82b2536) |
+| 69 | [光棍节血案 6人开放](https://pan.fullday.cn/r/6-f4972b86/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-f4972b86/) | [夸克网盘](https://pan.quark.cn/s/6baa15cba876) |
+| 70 | [穿越时空的爱 6人半开放](https://pan.fullday.cn/r/6-bf2792f6/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-bf2792f6/) | [夸克网盘](https://pan.quark.cn/s/4fe029097480) |
+| 71 | [怪病侵袭 6人开放](https://pan.fullday.cn/r/6-712aed78/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-712aed78/) | [夸克网盘](https://pan.quark.cn/s/587c097ddf1b) |
+| 72 | [塞西尔迷雾 6人开放](https://pan.fullday.cn/r/6-a1f3c118/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/6-a1f3c118/) | [夸克网盘](https://pan.quark.cn/s/720fbf939064) |
+| 73 | [神秘研究所 6人开放](https://pan.fullday.cn/r/6-e0877b01/) | DOC · 3 文件 | [官网](https://pan.fullday.cn/r/6-e0877b01/) | [夸克网盘](https://pan.quark.cn/s/7ebd275d3cbe) |
+| 74 | [傀儡的记忆 6人开放](https://pan.fullday.cn/r/6-7916ba2c/) | PDF · 7 文件 | [官网](https://pan.fullday.cn/r/6-7916ba2c/) | [夸克网盘](https://pan.quark.cn/s/c8c049747da5) |
+| 75 | [死亡致意 6人开放](https://pan.fullday.cn/r/6-53d39a47/) | PDF · 5 文件 | [官网](https://pan.fullday.cn/r/6-53d39a47/) | [夸克网盘](https://pan.quark.cn/s/db6060f9cd80) |
+| 76 | [美术室杀人事件 6人开放](https://pan.fullday.cn/r/6-2c58e024/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/6-2c58e024/) | [夸克网盘](https://pan.quark.cn/s/4195c1b6a0c4) |
+| 77 | [电梯恶魔 6人封闭](https://pan.fullday.cn/r/6-53c881ae/) | DOC · 3 文件 | [官网](https://pan.fullday.cn/r/6-53c881ae/) | [夸克网盘](https://pan.quark.cn/s/b4d8887897fe) |
+| 78 | [米兰凶杀案 6人封闭式](https://pan.fullday.cn/r/6-5d5d4371/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/6-5d5d4371/) | [夸克网盘](https://pan.quark.cn/s/85671a147938) |
+| 79 | [夜总会杀人夜 6人封闭本](https://pan.fullday.cn/r/6-07197727/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/6-07197727/) | [夸克网盘](https://pan.quark.cn/s/81bc3699fd0b) |
+| 80 | [老烟枪 6人封闭本](https://pan.fullday.cn/r/6-31aa6e82/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/6-31aa6e82/) | [夸克网盘](https://pan.quark.cn/s/90c2e911e725) |
+| 81 | [愤怒的葡萄 6人封闭](https://pan.fullday.cn/r/6-db80239d/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/6-db80239d/) | [夸克网盘](https://pan.quark.cn/s/a93aa888b648) |
+| 82 | [致命倒计时 6人封闭](https://pan.fullday.cn/r/6-415912cd/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/6-415912cd/) | [夸克网盘](https://pan.quark.cn/s/677dc146427b) |
+| 83 | [马戏团事件 6人封闭](https://pan.fullday.cn/r/6-62c73cba/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/6-62c73cba/) | [夸克网盘](https://pan.quark.cn/s/bc804234813f) |
+| 84 | [血海无涯 5-6人开放](https://pan.fullday.cn/r/5-6-c1b5149a/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-c1b5149a/) | [夸克网盘](https://pan.quark.cn/s/05c1e52ac6ed) |
+| 85 | [诛心太平间 5-6人开放](https://pan.fullday.cn/r/5-6-e8833ea7/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-e8833ea7/) | [夸克网盘](https://pan.quark.cn/s/29ea434b3f11) |
+| 86 | [和平饭店 5-6人开放](https://pan.fullday.cn/r/5-6-098b5676/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-098b5676/) | [夸克网盘](https://pan.quark.cn/s/91da03cf4b7f) |
+| 87 | [红影5-6人开放本](https://pan.fullday.cn/r/5-6-ec3845cc/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-ec3845cc/) | [夸克网盘](https://pan.quark.cn/s/38ce44a3421e) |
+| 88 | [校园不可思议事件 5-6人开放](https://pan.fullday.cn/r/5-6-fce3d0b3/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-fce3d0b3/) | [夸克网盘](https://pan.quark.cn/s/3bd5cb60e007) |
+| 89 | [庆典前夜5-6人开放](https://pan.fullday.cn/r/5-6-ee9b62a5/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-ee9b62a5/) | [夸克网盘](https://pan.quark.cn/s/9489add80f1b) |
+| 90 | [颍汝流风 5-6人开放](https://pan.fullday.cn/r/5-6-66eccae6/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-66eccae6/) | [夸克网盘](https://pan.quark.cn/s/347c5127ce8d) |
+| 91 | [渡厄 5-6人开放](https://pan.fullday.cn/r/5-6-414cff5f/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-414cff5f/) | [夸克网盘](https://pan.quark.cn/s/5384c766ebe3) |
+| 92 | [江夏劫 5-6人开放](https://pan.fullday.cn/r/5-6-3e1df12c/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-3e1df12c/) | [夸克网盘](https://pan.quark.cn/s/d641b2277b60) |
+| 93 | [西门变 5-6人开放](https://pan.fullday.cn/r/5-6-42bbbf09/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-42bbbf09/) | [夸克网盘](https://pan.quark.cn/s/bad5bda1bf2f) |
+| 94 | [雪玉山 5-6人开放](https://pan.fullday.cn/r/5-6-63e9c312/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-63e9c312/) | [夸克网盘](https://pan.quark.cn/s/b3bc737e35e9) |
+| 95 | [长生门 5-6人](https://pan.fullday.cn/r/5-6-8cb3a06c/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-8cb3a06c/) | [夸克网盘](https://pan.quark.cn/s/a271a75e8fe8) |
+| 96 | [富豪之死 5-6人开放](https://pan.fullday.cn/r/5-6-0c27bf8b/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-0c27bf8b/) | [夸克网盘](https://pan.quark.cn/s/94f60d73194a) |
+| 97 | [红楼梦中人 5-6人开放](https://pan.fullday.cn/r/5-6-df8315ca/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-df8315ca/) | [夸克网盘](https://pan.quark.cn/s/8971172d6667) |
+| 98 | [恐怖童谣(下)5-6人开放](https://pan.fullday.cn/r/5-6-c0f8fc87/) | PDF · 5 文件 | [官网](https://pan.fullday.cn/r/5-6-c0f8fc87/) | [夸克网盘](https://pan.quark.cn/s/6ac9b9932561) |
+| 99 | [恐怖童谣(上)5-6人开放](https://pan.fullday.cn/r/5-6-4172a669/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/5-6-4172a669/) | [夸克网盘](https://pan.quark.cn/s/bf4620ce7644) |
+| 100 | [滴血之瞳 5-6人开放](https://pan.fullday.cn/r/5-6-6d527836/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/5-6-6d527836/) | [夸克网盘](https://pan.quark.cn/s/0cf2e7956a14) |
+| 101 | [禁止入内 5-6人](https://pan.fullday.cn/r/5-6-00b5a636/) | PDF · 5 文件 | [官网](https://pan.fullday.cn/r/5-6-00b5a636/) | [夸克网盘](https://pan.quark.cn/s/ab35a85d8754) |
+| 102 | [漫画家之死 5-6开放](https://pan.fullday.cn/r/5-6-3a3fb959/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/5-6-3a3fb959/) | [夸克网盘](https://pan.quark.cn/s/8f08155a03cf) |
+| 103 | [惊魂首映 5-6人封闭](https://pan.fullday.cn/r/5-6-df54ec09/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-df54ec09/) | [夸克网盘](https://pan.quark.cn/s/1c178ab06981) |
+| 104 | [乐声 5-6人封闭](https://pan.fullday.cn/r/5-6-3b418d7e/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-3b418d7e/) | [夸克网盘](https://pan.quark.cn/s/d9d0f83f7c63) |
+| 105 | [夜袭 5-6人封闭](https://pan.fullday.cn/r/5-6-6269876c/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-6-6269876c/) | [夸克网盘](https://pan.quark.cn/s/3be5bd8e8825) |
+| 106 | [天命 5-6人封闭](https://pan.fullday.cn/r/5-6-d4302b8d/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-6-d4302b8d/) | [夸克网盘](https://pan.quark.cn/s/2235199f996c) |
+| 107 | [军师1 望明路 5-6人封闭](https://pan.fullday.cn/r/1-5-6-527838d7/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/1-5-6-527838d7/) | [夸克网盘](https://pan.quark.cn/s/a652ed31a6ad) |
+| 108 | [十年 5人开放](https://pan.fullday.cn/r/5-aeafc7d2/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-aeafc7d2/) | [夸克网盘](https://pan.quark.cn/s/8ec084d3e48e) |
+| 109 | [东方之星游轮续集 5人开放](https://pan.fullday.cn/r/5-cd854355/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/5-cd854355/) | [夸克网盘](https://pan.quark.cn/s/45fee5ce716e) |
+| 110 | [东方之星号游轮事件 5人开放](https://pan.fullday.cn/r/5-a38688b8/) | PDF · 5 文件 | [官网](https://pan.fullday.cn/r/5-a38688b8/) | [夸克网盘](https://pan.quark.cn/s/f07f508099b9) |
+| 111 | [魔盗之殇 5人开放](https://pan.fullday.cn/r/5-936d5f82/) | PDF · 5 文件 | [官网](https://pan.fullday.cn/r/5-936d5f82/) | [夸克网盘](https://pan.quark.cn/s/40f22a8be3cb) |
+| 112 | [华丽的背后 5人开放](https://pan.fullday.cn/r/5-f80cba69/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/5-f80cba69/) | [夸克网盘](https://pan.quark.cn/s/4aee2538ced0) |
+| 113 | [致命圣诞节5人封闭](https://pan.fullday.cn/r/5-54694572/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/5-54694572/) | [夸克网盘](https://pan.quark.cn/s/caeece43026a) |
+| 114 | [上海滩杀人事件 5人封闭](https://pan.fullday.cn/r/5-93c3a9f7/) | PDF · 4 文件 | [官网](https://pan.fullday.cn/r/5-93c3a9f7/) | [夸克网盘](https://pan.quark.cn/s/ba97b3dd606a) |
+| 115 | [巴德将军的信 5人封闭](https://pan.fullday.cn/r/5-1990bcbb/) | PDF · 3 文件 | [官网](https://pan.fullday.cn/r/5-1990bcbb/) | [夸克网盘](https://pan.quark.cn/s/c9bdde63b2d6) |
+| 116 | [人生考场 4-5人开放](https://pan.fullday.cn/r/4-5-4d171a14/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/4-5-4d171a14/) | [夸克网盘](https://pan.quark.cn/s/c65d53e7c7c1) |
+| 117 | [绝命阳光号 4-5人开放](https://pan.fullday.cn/r/4-5-896f2ac5/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/4-5-896f2ac5/) | [夸克网盘](https://pan.quark.cn/s/eed36853ab25) |
+| 118 | [无间旅途 4-5人开放](https://pan.fullday.cn/r/4-5-e3089a99/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/4-5-e3089a99/) | [夸克网盘](https://pan.quark.cn/s/089c6975b2fe) |
+| 119 | [致命喷泉 4-5人开放](https://pan.fullday.cn/r/4-5-6fe7cf93/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/4-5-6fe7cf93/) | [夸克网盘](https://pan.quark.cn/s/7db2f2e03aca) |
+| 120 | [病毒 4-5人开放本](https://pan.fullday.cn/r/4-5-7b31e2d4/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/4-5-7b31e2d4/) | [夸克网盘](https://pan.quark.cn/s/af1622a0b278) |
+| 121 | [人吃人 4-5人开放](https://pan.fullday.cn/r/4-5-c8df3336/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/4-5-c8df3336/) | [夸克网盘](https://pan.quark.cn/s/eebbc896f1cb) |
+| 122 | [江湖客栈开放 4人开放](https://pan.fullday.cn/r/4-191d08ba/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/4-191d08ba/) | [夸克网盘](https://pan.quark.cn/s/b432204f6dd4) |
+| 123 | [办公室谋杀案 4-5人封闭](https://pan.fullday.cn/r/4-5-e3fd86b7/) | PDF · 6 文件 | [官网](https://pan.fullday.cn/r/4-5-e3fd86b7/) | [夸克网盘](https://pan.quark.cn/s/2d986b5b8643) |
+| 124 | [名捕3-龙门客栈 4人开放](https://pan.fullday.cn/r/3-4-abd93be2/) | DOCX · 3 文件 | [官网](https://pan.fullday.cn/r/3-4-abd93be2/) | [夸克网盘](https://pan.quark.cn/s/a5de1af2a3c7) |
+| 125 | [名捕2-千门宫 4人开放](https://pan.fullday.cn/r/2-4-a5b7c0de/) | DOCX · 2 文件 | [官网](https://pan.fullday.cn/r/2-4-a5b7c0de/) | [夸克网盘](https://pan.quark.cn/s/f436959b6a3a) |
+| 126 | [相府鱼美人2 4人开放](https://pan.fullday.cn/r/2-4-9c91995f/) | DOC · 2 文件 | [官网](https://pan.fullday.cn/r/2-4-9c91995f/) | [夸克网盘](https://pan.quark.cn/s/d48a26a879f7) |
+| 127 | [相府鱼美人1 4人开放](https://pan.fullday.cn/r/1-4-96faf78c/) | DOC · 2 文件 | [官网](https://pan.fullday.cn/r/1-4-96faf78c/) | [夸克网盘](https://pan.quark.cn/s/dfc9e07591fb) |
+| 128 | [西游记降魔之莲花精 4人封闭](https://pan.fullday.cn/r/4-56290c75/) | DOCX · 2 文件 | [官网](https://pan.fullday.cn/r/4-56290c75/) | [夸克网盘](https://pan.quark.cn/s/e315d0a30623) |
+| 129 | [大明星最后的演出 2人半开放](https://pan.fullday.cn/r/2-5537df8f/) | TXT · 5 文件 | [官网](https://pan.fullday.cn/r/2-5537df8f/) | [夸克网盘](https://pan.quark.cn/s/f572d497dbdc) |
+| 130 | [剧本杀剧本 100 套](https://pan.fullday.cn/r/100-1e024c6e/) | 1 文件 | [官网](https://pan.fullday.cn/r/100-1e024c6e/) | [夸克网盘](https://pan.quark.cn/s/924e2aefb1b2) |

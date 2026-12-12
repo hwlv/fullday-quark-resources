@@ -4,7 +4,7 @@
 
 ## 一、资源地址
 
-- **夸克网盘**：https://pan.quark.cn/s/c97b47cd82c1
+- **夸克网盘**：https://pan.quark.cn/s/31d36c232795
 - **官网档案页（含完整目录与检索）**：https://pan.fullday.cn/r/workbuddy-24-workspace-prompts-c97b47cd/
 
 ## 二、基本信息

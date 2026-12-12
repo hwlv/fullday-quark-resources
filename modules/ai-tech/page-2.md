@@ -2,7 +2,7 @@
 
 [← 返回总导航](../../README.md) · [官网「AI 与软件」分类](https://pan.fullday.cn/c/ai-tech/) · [全站搜索](https://pan.fullday.cn/search/) · [天天技库](https://pan-tech.fullday.cn/)
 
-> AI 工具、开源软件镜像、Mac/Win 效率应用与编程开发资料。本模块共 **298** 条索引（当前第 2 / 2 页）。
+> AI 工具、开源软件镜像、Mac/Win 效率应用与编程开发资料。本模块共 **293** 条索引（当前第 2 / 2 页）。
 
 分页：[← 上一页](./README.md) · [1](./README.md) · **第 2 页**
 
@@ -81,30 +81,25 @@
 | 271 | [墨飞AI电影学院:个人AI电影全流程实操课](https://pan.fullday.cn/r/ai-ai-80be34d8/) | MP4 · 29 文件 · 1.44 GB | [官网](https://pan.fullday.cn/r/ai-ai-80be34d8/) | [夸克网盘](https://pan.quark.cn/s/c9cd6cb22b26) |
 | 272 | [Claude Code AI智能编程实战课(从零入门到工具开发)](https://pan.fullday.cn/r/claude-code-ai-c2145ad3/) | MP4 · 31 文件 · 1.53 GB | [官网](https://pan.fullday.cn/r/claude-code-ai-c2145ad3/) | [夸克网盘](https://pan.quark.cn/s/caebf3fb0ac9) |
 | 273 | [AI课件工厂:小红书教育赛道11月更新(17节视频+教案讲稿与资料)](https://pan.fullday.cn/r/ai-11-17-70e4912f/) | 1 文件 · 6.45 GB | [官网](https://pan.fullday.cn/r/ai-11-17-70e4912f/) | [夸克网盘](https://pan.quark.cn/s/0e89fa1df9e4) |
-| 274 | [APKStart v0.4.1 Windows APK安装运行工具(安装版+便携版)](https://pan.fullday.cn/r/apkstart-v0-4-1-windows-apk-aa388301/) | 1 文件 · 1.45 GB | [官网](https://pan.fullday.cn/r/apkstart-v0-4-1-windows-apk-aa388301/) | [夸克网盘](https://pan.quark.cn/s/f17855737874) |
-| 275 | [Panbot客户端安装包(Mac与Windows双端)](https://pan.fullday.cn/r/panbot-mac-windows-ca66e24c/) | 1 文件 | [官网](https://pan.fullday.cn/r/panbot-mac-windows-ca66e24c/) | [夸克网盘](https://pan.quark.cn/s/6f34a9bc1035) |
-| 276 | [宝藏PDF编辑利器:集成AI办公生产力的高效文档处理工具](https://pan.fullday.cn/r/pdf-ai-f0095126/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-ai-f0095126/) | [夸克网盘](https://pan.quark.cn/s/10737bd7fdca) |
-| 277 | [探心者各类Skill技能包与实操案例视频全景教程](https://pan.fullday.cn/r/skill-64f41021/) | 1 文件 | [官网](https://pan.fullday.cn/r/skill-64f41021/) | [夸克网盘](https://pan.quark.cn/s/40a4f3d57729) |
-| 278 | [泊舟AI编程零基础实战课:用AI写出你的第一个商业应用](https://pan.fullday.cn/r/ai-ai-6d95c78a/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-ai-6d95c78a/) | [夸克网盘](https://pan.quark.cn/s/d8754c09a0b2) |
-| 279 | [AI美女颜值赛道实战教学:高颜值内容打造与快速起号指南](https://pan.fullday.cn/r/ai-57f716fc/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-57f716fc/) | [夸克网盘](https://pan.quark.cn/s/4ef436efee8b) |
-| 280 | [RVCmax2026最新变声器(完全免费优化版)](https://pan.fullday.cn/r/rvcmax2026-3ceb91f6/) | 1 文件 | [官网](https://pan.fullday.cn/r/rvcmax2026-3ceb91f6/) | [夸克网盘](https://pan.quark.cn/s/e89cfecb0277) |
-| 281 | [豆包AI全能应用一本通](https://pan.fullday.cn/r/ai-2b51ae7d/) | EPUB · 3 文件 · 22.9 MB | [官网](https://pan.fullday.cn/r/ai-2b51ae7d/) | [夸克网盘](https://pan.quark.cn/s/7db2ba0581b5) |
-| 282 | [80C51单片机及接口技术](https://pan.fullday.cn/r/80c51-b7206bd1/) | PDF · 1 文件 · 38.0 MB | [官网](https://pan.fullday.cn/r/80c51-b7206bd1/) | [夸克网盘](https://pan.quark.cn/s/bfb57646215e) |
-| 283 | [3ds Max初级材质](https://pan.fullday.cn/r/3ds-max-a5cbdeaa/) | PDF · 1 文件 · 51.4 MB | [官网](https://pan.fullday.cn/r/3ds-max-a5cbdeaa/) | [夸克网盘](https://pan.quark.cn/s/9cf2fba07a00) |
-| 284 | [Dan Koe 一人公司 AI时代如何赚钱](https://pan.fullday.cn/r/dan-koe-ai-2ab65565/) | PDF · 1 文件 · 826 KB | [官网](https://pan.fullday.cn/r/dan-koe-ai-2ab65565/) | [夸克网盘](https://pan.quark.cn/s/075aeb543bc9) |
-| 285 | [Accio Work 关税与HS编码计算器](https://pan.fullday.cn/r/accio-work-hs-29351e8f/) | 1 文件 | [官网](https://pan.fullday.cn/r/accio-work-hs-29351e8f/) | [夸克网盘](https://pan.quark.cn/s/f78c21464207) |
-| 286 | [quizlet单词卡(APK)](https://pan.fullday.cn/r/quizlet-apk-bb043407/) | APK · 1 文件 · 25.1 MB | [官网](https://pan.fullday.cn/r/quizlet-apk-bb043407/) | [夸克网盘](https://pan.quark.cn/s/0040182af610) |
-| 287 | [markji(APK)](https://pan.fullday.cn/r/markji-apk-86221d70/) | APK · 1 文件 · 15.8 MB | [官网](https://pan.fullday.cn/r/markji-apk-86221d70/) | [夸克网盘](https://pan.quark.cn/s/271c60c4f06b) |
-| 288 | [滑记(APK)](https://pan.fullday.cn/r/apk-0cff179a/) | APK · 1 文件 · 69.8 MB | [官网](https://pan.fullday.cn/r/apk-0cff179a/) | [夸克网盘](https://pan.quark.cn/s/07957034bacc) |
-| 289 | [Anki Windows 安装文件(2.1.35 32位与2.1.49 64位)](https://pan.fullday.cn/r/anki-windows-2-1-35-32-2-1-49-64-28819a6a/) | EXE · 2 文件 | [官网](https://pan.fullday.cn/r/anki-windows-2-1-35-32-2-1-49-64-28819a6a/) | [夸克网盘](https://pan.quark.cn/s/f4966e6f6662) |
-| 290 | [Anki记忆卡-手机端(APK)](https://pan.fullday.cn/r/anki-apk-4d23d76b/) | APK · 1 文件 · 17.9 MB | [官网](https://pan.fullday.cn/r/anki-apk-4d23d76b/) | [夸克网盘](https://pan.quark.cn/s/cb8bbc270728) |
-| 291 | [喜马拉雅Downloader(CRX)](https://pan.fullday.cn/r/downloader-crx-add0b3c1/) | 1 文件 · 683 KB | [官网](https://pan.fullday.cn/r/downloader-crx-add0b3c1/) | [夸克网盘](https://pan.quark.cn/s/e51e303eefd8) |
-| 292 | [飞书剪存 1.0.21(CRX)](https://pan.fullday.cn/r/1-0-21-crx-7dfc513f/) | 1 文件 · 252 KB | [官网](https://pan.fullday.cn/r/1-0-21-crx-7dfc513f/) | [夸克网盘](https://pan.quark.cn/s/bff8f20cd74e) |
-| 293 | [Check My Links 3.8.2 检查你的链接有没有问题(CRX)](https://pan.fullday.cn/r/check-my-links-3-8-2-crx-75bba3a6/) | 1 文件 · 161 KB | [官网](https://pan.fullday.cn/r/check-my-links-3-8-2-crx-75bba3a6/) | [夸克网盘](https://pan.quark.cn/s/d9a8d0759964) |
-| 294 | [捕捉网页截图 - FireShot的 0.99.15(CRX)](https://pan.fullday.cn/r/fireshot-0-99-15-crx-33c3f3e0/) | 1 文件 · 3.63 MB | [官网](https://pan.fullday.cn/r/fireshot-0-99-15-crx-33c3f3e0/) | [夸克网盘](https://pan.quark.cn/s/7768a814c14c) |
-| 295 | [DeepL翻译:阅读写作翻译器 1.2.0(CRX)](https://pan.fullday.cn/r/deepl-1-2-0-crx-5165b055/) | 1 文件 · 751 KB | [官网](https://pan.fullday.cn/r/deepl-1-2-0-crx-5165b055/) | [夸克网盘](https://pan.quark.cn/s/ed9f73ba8acd) |
-| 296 | [2026 AI 工具写小说](https://pan.fullday.cn/r/2026-ai-aa8e1213/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-ai-aa8e1213/) | [夸克网盘](https://pan.quark.cn/s/c9d6cdd7e81b) |
-| 297 | [图灵学院 AI 大模型全栈工程师 2.0](https://pan.fullday.cn/r/ai-2-0-4ea7896f/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-2-0-4ea7896f/) | [夸克网盘](https://pan.quark.cn/s/8454e7f0c8bb) |
-| 298 | [Sora 资源合集](https://pan.fullday.cn/r/sora-7ce8999c/) | 1 文件 | [官网](https://pan.fullday.cn/r/sora-7ce8999c/) | [夸克网盘](https://pan.quark.cn/s/9d1545082b86) |
+| 274 | [宝藏PDF编辑利器:集成AI办公生产力的高效文档处理工具](https://pan.fullday.cn/r/pdf-ai-f0095126/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-ai-f0095126/) | [夸克网盘](https://pan.quark.cn/s/10737bd7fdca) |
+| 275 | [探心者各类Skill技能包与实操案例视频全景教程](https://pan.fullday.cn/r/skill-64f41021/) | 1 文件 | [官网](https://pan.fullday.cn/r/skill-64f41021/) | [夸克网盘](https://pan.quark.cn/s/40a4f3d57729) |
+| 276 | [AI美女颜值赛道实战教学:高颜值内容打造与快速起号指南](https://pan.fullday.cn/r/ai-57f716fc/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-57f716fc/) | [夸克网盘](https://pan.quark.cn/s/4ef436efee8b) |
+| 277 | [豆包AI全能应用一本通](https://pan.fullday.cn/r/ai-2b51ae7d/) | EPUB · 3 文件 · 22.9 MB | [官网](https://pan.fullday.cn/r/ai-2b51ae7d/) | [夸克网盘](https://pan.quark.cn/s/7db2ba0581b5) |
+| 278 | [80C51单片机及接口技术](https://pan.fullday.cn/r/80c51-b7206bd1/) | PDF · 1 文件 · 38.0 MB | [官网](https://pan.fullday.cn/r/80c51-b7206bd1/) | [夸克网盘](https://pan.quark.cn/s/bfb57646215e) |
+| 279 | [3ds Max初级材质](https://pan.fullday.cn/r/3ds-max-a5cbdeaa/) | PDF · 1 文件 · 51.4 MB | [官网](https://pan.fullday.cn/r/3ds-max-a5cbdeaa/) | [夸克网盘](https://pan.quark.cn/s/9cf2fba07a00) |
+| 280 | [Dan Koe 一人公司 AI时代如何赚钱](https://pan.fullday.cn/r/dan-koe-ai-2ab65565/) | PDF · 1 文件 · 826 KB | [官网](https://pan.fullday.cn/r/dan-koe-ai-2ab65565/) | [夸克网盘](https://pan.quark.cn/s/075aeb543bc9) |
+| 281 | [quizlet单词卡(APK)](https://pan.fullday.cn/r/quizlet-apk-bb043407/) | APK · 1 文件 · 25.1 MB | [官网](https://pan.fullday.cn/r/quizlet-apk-bb043407/) | [夸克网盘](https://pan.quark.cn/s/0040182af610) |
+| 282 | [markji(APK)](https://pan.fullday.cn/r/markji-apk-86221d70/) | APK · 1 文件 · 15.8 MB | [官网](https://pan.fullday.cn/r/markji-apk-86221d70/) | [夸克网盘](https://pan.quark.cn/s/271c60c4f06b) |
+| 283 | [滑记(APK)](https://pan.fullday.cn/r/apk-0cff179a/) | APK · 1 文件 · 69.8 MB | [官网](https://pan.fullday.cn/r/apk-0cff179a/) | [夸克网盘](https://pan.quark.cn/s/07957034bacc) |
+| 284 | [Anki Windows 安装文件(2.1.35 32位与2.1.49 64位)](https://pan.fullday.cn/r/anki-windows-2-1-35-32-2-1-49-64-28819a6a/) | EXE · 2 文件 | [官网](https://pan.fullday.cn/r/anki-windows-2-1-35-32-2-1-49-64-28819a6a/) | [夸克网盘](https://pan.quark.cn/s/f4966e6f6662) |
+| 285 | [Anki记忆卡-手机端(APK)](https://pan.fullday.cn/r/anki-apk-4d23d76b/) | APK · 1 文件 · 17.9 MB | [官网](https://pan.fullday.cn/r/anki-apk-4d23d76b/) | [夸克网盘](https://pan.quark.cn/s/cb8bbc270728) |
+| 286 | [喜马拉雅Downloader(CRX)](https://pan.fullday.cn/r/downloader-crx-add0b3c1/) | 1 文件 · 683 KB | [官网](https://pan.fullday.cn/r/downloader-crx-add0b3c1/) | [夸克网盘](https://pan.quark.cn/s/e51e303eefd8) |
+| 287 | [飞书剪存 1.0.21(CRX)](https://pan.fullday.cn/r/1-0-21-crx-7dfc513f/) | 1 文件 · 252 KB | [官网](https://pan.fullday.cn/r/1-0-21-crx-7dfc513f/) | [夸克网盘](https://pan.quark.cn/s/bff8f20cd74e) |
+| 288 | [Check My Links 3.8.2 检查你的链接有没有问题(CRX)](https://pan.fullday.cn/r/check-my-links-3-8-2-crx-75bba3a6/) | 1 文件 · 161 KB | [官网](https://pan.fullday.cn/r/check-my-links-3-8-2-crx-75bba3a6/) | [夸克网盘](https://pan.quark.cn/s/d9a8d0759964) |
+| 289 | [捕捉网页截图 - FireShot的 0.99.15(CRX)](https://pan.fullday.cn/r/fireshot-0-99-15-crx-33c3f3e0/) | 1 文件 · 3.63 MB | [官网](https://pan.fullday.cn/r/fireshot-0-99-15-crx-33c3f3e0/) | [夸克网盘](https://pan.quark.cn/s/7768a814c14c) |
+| 290 | [DeepL翻译:阅读写作翻译器 1.2.0(CRX)](https://pan.fullday.cn/r/deepl-1-2-0-crx-5165b055/) | 1 文件 · 751 KB | [官网](https://pan.fullday.cn/r/deepl-1-2-0-crx-5165b055/) | [夸克网盘](https://pan.quark.cn/s/ed9f73ba8acd) |
+| 291 | [2026 AI 工具写小说](https://pan.fullday.cn/r/2026-ai-aa8e1213/) | 9 文件 · 156 MB | [官网](https://pan.fullday.cn/r/2026-ai-aa8e1213/) | [夸克网盘](https://pan.quark.cn/s/8a1dff29eb08) |
+| 292 | [图灵学院 AI 大模型全栈工程师 2.0](https://pan.fullday.cn/r/ai-2-0-4ea7896f/) | 17 文件 · 5.74 GB | [官网](https://pan.fullday.cn/r/ai-2-0-4ea7896f/) | [夸克网盘](https://pan.quark.cn/s/b6dea88401a8) |
+| 293 | [Sora 资源合集](https://pan.fullday.cn/r/sora-7ce8999c/) | 4 文件 · 1.92 GB | [官网](https://pan.fullday.cn/r/sora-7ce8999c/) | [夸克网盘](https://pan.quark.cn/s/86b897ab2dd9) |
 
 分页：[← 上一页](./README.md) · [1](./README.md) · **第 2 页**

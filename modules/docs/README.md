@@ -2,9 +2,9 @@
 
 [← 返回总导航](../../README.md) · [官网「电子资料」分类](https://pan.fullday.cn/c/docs/) · [全站搜索](https://pan.fullday.cn/search/)
 
-> 行业报告、办公模板、学习笔记与实用文档合集。本模块共 **750** 条索引（当前第 1 / 4 页）。
+> 行业报告、办公模板、学习笔记与实用文档合集。本模块共 **554** 条索引（当前第 1 / 3 页）。
 
-分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [下一页 →](./page-2.md)
+分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [下一页 →](./page-2.md)
 
 | # | 资源名称 | 规格 | 档案页 | 网盘链接 |
 | ---: | --- | --- | --- | --- |
@@ -60,7 +60,7 @@
 | 50 | [企业财务会计实用表格与自动化Excel模板合集(680文件)](https://pan.fullday.cn/r/excel-680-200f7df8/) | 680 文件 · 31.7 MB | [官网](https://pan.fullday.cn/r/excel-680-200f7df8/) | [夸克网盘](https://pan.quark.cn/s/2a6d06b431df) |
 | 51 | [财务Excel零基础速成课(函数公式+数据透视表+PPT实战 41文件)](https://pan.fullday.cn/r/excel-ppt-41-257fa7b1/) | MP4 · 41 文件 · 5.21 GB | [官网](https://pan.fullday.cn/r/excel-ppt-41-257fa7b1/) | [夸克网盘](https://pan.quark.cn/s/9bc5c2531324) |
 | 52 | [Anki记忆卡片全学科分类牌组大合集(日语/法语/数学等 105文件)](https://pan.fullday.cn/r/anki-105-1322f67b/) | TXT · 105 文件 · 3.63 GB | [官网](https://pan.fullday.cn/r/anki-105-1322f67b/) | [夸克网盘](https://pan.quark.cn/s/97e3932e1c6a) |
-| 53 | [《如何增强记忆力与注意力》科学记忆法与专注力高效学习资料](https://pan.fullday.cn/r/res-3f8628b7/) | 3 文件 · 5.30 MB | [官网](https://pan.fullday.cn/r/res-3f8628b7/) | [夸克网盘](https://pan.quark.cn/s/0d72cd888051) |
+| 53 | [《如何增强记忆力与注意力》科学记忆法与专注力高效学习资料](https://pan.fullday.cn/r/res-3f8628b7/) | 3 文件 · 5.30 MB | [官网](https://pan.fullday.cn/r/res-3f8628b7/) | [夸克网盘](https://pan.quark.cn/s/5ae3f17f3264) |
 | 54 | [Notion 效率模板搭建与知识管理实战课程(144文件)](https://pan.fullday.cn/r/notion-144-fc7f2172/) | 144 文件 · 4.85 GB | [官网](https://pan.fullday.cn/r/notion-144-fc7f2172/) | [夸克网盘](https://pan.quark.cn/s/0b9a149ce32e) |
 | 55 | [职场行政财务数据分析 Excel 精品模板合集(1523文件)](https://pan.fullday.cn/r/excel-1523-c9d332eb/) | PNG · 1523 文件 · 71.5 MB | [官网](https://pan.fullday.cn/r/excel-1523-c9d332eb/) | [夸克网盘](https://pan.quark.cn/s/44664770ef64) |
 | 56 | [企业内账管理、会计收支流水与财务报表自动化 Excel 模板(41套)](https://pan.fullday.cn/r/excel-41-99bc0eb3/) | 41 文件 · 11.8 MB | [官网](https://pan.fullday.cn/r/excel-41-99bc0eb3/) | [夸克网盘](https://pan.quark.cn/s/b7f3de96c7bf) |
@@ -88,125 +88,125 @@
 | 78 | [650+套求职简历模板大全(含应届生与稻壳儿精选Word模板)](https://pan.fullday.cn/r/650-word-3ca89f3a/) | 690 文件 · 160 MB | [官网](https://pan.fullday.cn/r/650-word-3ca89f3a/) | [夸克网盘](https://pan.quark.cn/s/051482b0768e) |
 | 79 | [考研英语必备 Anki 记忆牌组大全(红宝书/熟词僻义/恋练有词)](https://pan.fullday.cn/r/anki-627ebf94/) | APK · 47 文件 · 1.16 GB | [官网](https://pan.fullday.cn/r/anki-627ebf94/) | [夸克网盘](https://pan.quark.cn/s/fadc1619c511) |
 | 80 | [1500套教育教学与公开课说课精品PPT模板合集](https://pan.fullday.cn/r/1500-ppt-bd1a944d/) | 1635 文件 · 9.95 GB | [官网](https://pan.fullday.cn/r/1500-ppt-bd1a944d/) | [夸克网盘](https://pan.quark.cn/s/d9bf7127bab4) |
-| 81 | [待续-小红书超级个体进化论(3天直播课+3份PDF+108张PPT图)](https://pan.fullday.cn/r/3-3-pdf-108-ppt-20633e44/) | 1 文件 · 3.61 GB | [官网](https://pan.fullday.cn/r/3-3-pdf-108-ppt-20633e44/) | [夸克网盘](https://pan.quark.cn/s/6252276f3ab8) |
-| 82 | [铁木君李可可黛西-AI赋能IP流量变现高阶班(14节视频+6份PDF)](https://pan.fullday.cn/r/ai-ip-14-6-pdf-6ba72701/) | 1 文件 · 518 MB | [官网](https://pan.fullday.cn/r/ai-ip-14-6-pdf-6ba72701/) | [夸克网盘](https://pan.quark.cn/s/9b37a4177076) |
-| 83 | [《开窍开悟开智》:看透人性+掌握主动的实战手册(PDF)](https://pan.fullday.cn/r/pdf-16b4c660/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-16b4c660/) | [夸克网盘](https://pan.quark.cn/s/a69e231fe8a8) |
-| 84 | [《人性潜规则》:在复杂社会里活得清醒又从容(PDF)](https://pan.fullday.cn/r/pdf-7eb87407/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-7eb87407/) | [夸克网盘](https://pan.quark.cn/s/0258c146439b) |
-| 85 | [豆包AI高阶视频教程与多行业精准提示词合集](https://pan.fullday.cn/r/ai-085d8a84/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-085d8a84/) | [夸克网盘](https://pan.quark.cn/s/43f73360968f) |
-| 86 | [AI赋能办公进阶课,用AI全面提升职场工作效率(MP4)](https://pan.fullday.cn/r/ai-ai-mp4-854c4b30/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-ai-mp4-854c4b30/) | [夸克网盘](https://pan.quark.cn/s/ea7e72f71a47) |
-| 87 | [AI智能体Agent实战开发(20+真实场景编程实战)(MP4)](https://pan.fullday.cn/r/ai-agent-20-mp4-9cbe4dcf/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-agent-20-mp4-9cbe4dcf/) | [夸克网盘](https://pan.quark.cn/s/b6e532a446e0) |
-| 88 | [从零开始进阶数据分析师(FLV)](https://pan.fullday.cn/r/flv-058af011/) | 1 文件 | [官网](https://pan.fullday.cn/r/flv-058af011/) | [夸克网盘](https://pan.quark.cn/s/e1947c0aeefc) |
-| 89 | [小红书卖绝版电子书实战,日峰值收益破千拆解(JPG / MP4 / PNG)](https://pan.fullday.cn/r/jpg-mp4-png-695d3984/) | 1 文件 | [官网](https://pan.fullday.cn/r/jpg-mp4-png-695d3984/) | [夸克网盘](https://pan.quark.cn/s/ac16e9b934e0) |
-| 90 | [AI短视频批量创作实战营,多种玩法一站式学会(MP4 / TXT)](https://pan.fullday.cn/r/ai-mp4-txt-3fd9dfc1/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-mp4-txt-3fd9dfc1/) | [夸克网盘](https://pan.quark.cn/s/1f477393b501) |
-| 91 | [口水话变口播文案【指令+教程】](https://pan.fullday.cn/r/res-a989d7c7/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-a989d7c7/) | [夸克网盘](https://pan.quark.cn/s/3e25271e05a3) |
-| 92 | [长文章变爆款口播文案【指令+教程】](https://pan.fullday.cn/r/res-b210bd4c/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-b210bd4c/) | [夸克网盘](https://pan.quark.cn/s/4321758af3c1) |
-| 93 | [全域短视频运营实战课(MP4 / TXT)](https://pan.fullday.cn/r/mp4-txt-ed18a320/) | 1 文件 | [官网](https://pan.fullday.cn/r/mp4-txt-ed18a320/) | [夸克网盘](https://pan.quark.cn/s/69d8ad7c4b4a) |
-| 94 | [短视频变现秘籍(MP4 / TXT)](https://pan.fullday.cn/r/mp4-txt-e57a7d26/) | 1 文件 | [官网](https://pan.fullday.cn/r/mp4-txt-e57a7d26/) | [夸克网盘](https://pan.quark.cn/s/e96b3ef90b1a) |
-| 95 | [AI带货进阶课程,用AI提升带货内容与转化效率(MP4)](https://pan.fullday.cn/r/ai-ai-mp4-827216b7/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-ai-mp4-827216b7/) | [夸克网盘](https://pan.quark.cn/s/23cf4cce6d16) |
-| 96 | [WorkBuddy实战技能课,掌握AI自动化与智能体实操(MP4)](https://pan.fullday.cn/r/workbuddy-ai-mp4-c6642c99/) | 1 文件 | [官网](https://pan.fullday.cn/r/workbuddy-ai-mp4-c6642c99/) | [夸克网盘](https://pan.quark.cn/s/97bffec692e1) |
-| 97 | [AI中式巨物美学教程,打造震撼中式视觉内容](https://pan.fullday.cn/r/ai-e5d865e1/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-e5d865e1/) | [夸克网盘](https://pan.quark.cn/s/41f1bf7b2eec) |
-| 98 | [用 Claude Code 做出你的第一个小工具(MP4)](https://pan.fullday.cn/r/claude-code-mp4-c803bb73/) | 1 文件 | [官网](https://pan.fullday.cn/r/claude-code-mp4-c803bb73/) | [夸克网盘](https://pan.quark.cn/s/75d1ed5c22fe) |
-| 99 | [华仔一人公司:2026Codex智能体实战(MP4)](https://pan.fullday.cn/r/2026codex-mp4-120dd311/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026codex-mp4-120dd311/) | [夸克网盘](https://pan.quark.cn/s/e7dd27517a0d) |
-| 100 | [史上最全搞钱书籍(2)](https://pan.fullday.cn/r/2-3f25d0ff/) | 1 文件 | [官网](https://pan.fullday.cn/r/2-3f25d0ff/) | [夸克网盘](https://pan.quark.cn/s/43f44ad1de76) |
-| 101 | [奇门四本书签版(1)(PDF)](https://pan.fullday.cn/r/1-pdf-52b68548/) | 1 文件 | [官网](https://pan.fullday.cn/r/1-pdf-52b68548/) | [夸克网盘](https://pan.quark.cn/s/ab9447aaa2e4) |
-| 102 | [用幽默式聊天打开局面,让女生满脑子都是你(2)(PDF)](https://pan.fullday.cn/r/2-pdf-5aa4c096/) | 1 文件 | [官网](https://pan.fullday.cn/r/2-pdf-5aa4c096/) | [夸克网盘](https://pan.quark.cn/s/6c40b2505ee6) |
-| 103 | [圆子学姐结构化面试必背答题母题(PDF)](https://pan.fullday.cn/r/pdf-38e938b0/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-38e938b0/) | [夸克网盘](https://pan.quark.cn/s/884137ec4e9c) |
-| 104 | [7Z解压高效实用工具](https://pan.fullday.cn/r/7z-1f46f5cd/) | 1 文件 | [官网](https://pan.fullday.cn/r/7z-1f46f5cd/) | [夸克网盘](https://pan.quark.cn/s/0e4990c76aec) |
-| 105 | [10月17日付费文精选(PDF / PNG)](https://pan.fullday.cn/r/10-17-pdf-png-13b56c51/) | 1 文件 | [官网](https://pan.fullday.cn/r/10-17-pdf-png-13b56c51/) | [夸克网盘](https://pan.quark.cn/s/dac9edc06d49) |
-| 106 | [财新11.8:首部涉外反腐专门法律出台(PDF)](https://pan.fullday.cn/r/11-8-pdf-74a105ca/) | 1 文件 | [官网](https://pan.fullday.cn/r/11-8-pdf-74a105ca/) | [夸克网盘](https://pan.quark.cn/s/c4e27e61dcf8) |
-| 107 | [2027《高考数学•8+3+3小题训练55套》(PDF)](https://pan.fullday.cn/r/2027-8-3-3-55-pdf-66c5ac4e/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-8-3-3-55-pdf-66c5ac4e/) | [夸克网盘](https://pan.quark.cn/s/51de561a9999) |
-| 108 | [2027《高考数学19题分类精选》(PDF)](https://pan.fullday.cn/r/2027-19-pdf-40bb9e29/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-19-pdf-40bb9e29/) | [夸克网盘](https://pan.quark.cn/s/901e31c2c538) |
-| 109 | [2026中考《数学真题知识点汇编》(DOCX)](https://pan.fullday.cn/r/2026-docx-eedc259a/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-docx-eedc259a/) | [夸克网盘](https://pan.quark.cn/s/083c0c2a53e3) |
-| 110 | [《人性规律与社交法则》:揭秘社会交往的底层逻辑(PDF)](https://pan.fullday.cn/r/pdf-02da87a1/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-02da87a1/) | [夸克网盘](https://pan.quark.cn/s/83da0dce5097) |
-| 111 | [i人社会化指南,内向者也能轻松应对社交(JPG / PDF / PNG)](https://pan.fullday.cn/r/i-jpg-pdf-png-14a27d57/) | 1 文件 | [官网](https://pan.fullday.cn/r/i-jpg-pdf-png-14a27d57/) | [夸克网盘](https://pan.quark.cn/s/04bff3d1cfc5) |
-| 112 | [利息的故事:利率背后的金融世界](https://pan.fullday.cn/r/res-1addcd58/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-1addcd58/) | [夸克网盘](https://pan.quark.cn/s/e45616b3ed94) |
-| 113 | [《中年觉醒法则》:人到中年的深度生存哲学(PDF)](https://pan.fullday.cn/r/pdf-7006a773/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-7006a773/) | [夸克网盘](https://pan.quark.cn/s/7510c375c80c) |
-| 114 | [《领域真相》:在特定领域快速开窍的底层逻辑(PDF)](https://pan.fullday.cn/r/pdf-9ca2ea29/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-9ca2ea29/) | [夸克网盘](https://pan.quark.cn/s/a2caab8132f2) |
-| 115 | [职业规划PPT范本(含简历与汇报模板)(PPT / PPTX)](https://pan.fullday.cn/r/ppt-ppt-pptx-401b9e39/) | 1 文件 | [官网](https://pan.fullday.cn/r/ppt-ppt-pptx-401b9e39/) | [夸克网盘](https://pan.quark.cn/s/b220af069907) |
-| 116 | [2026高考化学官方解析合集(14地)(PDF)](https://pan.fullday.cn/r/2026-14-pdf-bfeeac35/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-14-pdf-bfeeac35/) | [夸克网盘](https://pan.quark.cn/s/712dec7a90c4) |
-| 117 | [初中数学压轴题型专题训练(7-9年级上册2027人教版)(PDF)](https://pan.fullday.cn/r/7-9-2027-pdf-94615aa7/) | 1 文件 | [官网](https://pan.fullday.cn/r/7-9-2027-pdf-94615aa7/) | [夸克网盘](https://pan.quark.cn/s/ec23c68aabc2) |
-| 118 | [2027《高中数学•新思路专题》圆锥曲线(PDF)](https://pan.fullday.cn/r/2027-pdf-f4cd0a1f/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-pdf-f4cd0a1f/) | [夸克网盘](https://pan.quark.cn/s/72085e23e4e6) |
-| 119 | [2027版高考《金考卷五年高考题分类训练》(语文)(PDF)](https://pan.fullday.cn/r/2027-pdf-0a42144e/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-pdf-0a42144e/) | [夸克网盘](https://pan.quark.cn/s/d2998e0cb97d) |
-| 120 | [2027版高中《天星解题觉醒》必修第三册(物理)(人教版)(PDF)](https://pan.fullday.cn/r/2027-pdf-bf284e72/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-pdf-bf284e72/) | [夸克网盘](https://pan.quark.cn/s/f9fe45c31b8d) |
-| 121 | [罗建勇高考数学一轮复习专项解答(上下册2027版)(PDF)](https://pan.fullday.cn/r/2027-pdf-9016fd11/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-pdf-9016fd11/) | [夸克网盘](https://pan.quark.cn/s/6f07cd7eff67) |
-| 122 | [2027考研管理类联考历年真题(PDF)](https://pan.fullday.cn/r/2027-pdf-b4311f66/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-pdf-b4311f66/) | [夸克网盘](https://pan.quark.cn/s/d407e6d3d1b1) |
-| 123 | [雅思9400词(词汇版、复习版、学习版、漫画版)(PDF)](https://pan.fullday.cn/r/9400-pdf-52f52d1d/) | 1 文件 | [官网](https://pan.fullday.cn/r/9400-pdf-52f52d1d/) | [夸克网盘](https://pan.quark.cn/s/a4a47cbd181e) |
-| 124 | [《职场底层逻辑》:揭示职场的残酷现实与运行法则(PDF)](https://pan.fullday.cn/r/pdf-d8f8134f/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-d8f8134f/) | [夸克网盘](https://pan.quark.cn/s/b275a0f29137) |
-| 125 | [底层逻辑2(EPUB / MOBI / PDF)](https://pan.fullday.cn/r/2-epub-mobi-pdf-8000720a/) | 1 文件 | [官网](https://pan.fullday.cn/r/2-epub-mobi-pdf-8000720a/) | [夸克网盘](https://pan.quark.cn/s/a4a7e70c57e3) |
-| 126 | [【PS字体】百款中国风字体](https://pan.fullday.cn/r/ps-8b513581/) | 1 文件 | [官网](https://pan.fullday.cn/r/ps-8b513581/) | [夸克网盘](https://pan.quark.cn/s/858fbd822d1a) |
-| 127 | [【面试】卷心菜面试(PDF)](https://pan.fullday.cn/r/pdf-40f312da/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-40f312da/) | [夸克网盘](https://pan.quark.cn/s/1aa2c47c71ec) |
-| 128 | [9000+套excel模型合集+个人简历素材(EXE)](https://pan.fullday.cn/r/9000-excel-exe-82677096/) | 1 文件 | [官网](https://pan.fullday.cn/r/9000-excel-exe-82677096/) | [夸克网盘](https://pan.quark.cn/s/8a70a6276d10) |
-| 129 | [FIRE-通往财务自由之路](https://pan.fullday.cn/r/fire-6f78f30e/) | 1 文件 | [官网](https://pan.fullday.cn/r/fire-6f78f30e/) | [夸克网盘](https://pan.quark.cn/s/cd26bd6a449a) |
-| 130 | [开源电子书下载工具,多节点下载Zlib全站内容(MSI)](https://pan.fullday.cn/r/zlib-msi-9950c2cc/) | 1 文件 | [官网](https://pan.fullday.cn/r/zlib-msi-9950c2cc/) | [夸克网盘](https://pan.quark.cn/s/3aa8089e326b) |
-| 131 | [TransubPlayer智能双语字幕播放器(EXE)](https://pan.fullday.cn/r/transubplayer-exe-70e218de/) | 1 文件 | [官网](https://pan.fullday.cn/r/transubplayer-exe-70e218de/) | [夸克网盘](https://pan.quark.cn/s/a1c4371b1944) |
-| 132 | [DeepSeek推荐2026必读的12本书,从思维到格局,读完重塑你的认知世界](https://pan.fullday.cn/r/deepseek-2026-12-4f5fc2b6/) | 1 文件 | [官网](https://pan.fullday.cn/r/deepseek-2026-12-4f5fc2b6/) | [夸克网盘](https://pan.quark.cn/s/1ec4ec0e14ef) |
-| 133 | [2027考研法硕法学历年真题(PDF)](https://pan.fullday.cn/r/2027-pdf-cdf53f7b/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-pdf-cdf53f7b/) | [夸克网盘](https://pan.quark.cn/s/8e210e09eb9e) |
-| 134 | [2026考研政治1000题+精讲精练｜历年真题解析+核心考点(零基础适用)(PDF)](https://pan.fullday.cn/r/2026-1000-pdf-dcdf0c33/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-1000-pdf-dcdf0c33/) | [夸克网盘](https://pan.quark.cn/s/38328f862b1e) |
-| 135 | [2026军队文职【押题卷】(DOCX / PDF / PNG)](https://pan.fullday.cn/r/2026-docx-pdf-png-80472a8f/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-docx-pdf-png-80472a8f/) | [夸克网盘](https://pan.quark.cn/s/26c19d1becc8) |
-| 136 | [2026国考真题答案及解析(DOCX / PDF)](https://pan.fullday.cn/r/2026-docx-pdf-fc100e92/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-docx-pdf-fc100e92/) | [夸克网盘](https://pan.quark.cn/s/15d7e476237c) |
-| 137 | [考研资料-2027考研管综数学逻辑公式一本通(完整版)(PDF)](https://pan.fullday.cn/r/2027-pdf-4a40e02c/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-pdf-4a40e02c/) | [夸克网盘](https://pan.quark.cn/s/3c64a528a669) |
-| 138 | [2027考研数学三历年真题(DOC / PDF)](https://pan.fullday.cn/r/2027-doc-pdf-5f961110/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-doc-pdf-5f961110/) | [夸克网盘](https://pan.quark.cn/s/b7ec2fae32b3) |
-| 139 | [2027考研英语外刊(新英文)(MP3 / PDF)](https://pan.fullday.cn/r/2027-mp3-pdf-2a40de80/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-mp3-pdf-2a40de80/) | [夸克网盘](https://pan.quark.cn/s/5e20312244b2) |
-| 140 | [建系求点能力培养强化(思维导图+5大题型+综合通关)----2026新高二数学暑期(人教A版)(PDF)](https://pan.fullday.cn/r/5-2026-a-pdf-f55fd6e7/) | 1 文件 | [官网](https://pan.fullday.cn/r/5-2026-a-pdf-f55fd6e7/) | [夸克网盘](https://pan.quark.cn/s/95d5c689ac88) |
-| 141 | [2027版初中《同步思维导图》9年级上册(道法)(20268月定稿)(PDF)](https://pan.fullday.cn/r/2027-9-20268-pdf-5552ac56/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-9-20268-pdf-5552ac56/) | [夸克网盘](https://pan.quark.cn/s/55002e8b7468) |
-| 142 | [2026一建建筑-官方教材(可搜索版)(PDF)](https://pan.fullday.cn/r/2026-pdf-fb84f27c/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-pdf-fb84f27c/) | [夸克网盘](https://pan.quark.cn/s/a2b725f0077b) |
-| 143 | [11月13日付费文](https://pan.fullday.cn/r/11-13-0239769b/) | 1 文件 | [官网](https://pan.fullday.cn/r/11-13-0239769b/) | [夸克网盘](https://pan.quark.cn/s/e041295ed028) |
-| 144 | [商业2.0(2026第9期)(《商业2.0》杂志社)](https://pan.fullday.cn/r/2-0-2026-9-2-0-53d000b0/) | 1 文件 | [官网](https://pan.fullday.cn/r/2-0-2026-9-2-0-53d000b0/) | [夸克网盘](https://pan.quark.cn/s/d207b4708c3c) |
-| 145 | [读书杂志2026合集(PDF)](https://pan.fullday.cn/r/2026-pdf-a6678fb8/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-pdf-a6678fb8/) | [夸克网盘](https://pan.quark.cn/s/864b6ab674c5) |
-| 146 | [20267月5日付费文章合集(MP3 / PDF)](https://pan.fullday.cn/r/20267-5-mp3-pdf-6bf8a94c/) | 1 文件 | [官网](https://pan.fullday.cn/r/20267-5-mp3-pdf-6bf8a94c/) | [夸克网盘](https://pan.quark.cn/s/e40d8c5a59b4) |
-| 147 | [商界(2026第9期) 等 6 刊合集(EPUB / PDF)](https://pan.fullday.cn/r/2026-9-6-epub-pdf-f094195c/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-9-6-epub-pdf-f094195c/) | [夸克网盘](https://pan.quark.cn/s/49852c3c753f) |
-| 148 | [轻兵器(2026第9期) 等 3 刊合集(EPUB)](https://pan.fullday.cn/r/2026-9-3-epub-9c930371/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-9-3-epub-9c930371/) | [夸克网盘](https://pan.quark.cn/s/a3fbf95c0231) |
-| 149 | [体坛周报(2026第36期) 等 7 刊合集(EPUB / PDF)](https://pan.fullday.cn/r/2026-36-7-epub-pdf-f6109707/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-36-7-epub-pdf-f6109707/) | [夸克网盘](https://pan.quark.cn/s/0fbf1fa6d416) |
-| 150 | [炎黄春秋(2026第9期) 等 9 刊合集(EPUB / PDF)](https://pan.fullday.cn/r/2026-9-9-epub-pdf-93572389/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-9-9-epub-pdf-93572389/) | [夸克网盘](https://pan.quark.cn/s/1ff52d32ea57) |
-| 151 | [三联生活周刊(2026第38期) 等 6 刊合集(EPUB / PDF)](https://pan.fullday.cn/r/2026-38-6-epub-pdf-462708f0/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-38-6-epub-pdf-462708f0/) | [夸克网盘](https://pan.quark.cn/s/b684049400bc) |
-| 152 | [中国科学院院刊(2026第9期) 等 4 刊合集(EPUB / PDF)](https://pan.fullday.cn/r/2026-9-4-epub-pdf-a89e7cd6/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-9-4-epub-pdf-a89e7cd6/) | [夸克网盘](https://pan.quark.cn/s/a3fb98f3057c) |
-| 153 | [读者(2026第19期) 等 10 刊合集(EPUB / PDF)](https://pan.fullday.cn/r/2026-19-10-epub-pdf-a2a92a6b/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-19-10-epub-pdf-a2a92a6b/) | [夸克网盘](https://pan.quark.cn/s/b206534f090a) |
-| 154 | [证券市场周刊(2026第39期) 等 9 刊合集(EPUB / PDF)](https://pan.fullday.cn/r/2026-39-9-epub-pdf-141cc37a/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-39-9-epub-pdf-141cc37a/) | [夸克网盘](https://pan.quark.cn/s/7a99ae6f095c) |
-| 155 | [读书(月刊 202610期) 等 4 刊合集(EPUB)](https://pan.fullday.cn/r/202610-4-epub-22f08a48/) | 1 文件 | [官网](https://pan.fullday.cn/r/202610-4-epub-22f08a48/) | [夸克网盘](https://pan.quark.cn/s/d8b1865db564) |
-| 156 | [看世界(2026第18期) 等 8 刊合集(EPUB / PDF)](https://pan.fullday.cn/r/2026-18-8-epub-pdf-26805da7/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-18-8-epub-pdf-26805da7/) | [夸克网盘](https://pan.quark.cn/s/f28009ee65b9) |
-| 157 | [看世界(2026第21期) 等 4 刊合集(EPUB)](https://pan.fullday.cn/r/2026-21-4-epub-ee6179eb/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-21-4-epub-ee6179eb/) | [夸克网盘](https://pan.quark.cn/s/a0676ae29aff) |
-| 158 | [新华月报(2026第13期) 等 5 刊合集(EPUB)](https://pan.fullday.cn/r/2026-13-5-epub-23b32093/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-13-5-epub-23b32093/) | [夸克网盘](https://pan.quark.cn/s/868de2c541b6) |
-| 159 | [青年文摘·彩版(2026第17期) 等 4 刊合集(EPUB / PDF)](https://pan.fullday.cn/r/2026-17-4-epub-pdf-047fa776/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-17-4-epub-pdf-047fa776/) | [夸克网盘](https://pan.quark.cn/s/8329f1acc30a) |
-| 160 | [天文爱好者(2026第10期) 等 7 刊合集(EPUB / PDF)](https://pan.fullday.cn/r/2026-10-7-epub-pdf-01ca6e82/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-10-7-epub-pdf-01ca6e82/) | [夸克网盘](https://pan.quark.cn/s/0344ffb32f9d) |
-| 161 | [财经(2026第22期) 等 4 刊合集(EPUB)](https://pan.fullday.cn/r/2026-22-4-epub-abb02061/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-22-4-epub-abb02061/) | [夸克网盘](https://pan.quark.cn/s/1816117d893f) |
-| 162 | [婚姻与家庭(半月刊 202611·上) 等 8 刊合集(EPUB / PDF)](https://pan.fullday.cn/r/202611-8-epub-pdf-0f29d749/) | 1 文件 | [官网](https://pan.fullday.cn/r/202611-8-epub-pdf-0f29d749/) | [夸克网盘](https://pan.quark.cn/s/c555b80484c3) |
-| 163 | [直击本质_洞察事物底层逻辑的思考方法](https://pan.fullday.cn/r/res-45d4a3a0/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-45d4a3a0/) | [夸克网盘](https://pan.quark.cn/s/1a6893d34eb2) |
-| 164 | [关键跃升_新任管理者成事的底层逻辑](https://pan.fullday.cn/r/res-324c129a/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-324c129a/) | [夸克网盘](https://pan.quark.cn/s/1a9ecab131e9) |
-| 165 | [Traction用户增长与拉新实战指南(DuckDuckGo创始人著)(EPUB / PDF)](https://pan.fullday.cn/r/traction-duckduckgo-epub-pdf-c80c5247/) | 1 文件 | [官网](https://pan.fullday.cn/r/traction-duckduckgo-epub-pdf-c80c5247/) | [夸克网盘](https://pan.quark.cn/s/32fe2d436579) |
-| 166 | [费曼学习法:构建知识树 - 第6课 第一性原理](https://pan.fullday.cn/r/6-891748fa/) | 1 文件 | [官网](https://pan.fullday.cn/r/6-891748fa/) | [夸克网盘](https://pan.quark.cn/s/1a0968231536) |
-| 167 | [Token经济:从算力第一性原理到智能未来(赵永新)](https://pan.fullday.cn/r/token-037b7278/) | 1 文件 | [官网](https://pan.fullday.cn/r/token-037b7278/) | [夸克网盘](https://pan.quark.cn/s/9677b0219197) |
-| 168 | [关乎天下3:创业者从起步到成功的关键(关明生)](https://pan.fullday.cn/r/3-87971156/) | 1 文件 | [官网](https://pan.fullday.cn/r/3-87971156/) | [夸克网盘](https://pan.quark.cn/s/7b3ce0d500b5) |
-| 169 | [前瞻布局和发展未来产业:量子、生物与AI_如何重塑中国(刘洋、姚芳)](https://pan.fullday.cn/r/ai-af8385b8/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-af8385b8/) | [夸克网盘](https://pan.quark.cn/s/cf0ae1f34a6d) |
-| 170 | [心理百科:从认知觉醒到终身成长(朱浩亮)](https://pan.fullday.cn/r/res-3c125583/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-3c125583/) | [夸克网盘](https://pan.quark.cn/s/986617eea22f) |
-| 171 | [高韧性思维:重构心智的底层逻辑(尚塔尔_·_伯恩斯)](https://pan.fullday.cn/r/res-620e3a42/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-620e3a42/) | [夸克网盘](https://pan.quark.cn/s/00a3982c7ac5) |
-| 172 | [盐见直纪的“88个概念”(【日】盐见直纪)](https://pan.fullday.cn/r/88-c9381f65/) | 1 文件 | [官网](https://pan.fullday.cn/r/88-c9381f65/) | [夸克网盘](https://pan.quark.cn/s/ea9f9bf66f87) |
-| 173 | [别再说都是为我好:摆脱原生家庭负面影响自助手册(莎拉·戴维斯)](https://pan.fullday.cn/r/res-867145f4/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-867145f4/) | [夸克网盘](https://pan.quark.cn/s/6b436443e336) |
-| 174 | [接住孩子:6000个小时的心身诊疗手记(李瑛、冷晓、王爱华)](https://pan.fullday.cn/r/6000-d1f466ca/) | 1 文件 | [官网](https://pan.fullday.cn/r/6000-d1f466ca/) | [夸克网盘](https://pan.quark.cn/s/797c19876248) |
-| 175 | [《醒与悟》5 册(PDF)](https://pan.fullday.cn/r/5-pdf-3ce568fb/) | 1 文件 | [官网](https://pan.fullday.cn/r/5-pdf-3ce568fb/) | [夸克网盘](https://pan.quark.cn/s/eeb9b8ed76c4) |
-| 176 | [《办事高手》(全5册)(DOCX / PDF / TXT)](https://pan.fullday.cn/r/5-docx-pdf-txt-40c6760b/) | 1 文件 | [官网](https://pan.fullday.cn/r/5-docx-pdf-txt-40c6760b/) | [夸克网盘](https://pan.quark.cn/s/749bd666d741) |
-| 177 | [幸福的习惯(【美】泰勒·本—沙哈尔)](https://pan.fullday.cn/r/res-292cd697/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-292cd697/) | [夸克网盘](https://pan.quark.cn/s/7f0e9b6303a7) |
-| 178 | [青萍之印:法文化史十五讲(孙德鹏)](https://pan.fullday.cn/r/res-8d93115d/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-8d93115d/) | [夸克网盘](https://pan.quark.cn/s/a424eda1da04) |
-| 179 | [图解费曼学习法:看似最笨的方法常常更有效(曼鱼)](https://pan.fullday.cn/r/res-46060c3c/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-46060c3c/) | [夸克网盘](https://pan.quark.cn/s/fcd3f26ec920) |
-| 180 | [涌现:从简单规则到复杂世界(张江)](https://pan.fullday.cn/r/res-749a1222/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-749a1222/) | [夸克网盘](https://pan.quark.cn/s/181cfa0f3e7a) |
-| 181 | [生活的赌局(【英】戴维_·_施皮格尔霍尔特)(MOBI / PDF)](https://pan.fullday.cn/r/mobi-pdf-23cb4feb/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-pdf-23cb4feb/) | [夸克网盘](https://pan.quark.cn/s/722fe957cb67) |
-| 182 | [正面管教-如何不惩罚、不娇纵地有效管教孩子](https://pan.fullday.cn/r/res-fc18b97f/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-fc18b97f/) | [夸克网盘](https://pan.quark.cn/s/b2486ac3d85c) |
-| 183 | [第一性原理思考法(王晓辉)](https://pan.fullday.cn/r/res-5efdc751/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-5efdc751/) | [夸克网盘](https://pan.quark.cn/s/8ec2130411c5) |
-| 184 | [新书分享 好书推荐 20260522(EPUB / MOBI / PDF)](https://pan.fullday.cn/r/20260522-epub-mobi-pdf-8d1ce068/) | 1 文件 | [官网](https://pan.fullday.cn/r/20260522-epub-mobi-pdf-8d1ce068/) | [夸克网盘](https://pan.quark.cn/s/69402ba4fddf) |
-| 185 | [从文自传(EPUB/MOBI/PDF)](https://pan.fullday.cn/r/epub-mobi-pdf-0bf2e9cc/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-mobi-pdf-0bf2e9cc/) | [夸克网盘](https://pan.quark.cn/s/3d192d36981a) |
-| 186 | [科幻世界·译文版(2026第9期)(EPUB/PDF)](https://pan.fullday.cn/r/2026-9-epub-pdf-771cded6/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-9-epub-pdf-771cded6/) | [夸克网盘](https://pan.quark.cn/s/0093756ef1ef) |
-| 187 | [写在身体上(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-39486bc4/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-39486bc4/) | [夸克网盘](https://pan.quark.cn/s/fee95393f167) |
-| 188 | [长期赢家(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-2f505cd4/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-2f505cd4/) | [夸克网盘](https://pan.quark.cn/s/932995041bfc) |
-| 189 | [教学生如何学习:提升元认知、学习技能与学习动力的通用教学策略(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-66ebdbdc/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-66ebdbdc/) | [夸克网盘](https://pan.quark.cn/s/b3587a78c177) |
-| 190 | [巴西:一部传记(AZW3/EPUB/MOBI)](https://pan.fullday.cn/r/azw3-epub-mobi-06fc770c/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-06fc770c/) | [夸克网盘](https://pan.quark.cn/s/a233d8e6f17c) |
-| 191 | [穷人的底层逻辑(PDF)](https://pan.fullday.cn/r/pdf-1b32262f/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-1b32262f/) | [夸克网盘](https://pan.quark.cn/s/7c6a9b9613ae) |
-| 192 | [高分哲学书单(EPUB/PDF)](https://pan.fullday.cn/r/epub-pdf-da5aadc7/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-pdf-da5aadc7/) | [夸克网盘](https://pan.quark.cn/s/e56d7335a95c) |
-| 193 | [财务管理学(PDF)](https://pan.fullday.cn/r/pdf-f5e82a10/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-f5e82a10/) | [夸克网盘](https://pan.quark.cn/s/1f9b0463a0e9) |
-| 194 | [中国企业家(2026第11期)(EPUB)](https://pan.fullday.cn/r/2026-11-epub-22b82aee/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-11-epub-22b82aee/) | [夸克网盘](https://pan.quark.cn/s/4b7f29e60494) |
-| 195 | [生活中的档案学(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-f5cb4f97/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-f5cb4f97/) | [夸克网盘](https://pan.quark.cn/s/454899ff6e77) |
-| 196 | [头等大事(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-3bcc178e/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-3bcc178e/) | [夸克网盘](https://pan.quark.cn/s/4057bb61cd9e) |
-| 197 | [审美心理描述(滕守尧)(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-61cec592/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-61cec592/) | [夸克网盘](https://pan.quark.cn/s/c26e81ed4f52) |
-| 198 | [大模型时代的成果转化(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-f3cdb210/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-f3cdb210/) | [夸克网盘](https://pan.quark.cn/s/9ebe984472b5) |
-| 199 | [小顾聊绘画(EPUB)](https://pan.fullday.cn/r/epub-b1fbb30d/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-b1fbb30d/) | [夸克网盘](https://pan.quark.cn/s/7f8f6ccb03c0) |
-| 200 | [顶尖课课练(PDF)](https://pan.fullday.cn/r/pdf-844718bc/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-844718bc/) | [夸克网盘](https://pan.quark.cn/s/eb357d48490f) |
+| 81 | [《开窍开悟开智》:看透人性+掌握主动的实战手册(PDF)](https://pan.fullday.cn/r/pdf-16b4c660/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-16b4c660/) | [夸克网盘](https://pan.quark.cn/s/a69e231fe8a8) |
+| 82 | [《人性潜规则》:在复杂社会里活得清醒又从容(PDF)](https://pan.fullday.cn/r/pdf-7eb87407/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-7eb87407/) | [夸克网盘](https://pan.quark.cn/s/0258c146439b) |
+| 83 | [豆包AI高阶视频教程与多行业精准提示词合集](https://pan.fullday.cn/r/ai-085d8a84/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-085d8a84/) | [夸克网盘](https://pan.quark.cn/s/43f73360968f) |
+| 84 | [AI赋能办公进阶课,用AI全面提升职场工作效率(MP4)](https://pan.fullday.cn/r/ai-ai-mp4-854c4b30/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-ai-mp4-854c4b30/) | [夸克网盘](https://pan.quark.cn/s/ea7e72f71a47) |
+| 85 | [AI智能体Agent实战开发(20+真实场景编程实战)(MP4)](https://pan.fullday.cn/r/ai-agent-20-mp4-9cbe4dcf/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-agent-20-mp4-9cbe4dcf/) | [夸克网盘](https://pan.quark.cn/s/b6e532a446e0) |
+| 86 | [小红书卖绝版电子书实战,日峰值收益破千拆解(JPG / MP4 / PNG)](https://pan.fullday.cn/r/jpg-mp4-png-695d3984/) | 1 文件 | [官网](https://pan.fullday.cn/r/jpg-mp4-png-695d3984/) | [夸克网盘](https://pan.quark.cn/s/ac16e9b934e0) |
+| 87 | [AI短视频批量创作实战营,多种玩法一站式学会(MP4 / TXT)](https://pan.fullday.cn/r/ai-mp4-txt-3fd9dfc1/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-mp4-txt-3fd9dfc1/) | [夸克网盘](https://pan.quark.cn/s/1f477393b501) |
+| 88 | [长文章变爆款口播文案【指令+教程】](https://pan.fullday.cn/r/res-b210bd4c/) | 1 文件 | [官网](https://pan.fullday.cn/r/res-b210bd4c/) | [夸克网盘](https://pan.quark.cn/s/4321758af3c1) |
+| 89 | [全域短视频运营实战课(MP4 / TXT)](https://pan.fullday.cn/r/mp4-txt-ed18a320/) | 1 文件 | [官网](https://pan.fullday.cn/r/mp4-txt-ed18a320/) | [夸克网盘](https://pan.quark.cn/s/69d8ad7c4b4a) |
+| 90 | [短视频变现秘籍(MP4 / TXT)](https://pan.fullday.cn/r/mp4-txt-e57a7d26/) | 1 文件 | [官网](https://pan.fullday.cn/r/mp4-txt-e57a7d26/) | [夸克网盘](https://pan.quark.cn/s/e96b3ef90b1a) |
+| 91 | [WorkBuddy实战技能课,掌握AI自动化与智能体实操(MP4)](https://pan.fullday.cn/r/workbuddy-ai-mp4-c6642c99/) | 1 文件 | [官网](https://pan.fullday.cn/r/workbuddy-ai-mp4-c6642c99/) | [夸克网盘](https://pan.quark.cn/s/97bffec692e1) |
+| 92 | [AI中式巨物美学教程,打造震撼中式视觉内容](https://pan.fullday.cn/r/ai-e5d865e1/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-e5d865e1/) | [夸克网盘](https://pan.quark.cn/s/41f1bf7b2eec) |
+| 93 | [用 Claude Code 做出你的第一个小工具(MP4)](https://pan.fullday.cn/r/claude-code-mp4-c803bb73/) | 1 文件 | [官网](https://pan.fullday.cn/r/claude-code-mp4-c803bb73/) | [夸克网盘](https://pan.quark.cn/s/75d1ed5c22fe) |
+| 94 | [华仔一人公司:2026Codex智能体实战(MP4)](https://pan.fullday.cn/r/2026codex-mp4-120dd311/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026codex-mp4-120dd311/) | [夸克网盘](https://pan.quark.cn/s/e7dd27517a0d) |
+| 95 | [史上最全搞钱书籍(2)](https://pan.fullday.cn/r/2-3f25d0ff/) | 1 文件 | [官网](https://pan.fullday.cn/r/2-3f25d0ff/) | [夸克网盘](https://pan.quark.cn/s/43f44ad1de76) |
+| 96 | [奇门四本书签版(1)(PDF)](https://pan.fullday.cn/r/1-pdf-52b68548/) | 1 文件 | [官网](https://pan.fullday.cn/r/1-pdf-52b68548/) | [夸克网盘](https://pan.quark.cn/s/ab9447aaa2e4) |
+| 97 | [用幽默式聊天打开局面,让女生满脑子都是你(2)(PDF)](https://pan.fullday.cn/r/2-pdf-5aa4c096/) | 1 文件 | [官网](https://pan.fullday.cn/r/2-pdf-5aa4c096/) | [夸克网盘](https://pan.quark.cn/s/6c40b2505ee6) |
+| 98 | [2026中考《数学真题知识点汇编》(DOCX)](https://pan.fullday.cn/r/2026-docx-eedc259a/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-docx-eedc259a/) | [夸克网盘](https://pan.quark.cn/s/083c0c2a53e3) |
+| 99 | [《人性规律与社交法则》:揭秘社会交往的底层逻辑(PDF)](https://pan.fullday.cn/r/pdf-02da87a1/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-02da87a1/) | [夸克网盘](https://pan.quark.cn/s/83da0dce5097) |
+| 100 | [i人社会化指南,内向者也能轻松应对社交(JPG / PDF / PNG)](https://pan.fullday.cn/r/i-jpg-pdf-png-14a27d57/) | 1 文件 | [官网](https://pan.fullday.cn/r/i-jpg-pdf-png-14a27d57/) | [夸克网盘](https://pan.quark.cn/s/04bff3d1cfc5) |
+| 101 | [2026高考化学官方解析合集(14地)(PDF)](https://pan.fullday.cn/r/2026-14-pdf-bfeeac35/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-14-pdf-bfeeac35/) | [夸克网盘](https://pan.quark.cn/s/712dec7a90c4) |
+| 102 | [初中数学压轴题型专题训练(7-9年级上册2027人教版)(PDF)](https://pan.fullday.cn/r/7-9-2027-pdf-94615aa7/) | 1 文件 | [官网](https://pan.fullday.cn/r/7-9-2027-pdf-94615aa7/) | [夸克网盘](https://pan.quark.cn/s/ec23c68aabc2) |
+| 103 | [2027《高中数学•新思路专题》圆锥曲线(PDF)](https://pan.fullday.cn/r/2027-pdf-f4cd0a1f/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-pdf-f4cd0a1f/) | [夸克网盘](https://pan.quark.cn/s/72085e23e4e6) |
+| 104 | [罗建勇高考数学一轮复习专项解答(上下册2027版)(PDF)](https://pan.fullday.cn/r/2027-pdf-9016fd11/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-pdf-9016fd11/) | [夸克网盘](https://pan.quark.cn/s/6f07cd7eff67) |
+| 105 | [2026考研政治1000题+精讲精练｜历年真题解析+核心考点(零基础适用)(PDF)](https://pan.fullday.cn/r/2026-1000-pdf-dcdf0c33/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-1000-pdf-dcdf0c33/) | [夸克网盘](https://pan.quark.cn/s/38328f862b1e) |
+| 106 | [2027版初中《同步思维导图》9年级上册(道法)(20268月定稿)(PDF)](https://pan.fullday.cn/r/2027-9-20268-pdf-5552ac56/) | 1 文件 | [官网](https://pan.fullday.cn/r/2027-9-20268-pdf-5552ac56/) | [夸克网盘](https://pan.quark.cn/s/55002e8b7468) |
+| 107 | [11月13日付费文](https://pan.fullday.cn/r/11-13-0239769b/) | 1 文件 | [官网](https://pan.fullday.cn/r/11-13-0239769b/) | [夸克网盘](https://pan.quark.cn/s/e041295ed028) |
+| 108 | [商业2.0(2026第9期)(《商业2.0》杂志社)](https://pan.fullday.cn/r/2-0-2026-9-2-0-53d000b0/) | 1 文件 | [官网](https://pan.fullday.cn/r/2-0-2026-9-2-0-53d000b0/) | [夸克网盘](https://pan.quark.cn/s/d207b4708c3c) |
+| 109 | [读书杂志2026合集(PDF)](https://pan.fullday.cn/r/2026-pdf-a6678fb8/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-pdf-a6678fb8/) | [夸克网盘](https://pan.quark.cn/s/864b6ab674c5) |
+| 110 | [Token经济:从算力第一性原理到智能未来(赵永新)](https://pan.fullday.cn/r/token-037b7278/) | 1 文件 | [官网](https://pan.fullday.cn/r/token-037b7278/) | [夸克网盘](https://pan.quark.cn/s/9677b0219197) |
+| 111 | [《醒与悟》5 册(PDF)](https://pan.fullday.cn/r/5-pdf-3ce568fb/) | 1 文件 | [官网](https://pan.fullday.cn/r/5-pdf-3ce568fb/) | [夸克网盘](https://pan.quark.cn/s/eeb9b8ed76c4) |
+| 112 | [《办事高手》(全5册)(DOCX / PDF / TXT)](https://pan.fullday.cn/r/5-docx-pdf-txt-40c6760b/) | 1 文件 | [官网](https://pan.fullday.cn/r/5-docx-pdf-txt-40c6760b/) | [夸克网盘](https://pan.quark.cn/s/749bd666d741) |
+| 113 | [穷人的底层逻辑(PDF)](https://pan.fullday.cn/r/pdf-1b32262f/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-1b32262f/) | [夸克网盘](https://pan.quark.cn/s/7c6a9b9613ae) |
+| 114 | [世俗真相笔记:深度剖析生活万象的底层逻辑(PDF)](https://pan.fullday.cn/r/pdf-ecbce948/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-ecbce948/) | [夸克网盘](https://pan.quark.cn/s/891f4f6c4370) |
+| 115 | [趣味物理:漫步平行宇宙(全四册)(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-1729ce19/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-1729ce19/) | [夸克网盘](https://pan.quark.cn/s/5b155f0077d2) |
+| 116 | [全球推理小说大集合超大超全包精选(PDF)](https://pan.fullday.cn/r/pdf-a7c85df2/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-a7c85df2/) | [夸克网盘](https://pan.quark.cn/s/d462e5ae3bef) |
+| 117 | [趣读经济学(套装共12册)(AZW3/EPUB/PDF)](https://pan.fullday.cn/r/12-azw3-epub-pdf-7e6fd0e6/) | 1 文件 | [官网](https://pan.fullday.cn/r/12-azw3-epub-pdf-7e6fd0e6/) | [夸克网盘](https://pan.quark.cn/s/4e8a4c47a919) |
+| 118 | [我不服(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-ac6723a2/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-ac6723a2/) | [夸克网盘](https://pan.quark.cn/s/4734d4142a30) |
+| 119 | [语文新课标必读经典中外名著(EPUB)](https://pan.fullday.cn/r/epub-8ce7862a/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-8ce7862a/) | [夸克网盘](https://pan.quark.cn/s/b3561f5e7c93) |
+| 120 | [手把手教你写出高分作文田雷(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-6a94ff0a/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-6a94ff0a/) | [夸克网盘](https://pan.quark.cn/s/84788ffac2e8) |
+| 121 | [经济学的40堂公开课经济学基础的读者也能听懂(PDF)](https://pan.fullday.cn/r/40-pdf-9dc58625/) | 1 文件 | [官网](https://pan.fullday.cn/r/40-pdf-9dc58625/) | [夸克网盘](https://pan.quark.cn/s/014f58cff1a2) |
+| 122 | [社会学书单4本,看透阶层的流动规律(EPUB/MOBI/PDF)](https://pan.fullday.cn/r/4-epub-mobi-pdf-14dd689a/) | 1 文件 | [官网](https://pan.fullday.cn/r/4-epub-mobi-pdf-14dd689a/) | [夸克网盘](https://pan.quark.cn/s/b729bd2dca76) |
+| 123 | [运筹术(PDF)](https://pan.fullday.cn/r/pdf-ce6b2ff0/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-ce6b2ff0/) | [夸克网盘](https://pan.quark.cn/s/a70c16e026e7) |
+| 124 | [2026版高中语文·作文素材手写笔记(PDF)](https://pan.fullday.cn/r/2026-pdf-6dd75e6e/) | 1 文件 | [官网](https://pan.fullday.cn/r/2026-pdf-6dd75e6e/) | [夸克网盘](https://pan.quark.cn/s/9a250e63ef8a) |
+| 125 | [性学与爱情心理学(PDF)](https://pan.fullday.cn/r/pdf-df8a835c/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-df8a835c/) | [夸克网盘](https://pan.quark.cn/s/5789ddc31201) |
+| 126 | [工作、消费主义和新穷人(AZW3/EPUB/MOBI)](https://pan.fullday.cn/r/azw3-epub-mobi-1df47e22/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-1df47e22/) | [夸克网盘](https://pan.quark.cn/s/a10a6456a28d) |
+| 127 | [职场进阶破局:从自我认知到团队管理的生存法则(PDF)](https://pan.fullday.cn/r/pdf-915458f3/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-915458f3/) | [夸克网盘](https://pan.quark.cn/s/b038f715c05a) |
+| 128 | [中华经典名著全本全注全译(PDF)](https://pan.fullday.cn/r/pdf-0755883c/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-0755883c/) | [夸克网盘](https://pan.quark.cn/s/23680410e1ab) |
+| 129 | [寒门诡将(PDF)](https://pan.fullday.cn/r/pdf-b84847ed/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-b84847ed/) | [夸克网盘](https://pan.quark.cn/s/6b2fc4b460f1) |
+| 130 | [智慧外脑:成为一个善思、会学、能写的人(EPUB/MOBI)](https://pan.fullday.cn/r/epub-mobi-ed5808c7/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-mobi-ed5808c7/) | [夸克网盘](https://pan.quark.cn/s/a3833ead6f32) |
+| 131 | [决策思维:人人必备的决策口袋书(AZW3/EPUB/MOBI)](https://pan.fullday.cn/r/azw3-epub-mobi-72ffd078/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-72ffd078/) | [夸克网盘](https://pan.quark.cn/s/e376174b612e) |
+| 132 | [批判性思维:思维、沟通、写作、应变、解决问题的根本技巧 第3部分(PDF)](https://pan.fullday.cn/r/3-pdf-223c13b0/) | 1 文件 | [官网](https://pan.fullday.cn/r/3-pdf-223c13b0/) | [夸克网盘](https://pan.quark.cn/s/1e936722cdec) |
+| 133 | [wl64 注意力经济:我们真的能理解算法吗(PDF)](https://pan.fullday.cn/r/wl64-pdf-ff626204/) | 1 文件 | [官网](https://pan.fullday.cn/r/wl64-pdf-ff626204/) | [夸克网盘](https://pan.quark.cn/s/a4314f6a85b1) |
+| 134 | [让孩子大开眼界的十万个为什么(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-bf63b34f/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-bf63b34f/) | [夸克网盘](https://pan.quark.cn/s/e77b5da513af) |
+| 135 | [高手的思维模式(PDF)](https://pan.fullday.cn/r/pdf-c5e71867/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-c5e71867/) | [夸克网盘](https://pan.quark.cn/s/3ccacac1380f) |
+| 136 | [认识世界:古代与中世纪哲学(EPUB/PDF)](https://pan.fullday.cn/r/epub-pdf-2c244b4f/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-pdf-2c244b4f/) | [夸克网盘](https://pan.quark.cn/s/ab3576ce6380) |
+| 137 | [惊呆了,哲学这么好用爆笑漫画神还原康德、尼采的烧脑思想(PDF)](https://pan.fullday.cn/r/pdf-1dcbdfad/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-1dcbdfad/) | [夸克网盘](https://pan.quark.cn/s/617c900e8c6f) |
+| 138 | [王东岳的中西哲学启蒙课(PDF)](https://pan.fullday.cn/r/pdf-36282208/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-36282208/) | [夸克网盘](https://pan.quark.cn/s/e43b15015c36) |
+| 139 | [血与蜜之地(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-27010780/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-27010780/) | [夸克网盘](https://pan.quark.cn/s/0f44379611fd) |
+| 140 | [a135.互联网职业通识20讲(完结)(PDF)](https://pan.fullday.cn/r/a135-20-pdf-4e8ec5de/) | 1 文件 | [官网](https://pan.fullday.cn/r/a135-20-pdf-4e8ec5de/) | [夸克网盘](https://pan.quark.cn/s/318652e95f58) |
+| 141 | [“得到”精英日课:做高段位的学习者(AZW3/EPUB/MOBI/PDF)](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-fb49f249/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-epub-mobi-pdf-fb49f249/) | [夸克网盘](https://pan.quark.cn/s/989ea5799cfe) |
+| 142 | [如何学习隐蔽催眠的艺术(PDF)](https://pan.fullday.cn/r/pdf-9cb88b84/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-9cb88b84/) | [夸克网盘](https://pan.quark.cn/s/891b78fdd2f1) |
+| 143 | [厨房里的人类学家(MOBI)](https://pan.fullday.cn/r/mobi-7aae9c63/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-7aae9c63/) | [夸克网盘](https://pan.quark.cn/s/7bdb0533e5cc) |
+| 144 | [认知男女(PDF)](https://pan.fullday.cn/r/pdf-af06e2f4/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-af06e2f4/) | [夸克网盘](https://pan.quark.cn/s/70ca50965ca7) |
+| 145 | [阿德勒心理学实践手册(EPUB/MOBI/PDF)](https://pan.fullday.cn/r/epub-mobi-pdf-656712d9/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-mobi-pdf-656712d9/) | [夸克网盘](https://pan.quark.cn/s/c216b6e6e7c7) |
+| 146 | [一天一个小百科——常见蔬菜认知(一)(PDF)](https://pan.fullday.cn/r/pdf-4e16f697/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-4e16f697/) | [夸克网盘](https://pan.quark.cn/s/14cc836d82fa) |
+| 147 | [十五五规划浅谈阅读推荐(PDF)](https://pan.fullday.cn/r/pdf-e5e8adba/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-e5e8adba/) | [夸克网盘](https://pan.quark.cn/s/17ea0fbfe4e5) |
+| 148 | [破罐子——一个80后的心灵自传(MOBI)](https://pan.fullday.cn/r/80-mobi-731e2fbf/) | 1 文件 | [官网](https://pan.fullday.cn/r/80-mobi-731e2fbf/) | [夸克网盘](https://pan.quark.cn/s/aa2c27be5015) |
+| 149 | [物化思维:发现心理学艺术化(MOBI)](https://pan.fullday.cn/r/mobi-117c9c70/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-117c9c70/) | [夸克网盘](https://pan.quark.cn/s/372c0935efdc) |
+| 150 | [小白领购物心理学(MOBI)](https://pan.fullday.cn/r/mobi-8e6106e6/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-8e6106e6/) | [夸克网盘](https://pan.quark.cn/s/7b56a92c09c4) |
+| 151 | [幸福女人必修的经济学(MOBI)](https://pan.fullday.cn/r/mobi-364d4de4/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-364d4de4/) | [夸克网盘](https://pan.quark.cn/s/e8c56285bfff) |
+| 152 | [人类学(MOBI)](https://pan.fullday.cn/r/mobi-a885f827/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-a885f827/) | [夸克网盘](https://pan.quark.cn/s/c79c0220fd81) |
+| 153 | [正面管教(EPUB/PDF)](https://pan.fullday.cn/r/epub-pdf-70f9d663/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-pdf-70f9d663/) | [夸克网盘](https://pan.quark.cn/s/cf6c01926271) |
+| 154 | [经济学(PDF)](https://pan.fullday.cn/r/pdf-21d5fd0c/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-21d5fd0c/) | [夸克网盘](https://pan.quark.cn/s/46ebc8cd58ab) |
+| 155 | [第一本经济学(PDF)](https://pan.fullday.cn/r/pdf-04bb4186/) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-04bb4186/) | [夸克网盘](https://pan.quark.cn/s/4784ceebb6bf) |
+| 156 | [薛兆丰经济学讲义(PDF)](../../items/docs/%E8%96%9B%E5%85%86%E4%B8%B0%E7%BB%8F%E6%B5%8E%E5%AD%A6%E8%AE%B2%E4%B9%89-PDF-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | 1 文件 | [官网](https://pan.fullday.cn/r/pdf-88589979/) | [夸克网盘](https://pan.quark.cn/s/b784e2335e22) |
+| 157 | [AI时代生存手册:零基础掌握DeepSeek(EPUB)](https://pan.fullday.cn/r/ai-deepseek-epub-370cfe0a/) | 1 文件 | [官网](https://pan.fullday.cn/r/ai-deepseek-epub-370cfe0a/) | [夸克网盘](https://pan.quark.cn/s/898fe4285e59) |
+| 158 | [从0到1:开启商业与未来的秘密(EPUB)](https://pan.fullday.cn/r/0-1-epub-589c3547/) | 1 文件 | [官网](https://pan.fullday.cn/r/0-1-epub-589c3547/) | [夸克网盘](https://pan.quark.cn/s/2aa2200b6591) |
+| 159 | [齐民要术(EPUB)](https://pan.fullday.cn/r/epub-9891f654/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-9891f654/) | [夸克网盘](https://pan.quark.cn/s/710c1ac9b432) |
+| 160 | [得鱼忘荃(EPUB)](https://pan.fullday.cn/r/epub-5c20ea3b/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-5c20ea3b/) | [夸克网盘](https://pan.quark.cn/s/e2bb289990bb) |
+| 161 | [底层逻辑:看清这个世界的底牌(AZW3)](https://pan.fullday.cn/r/azw3-f44a4175/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-f44a4175/) | [夸克网盘](https://pan.quark.cn/s/70dbabc44081) |
+| 162 | [底层逻辑 - 张羽(MOBI)](https://pan.fullday.cn/r/mobi-afd3c950/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-afd3c950/) | [夸克网盘](https://pan.quark.cn/s/e2dc8c570421) |
+| 163 | [权衡:批判性思维的探究与应用权衡(EPUB/MOBI/PDF)](https://pan.fullday.cn/r/epub-mobi-pdf-ac2f0d13/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-mobi-pdf-ac2f0d13/) | [夸克网盘](https://pan.quark.cn/s/62d4e2c9a72e) |
+| 164 | [斯坦福极简经济学(AZW3)](https://pan.fullday.cn/r/azw3-bcd31b57/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-bcd31b57/) | [夸克网盘](https://pan.quark.cn/s/36aea1871583) |
+| 165 | [经济学方法论(MOBI)](https://pan.fullday.cn/r/mobi-f7941825/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-f7941825/) | [夸克网盘](https://pan.quark.cn/s/fb0151b4cd2d) |
+| 166 | [魔鬼经济学系列(套装共4册)(MOBI)](https://pan.fullday.cn/r/4-mobi-084e42d6/) | 1 文件 | [官网](https://pan.fullday.cn/r/4-mobi-084e42d6/) | [夸克网盘](https://pan.quark.cn/s/e0d6cc11d1d9) |
+| 167 | [守口如瓶(MOBI)](https://pan.fullday.cn/r/mobi-663516c2/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-663516c2/) | [夸克网盘](https://pan.quark.cn/s/60ed682f3ad7) |
+| 168 | [自然法典(MOBI)](https://pan.fullday.cn/r/mobi-92f91ebb/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-92f91ebb/) | [夸克网盘](https://pan.quark.cn/s/95d99025f526) |
+| 169 | [章鱼时代(MOBI)](https://pan.fullday.cn/r/mobi-a93691ac/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-a93691ac/) | [夸克网盘](https://pan.quark.cn/s/bfb468a4b5cb) |
+| 170 | [正确阅读(MOBI)](https://pan.fullday.cn/r/mobi-37f0307c/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-37f0307c/) | [夸克网盘](https://pan.quark.cn/s/17da2dca9ab8) |
+| 171 | [长夜难明(MOBI)](https://pan.fullday.cn/r/mobi-ee01bec7/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-ee01bec7/) | [夸克网盘](https://pan.quark.cn/s/64be8a6c8226) |
+| 172 | [自省之书(MOBI)](https://pan.fullday.cn/r/mobi-27cce807/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-27cce807/) | [夸克网盘](https://pan.quark.cn/s/263b682cf8e1) |
+| 173 | [长物志(MOBI)](https://pan.fullday.cn/r/mobi-7b2f72de/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-7b2f72de/) | [夸克网盘](https://pan.quark.cn/s/93c66adcdc1e) |
+| 174 | [发展心理学(AZW3)](https://pan.fullday.cn/r/azw3-1a25c529/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-1a25c529/) | [夸克网盘](https://pan.quark.cn/s/7124ba0d75d9) |
+| 175 | [迈尔斯直觉心理学(AZW3)](https://pan.fullday.cn/r/azw3-bcbef7ff/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-bcbef7ff/) | [夸克网盘](https://pan.quark.cn/s/bac2db16bf0e) |
+| 176 | [心理学十六讲(MOBI)](https://pan.fullday.cn/r/mobi-5a7d75de/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-5a7d75de/) | [夸克网盘](https://pan.quark.cn/s/466cd705abe1) |
+| 177 | [生活中的行为心理学 - 黎昕(MOBI)](https://pan.fullday.cn/r/mobi-28d2bc4c/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-28d2bc4c/) | [夸克网盘](https://pan.quark.cn/s/a0b6391c5946) |
+| 178 | [心理学的故事 - 墨顿·亨特(MOBI)](https://pan.fullday.cn/r/mobi-560f5ae7/) | 1 文件 | [官网](https://pan.fullday.cn/r/mobi-560f5ae7/) | [夸克网盘](https://pan.quark.cn/s/c79b153515b9) |
+| 179 | [心理学家教你职业规划(EPUB/MOBI/PDF)](https://pan.fullday.cn/r/epub-mobi-pdf-de1df504/) | 1 文件 | [官网](https://pan.fullday.cn/r/epub-mobi-pdf-de1df504/) | [夸克网盘](https://pan.quark.cn/s/28b2e56ae67b) |
+| 180 | [生活心理学(6册合集)(MOBI)](https://pan.fullday.cn/r/6-mobi-5441a79d/) | 1 文件 | [官网](https://pan.fullday.cn/r/6-mobi-5441a79d/) | [夸克网盘](https://pan.quark.cn/s/7d75b60fb974) |
+| 181 | [心理学统治世界(全三册)(AZW3)](https://pan.fullday.cn/r/azw3-0e3fd7e5/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-0e3fd7e5/) | [夸克网盘](https://pan.quark.cn/s/02c49a147705) |
+| 182 | [序跋集(AZW3)](https://pan.fullday.cn/r/azw3-1b0f8043/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-1b0f8043/) | [夸克网盘](https://pan.quark.cn/s/b527e39f57f6) |
+| 183 | [瓦利斯(AZW3)](https://pan.fullday.cn/r/azw3-950318f0/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-950318f0/) | [夸克网盘](https://pan.quark.cn/s/ac7087e7798a) |
+| 184 | [完美末日(AZW3)](https://pan.fullday.cn/r/azw3-703f9ade/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-703f9ade/) | [夸克网盘](https://pan.quark.cn/s/464ab6e0e6d8) |
+| 185 | [小谎言(AZW3)](https://pan.fullday.cn/r/azw3-f6f57f22/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-f6f57f22/) | [夸克网盘](https://pan.quark.cn/s/1a310c07aa16) |
+| 186 | [夜读抄(AZW3)](https://pan.fullday.cn/r/azw3-ed09891a/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-ed09891a/) | [夸克网盘](https://pan.quark.cn/s/b177a07ed1da) |
+| 187 | [妩媚航班(AZW3)](https://pan.fullday.cn/r/azw3-a72c2236/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-a72c2236/) | [夸克网盘](https://pan.quark.cn/s/926306366ca5) |
+| 188 | [颤栗世界(AZW3)](https://pan.fullday.cn/r/azw3-e7f4aab5/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-e7f4aab5/) | [夸克网盘](https://pan.quark.cn/s/7fa8ffde1065) |
+| 189 | [下游老人(AZW3)](https://pan.fullday.cn/r/azw3-fa6209b0/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-fa6209b0/) | [夸克网盘](https://pan.quark.cn/s/35bb8839f223) |
+| 190 | [高能预警(AZW3)](https://pan.fullday.cn/r/azw3-02ed30d1/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-02ed30d1/) | [夸克网盘](https://pan.quark.cn/s/7ed33750b53c) |
+| 191 | [思科九年(AZW3)](https://pan.fullday.cn/r/azw3-215e1bb9/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-215e1bb9/) | [夸克网盘](https://pan.quark.cn/s/79540eedfcc8) |
+| 192 | [两户人家(AZW3)](https://pan.fullday.cn/r/azw3-1e5507bb/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-1e5507bb/) | [夸克网盘](https://pan.quark.cn/s/a453b9e8ebd3) |
+| 193 | [小于一(AZW3)](https://pan.fullday.cn/r/azw3-2178240e/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-2178240e/) | [夸克网盘](https://pan.quark.cn/s/034fb7dfb17e) |
+| 194 | [走读西湖(AZW3)](https://pan.fullday.cn/r/azw3-9d5235ea/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-9d5235ea/) | [夸克网盘](https://pan.quark.cn/s/4df66817f5ff) |
+| 195 | [米娅,快跑(AZW3)](https://pan.fullday.cn/r/azw3-0a7d8a26/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-0a7d8a26/) | [夸克网盘](https://pan.quark.cn/s/fa3aed3765d5) |
+| 196 | [歌剧魅影(AZW3)](https://pan.fullday.cn/r/azw3-d98b0dac/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-d98b0dac/) | [夸克网盘](https://pan.quark.cn/s/415e5e2ab4f8) |
+| 197 | [科学外史(AZW3)](https://pan.fullday.cn/r/azw3-2d4cbcd2/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-2d4cbcd2/) | [夸克网盘](https://pan.quark.cn/s/45d06d62b8a2) |
+| 198 | [穹顶之下(AZW3)](https://pan.fullday.cn/r/azw3-4e5fbcd1/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-4e5fbcd1/) | [夸克网盘](https://pan.quark.cn/s/a3b0fca3b6a3) |
+| 199 | [哈耶克评传(AZW3)](https://pan.fullday.cn/r/azw3-536c4342/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-536c4342/) | [夸克网盘](https://pan.quark.cn/s/da6c9f7f8a33) |
+| 200 | [首长秘书(AZW3)](https://pan.fullday.cn/r/azw3-d580d730/) | 1 文件 | [官网](https://pan.fullday.cn/r/azw3-d580d730/) | [夸克网盘](https://pan.quark.cn/s/fb3e02881b17) |
 
-分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [下一页 →](./page-2.md)
+分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [下一页 →](./page-2.md)
