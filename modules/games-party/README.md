@@ -29,7 +29,7 @@
 | 21 | [近千份超全创意折纸图解教程合集(730+ 文件:动物/人物/花饰/几何)](https://pan.fullday.cn/r/730-515c8e11/) | JPG · 738 文件 · 427 MB | [官网](https://pan.fullday.cn/r/730-515c8e11/) | [夸克网盘](https://pan.quark.cn/s/19ad79d2cee5) |
 | 22 | [图解扑克魔术大全 — 杨廷梓 / 宋维炳(聚会近景魔术教材 PDF)](https://pan.fullday.cn/r/pdf-0e49ad42/) | PDF · 1 文件 · 1.62 MB | [官网](https://pan.fullday.cn/r/pdf-0e49ad42/) | [夸克网盘](https://pan.quark.cn/s/d5cd88995833) |
 | 23 | [新编智慧折纸大全(进阶益智创意手工图解 PDF)](https://pan.fullday.cn/r/pdf-da19f00b/) | RAR · 2 文件 · 111 MB | [官网](https://pan.fullday.cn/r/pdf-da19f00b/) | [夸克网盘](https://pan.quark.cn/s/a31fe8caead2) |
-| 24 | [经典手工折纸大全(全彩分步图解版 PDF)](https://pan.fullday.cn/r/pdf-7c72b21e/) | PDF · 2 文件 · 35.1 MB | [官网](https://pan.fullday.cn/r/pdf-7c72b21e/) | [夸克网盘](https://pan.quark.cn/s/785dc44d34a3) |
+| 24 | [经典手工折纸大全(全彩分步图解版 PDF)](../../items/games-party/%E7%BB%8F%E5%85%B8%E6%89%8B%E5%B7%A5%E6%8A%98%E7%BA%B8%E5%A4%A7%E5%85%A8-%E5%85%A8%E5%BD%A9%E5%88%86%E6%AD%A5%E5%9B%BE%E8%A7%A3%E7%89%88-PDF-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | PDF · 2 文件 · 35.1 MB | [官网](https://pan.fullday.cn/r/pdf-7c72b21e/) | [夸克网盘](https://pan.quark.cn/s/785dc44d34a3) |
 | 25 | [趣味数学辞典(经典逻辑谜题、博弈与数理游戏全编 PDF)](https://pan.fullday.cn/r/pdf-b04327ed/) | PDF · 2 文件 · 14.6 MB | [官网](https://pan.fullday.cn/r/pdf-b04327ed/) | [夸克网盘](https://pan.quark.cn/s/614f09d24058) |
 | 26 | [18 堂超酷炫近景魔术教学视频课程(全21集完结 MP4)](https://pan.fullday.cn/r/18-21-mp4-66dc85a3/) | MP4 · 24 文件 · 1.01 GB | [官网](https://pan.fullday.cn/r/18-21-mp4-66dc85a3/) | [夸克网盘](https://pan.quark.cn/s/33b8851e7310) |
 | 27 | [和那威学五子棋:系统掌握五子棋攻防技巧(全11集完结高清视频课)](https://pan.fullday.cn/r/11-36e4d7f7/) | MP4 · 12 文件 · 1.49 GB | [官网](https://pan.fullday.cn/r/11-36e4d7f7/) | [夸克网盘](https://pan.quark.cn/s/9328d107be13) |
