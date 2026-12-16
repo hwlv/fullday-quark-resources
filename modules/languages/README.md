@@ -2,7 +2,7 @@
 
 [← 返回总导航](../../README.md) · [官网「外语学习」分类](https://pan.fullday.cn/c/languages/) · [全站搜索](https://pan.fullday.cn/search/) · [天天外语](https://pan-lang.fullday.cn/)
 
-> 英语四六级、考研英语、雅思托福、词典与小语种学习资料。本模块共 **843** 条索引（当前第 1 / 5 页）。
+> 英语四六级、考研英语、雅思托福、词典与小语种学习资料。本模块共 **822** 条索引（当前第 1 / 5 页）。
 
 分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [5](./page-5.md) · [下一页 →](./page-2.md)
 
@@ -34,7 +34,7 @@
 | 24 | [《牛津书虫系列》1-6 级全套完整合集(PDF 电子书 + 配套音频 · 3000+ 文件)](../../items/languages/%E7%89%9B%E6%B4%A5%E4%B9%A6%E8%99%AB%E7%B3%BB%E5%88%97-pdf-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | PDF · 15 文件 · 6.58 GB | [官网](https://pan.fullday.cn/r/oxford-bookworms-level-1-6-complete/) | [夸克网盘](https://pan.quark.cn/s/6567fba46081) |
 | 25 | [2026年12月英语四六级最新押题预测与考前冲刺大合集（石雷鹏/刘晓燕/梁伟等）](../../items/languages/2026%E5%B9%B412%E6%9C%88%E8%8B%B1%E8%AF%AD%E5%9B%9B%E5%85%AD%E7%BA%A7%E6%9C%80%E6%96%B0%E6%8A%BC%E9%A2%98%E9%A2%84%E6%B5%8B%E4%B8%8E%E8%80%83%E5%89%8D%E5%86%B2%E5%88%BA%E5%A4%A7%E5%90%88%E9%9B%86-%E7%9F%B3%E9%9B%B7%E9%B9%8F-jpg-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | JPG · 19 文件 · 399 GB | [官网](https://pan.fullday.cn/r/2026-12-a4aa58a6/) | [夸克网盘](https://pan.quark.cn/s/535baeabcbf1) |
 | 26 | [2026年12月大学英语六级 CET-6 全程备考与名师视频课大合集（含梁伟等）](../../items/languages/2026%E5%B9%B412%E6%9C%88%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%85%AD%E7%BA%A7-CET-6-jpg-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | JPG · 3 文件 · 614 GB | [官网](https://pan.fullday.cn/r/2026-12-cet-6-70b46ba0/) | [夸克网盘](https://pan.quark.cn/s/a2c3c1a5f496) |
-| 27 | [365天英语口语大全(套装共6册)](https://pan.fullday.cn/r/365-6-d8ff3a4e/) | EPUB · 3 文件 · 86.6 MB | [官网](https://pan.fullday.cn/r/365-6-d8ff3a4e/) | [夸克网盘](https://pan.quark.cn/s/77b4c2ea9751) |
+| 27 | [365天英语口语大全(套装共6册)](../../items/languages/365%E5%A4%A9%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%E5%A4%A7%E5%85%A8-%E5%A5%97%E8%A3%85%E5%85%B16%E5%86%8C-epub-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | EPUB · 3 文件 · 86.6 MB | [官网](https://pan.fullday.cn/r/365-6-d8ff3a4e/) | [夸克网盘](https://pan.quark.cn/s/77b4c2ea9751) |
 | 28 | [【英语语法全程课】零基础适用(全集50讲)](../../items/languages/%E8%8B%B1%E8%AF%AD%E8%AF%AD%E6%B3%95%E5%85%A8%E7%A8%8B%E8%AF%BE-%E9%9B%B6%E5%9F%BA%E7%A1%80%E9%80%82%E7%94%A8-%E5%85%A8%E9%9B%8650%E8%AE%B2-mp4-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | MP4 · 51 文件 · 361 MB | [官网](https://pan.fullday.cn/r/50-84c3127f/) | [夸克网盘](https://pan.quark.cn/s/9a7923975027) |
 | 29 | [唐盾:日语N2考前冲刺](https://pan.fullday.cn/r/n2-5f8392d1/) | MP4 · 13 文件 · 959 MB | [官网](https://pan.fullday.cn/r/n2-5f8392d1/) | [夸克网盘](https://pan.quark.cn/s/79f9de87f611) |
 | 30 | [零基础到进阶韩语系统视频教程与教材资料大全](https://pan.fullday.cn/r/res-d575044f/) | 83 文件 · 2.20 GB | [官网](https://pan.fullday.cn/r/res-d575044f/) | [夸克网盘](https://pan.quark.cn/s/74df65f3b271) |
@@ -46,7 +46,7 @@
 | 36 | [日语能力考 JLPT N1 历年真题、详尽解析与听力原文完整备考资料包](https://pan.fullday.cn/r/jlpt-n1-past-exams-listening-pack-9b7bf4c6/) | 5 文件 · 1.90 GB | [官网](https://pan.fullday.cn/r/jlpt-n1-past-exams-listening-pack-9b7bf4c6/) | [夸克网盘](https://pan.quark.cn/s/2cca8b969b8a) |
 | 37 | [《新版标准日本语》初级下册讲练结合高清系统视频教程（词汇 + 语法 + 课文）](https://pan.fullday.cn/r/standard-japanese-elementary-2-video-70a8f8f2/) | MP4 · 77 文件 · 23.4 GB | [官网](https://pan.fullday.cn/r/standard-japanese-elementary-2-video-70a8f8f2/) | [夸克网盘](https://pan.quark.cn/s/a7831be31408) |
 | 38 | [《大家的日语》初级上下册系统课程 + 出口仁文型讲解 + 配套音频 MP3 合集](https://pan.fullday.cn/r/minna-no-nihongo-complete-course-mp3-59b9f361/) | XLS · 593 文件 · 7.56 GB | [官网](https://pan.fullday.cn/r/minna-no-nihongo-complete-course-mp3-59b9f361/) | [夸克网盘](https://pan.quark.cn/s/3bce132f1a95) |
-| 39 | [剑桥雅思真题全套合集（A 类学术类 · 含真题 PDF、名师精讲解析与听力音频）](https://pan.fullday.cn/r/cambridge-ielts-academic-full-pack-a6c2e3c5/) | 5 文件 · 1.71 GB | [官网](https://pan.fullday.cn/r/cambridge-ielts-academic-full-pack-a6c2e3c5/) | [夸克网盘](https://pan.quark.cn/s/856f333bb18c) |
+| 39 | [剑桥雅思真题全套合集（A 类学术类 · 含真题 PDF、名师精讲解析与听力音频）](../../items/languages/%E5%89%91%E6%A1%A5%E9%9B%85%E6%80%9D%E7%9C%9F%E9%A2%98%E5%85%A8%E5%A5%97%E5%90%88%E9%9B%86-A-%E7%B1%BB%E5%AD%A6%E6%9C%AF%E7%B1%BB-%E5%90%AB%E7%9C%9F%E9%A2%98-PDF-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | 5 文件 · 1.71 GB | [官网](https://pan.fullday.cn/r/cambridge-ielts-academic-full-pack-a6c2e3c5/) | [夸克网盘](https://pan.quark.cn/s/856f333bb18c) |
 | 40 | [宋逸轩《哈利波特》英文原著 1–7 部逐章精读讲解系统音视频合集（244 文件）](../../items/languages/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | 7 文件 · 26.3 GB | [官网](https://pan.fullday.cn/r/harry-potter-english-novel-intensive-fecce017/) | [夸克网盘](https://pan.quark.cn/s/c11970f714a7) |
 | 41 | [英语名师赖世雄《42 节口语终极大课》完结高清视频 + 配套 PDF 讲义](https://pan.fullday.cn/r/lai-shixiong-42-english-speaking-cou-663a5a89/) | MP4 · 44 文件 · 4.67 GB | [官网](https://pan.fullday.cn/r/lai-shixiong-42-english-speaking-cou-663a5a89/) | [夸克网盘](https://pan.quark.cn/s/19388abb6a6c) |
 | 42 | [上海外国语大学·顾悦教授《终极英语口语课》152 集完整高清系统视频教程](https://pan.fullday.cn/r/sisu-guyue-ultimate-english-speaking-7145aff3/) | MP4 · 100 文件 · 10.9 GB | [官网](https://pan.fullday.cn/r/sisu-guyue-ultimate-english-speaking-7145aff3/) | [夸克网盘](https://pan.quark.cn/s/62613b00ed34) |
@@ -129,84 +129,84 @@
 | 119 | [油管百万粉丝English with Lucy全套课程(305集视频+音频+英文字幕+讲义)](https://pan.fullday.cn/r/english-with-lucy-305-8b225d06/) | 1 文件 | [官网](https://pan.fullday.cn/r/english-with-lucy-305-8b225d06/) | [夸克网盘](https://pan.quark.cn/s/42edab58ea82) |
 | 120 | [B站超400万播放《英语零基础直达六级》全套系统精讲课](https://pan.fullday.cn/r/b-400-0c8e7787/) | 1 文件 | [官网](https://pan.fullday.cn/r/b-400-0c8e7787/) | [夸克网盘](https://pan.quark.cn/s/c8400fb6619c) |
 | 121 | [美国国家地理《Reach》原版教材全套(音视频+高清PDF+练习册)](https://pan.fullday.cn/r/reach-pdf-68e8e924/) | 1 文件 | [官网](https://pan.fullday.cn/r/reach-pdf-68e8e924/) | [夸克网盘](https://pan.quark.cn/s/346ce8a1d79a) |
-| 122 | [【英语单词轻松记忆——活用思维导图】.(美).贝斯特.可打印](https://pan.fullday.cn/r/res-5205d984/) | PDF · 1 文件 · 11.6 MB | [官网](https://pan.fullday.cn/r/res-5205d984/) | [夸克网盘](https://pan.quark.cn/s/efbc60130d69) |
-| 123 | [【英语词源趣谈】.庄和诚.扫描版](https://pan.fullday.cn/r/res-8f87fcd1/) | PDF · 1 文件 · 18.7 MB | [官网](https://pan.fullday.cn/r/res-8f87fcd1/) | [夸克网盘](https://pan.quark.cn/s/a42dc71ea4df) |
-| 124 | [【英语词根与单词的说文解字修订版】.李平武.扫描版](https://pan.fullday.cn/r/res-b98745f7/) | PDF · 1 文件 · 38.4 MB | [官网](https://pan.fullday.cn/r/res-b98745f7/) | [夸克网盘](https://pan.quark.cn/s/b190880c5125) |
-| 125 | [【V版】英语单词词根词缀记忆法:看这本就够_权英焕_中国纺织_2017.9](https://pan.fullday.cn/r/v-2017-9-5c98fd1f/) | PDF · 1 文件 · 10.0 MB | [官网](https://pan.fullday.cn/r/v-2017-9-5c98fd1f/) | [夸克网盘](https://pan.quark.cn/s/2546692966ae) |
-| 126 | [【踏踏实实学英语](https://pan.fullday.cn/r/res-c5f23d4e/) | PDF · 1 文件 · 7.48 MB | [官网](https://pan.fullday.cn/r/res-c5f23d4e/) | [夸克网盘](https://pan.quark.cn/s/f6874e73951d) |
-| 127 | [【muchong.com】刘伊翰:中国人的英语单词速记法快速记忆英语10000基本词汇](https://pan.fullday.cn/r/muchong-com-10000-35b9e969/) | PDF · 1 文件 · 40.5 MB | [官网](https://pan.fullday.cn/r/muchong-com-10000-35b9e969/) | [夸克网盘](https://pan.quark.cn/s/4bdce45161f8) |
-| 128 | [【连老外都在用的图解英语单词词根】.彭明玮.扫描版【](https://pan.fullday.cn/r/res-9309eb95/) | PDF · 1 文件 · 24.8 MB | [官网](https://pan.fullday.cn/r/res-9309eb95/) | [夸克网盘](https://pan.quark.cn/s/d22aca1580cc) |
-| 129 | [【看漫画学英语:学英语先学介词(54个介词完全图解)】.Jason.扫描版](https://pan.fullday.cn/r/54-jason-9f772853/) | PDF · 1 文件 · 41.2 MB | [官网](https://pan.fullday.cn/r/54-jason-9f772853/) | [夸克网盘](https://pan.quark.cn/s/ca639f820a40) · [迅雷云盘](https://pan.xunlei.com/s/VP8dDM-IAx25NIF2UVJSK8MSA1)（码:mk74） |
-| 130 | [【结束蹦单词时代.外教教你用连词】.Raffaela.S.A.Buonocore.扫描版【电子书](https://pan.fullday.cn/r/raffaela-s-a-buonocore-4f8e3cd4/) | PDF · 1 文件 · 10.0 MB | [官网](https://pan.fullday.cn/r/raffaela-s-a-buonocore-4f8e3cd4/) | [夸克网盘](https://pan.quark.cn/s/6028ed202a93) |
-| 131 | [【金牌英语单词王13000】.金利.扫描版](https://pan.fullday.cn/r/13000-399d9b52/) | PDF · 1 文件 · 76.7 MB | [官网](https://pan.fullday.cn/r/13000-399d9b52/) | [夸克网盘](https://pan.quark.cn/s/80623e6210bc) |
-| 132 | [【解密英语学外语从零点到绝顶的最速路径】.谢国芳.扫描版](https://pan.fullday.cn/r/res-13ef7416/) | PDF · 1 文件 · 19.8 MB | [官网](https://pan.fullday.cn/r/res-13ef7416/) | [夸克网盘](https://pan.quark.cn/s/9992964c19a8) |
-| 133 | [【基础英语语法】.(美)Jennifer.Seid&a.hael.Swam.插图版](https://pan.fullday.cn/r/jennifer-seid-a-hael-swam-6e2c59a2/) | PDF · 1 文件 · 30.6 MB | [官网](https://pan.fullday.cn/r/jennifer-seid-a-hael-swam-6e2c59a2/) | [夸克网盘](https://pan.quark.cn/s/88e5ff92ea98) |
-| 134 | [【愤怒的英语:英语这样说才不会出洋相】.(美)Jeremy.Webb著.扫描版【学习库](https://pan.fullday.cn/r/jeremy-webb-ec4d9fe1/) | PDF · 1 文件 · 20.0 MB | [官网](https://pan.fullday.cn/r/jeremy-webb-ec4d9fe1/) | [夸克网盘](https://pan.quark.cn/s/df9bc859fb88) |
-| 135 | [【把你的英语用起来】.伍君仪.刘晓光.扫描版【电子书](https://pan.fullday.cn/r/res-c96703fd/) | PDF · 1 文件 · 50.8 MB | [官网](https://pan.fullday.cn/r/res-c96703fd/) | [夸克网盘](https://pan.quark.cn/s/f6e016c72b3a) |
-| 136 | [【不能错过的英语启蒙】.安妮鲜花著.双色扫描版【](https://pan.fullday.cn/r/res-06b3fb87/) | PDF · 1 文件 · 34.7 MB | [官网](https://pan.fullday.cn/r/res-06b3fb87/) | [夸克网盘](https://pan.quark.cn/s/99c6199b306e) |
-| 137 | [【7000单词排行榜】.我识全球语文教学中心.扫描版【电子书](https://pan.fullday.cn/r/7000-dd757bac/) | PDF · 1 文件 · 88.4 MB | [官网](https://pan.fullday.cn/r/7000-dd757bac/) | [夸克网盘](https://pan.quark.cn/s/6b9c69e9cbab) |
-| 138 | [【100个句子搞定英语语法】.苑涛等.影印版](https://pan.fullday.cn/r/100-a6815672/) | PDF · 1 文件 · 10.1 MB | [官网](https://pan.fullday.cn/r/100-a6815672/) | [夸克网盘](https://pan.quark.cn/s/0b92cb08b64d) |
-| 139 | [【10天背会大学英语四级词汇】.邢方亮.扫描版](https://pan.fullday.cn/r/10-3f74b730/) | PDF · 1 文件 · 3.35 MB | [官网](https://pan.fullday.cn/r/10-3f74b730/) | [夸克网盘](https://pan.quark.cn/s/0dc42a2b5074) |
-| 140 | [【3招听懂英语】](https://pan.fullday.cn/r/3-9f6130b7/) | PDF · 1 文件 · 39.7 MB | [官网](https://pan.fullday.cn/r/3-9f6130b7/) | [夸克网盘](https://pan.quark.cn/s/35369c495ae0) |
-| 141 | [【1分钟英语:小学生1000单词一学就会】扫描版](https://pan.fullday.cn/r/1-1000-f7bd486d/) | PDF · 1 文件 · 37.3 MB | [官网](https://pan.fullday.cn/r/1-1000-f7bd486d/) | [夸克网盘](https://pan.quark.cn/s/0e0810480632) |
-| 142 | [7000单词不用背 曹韦婕等.扫描版](https://pan.fullday.cn/r/7000-6ee5be50/) | PDF · 1 文件 · 33.2 MB | [官网](https://pan.fullday.cn/r/7000-6ee5be50/) | [夸克网盘](https://pan.quark.cn/s/25cf29e4caa9) |
-| 143 | [2002 6.8 成寒《躺着学英语:听力从零到满分》](https://pan.fullday.cn/r/2002-6-8-44a3cca2/) | PDF · 1 文件 · 3.26 MB | [官网](https://pan.fullday.cn/r/2002-6-8-44a3cca2/) | [夸克网盘](https://pan.quark.cn/s/f9682c88cd8b) |
-| 144 | [1500英语单词口袋书高清彩版 分好类 超好背](https://pan.fullday.cn/r/1500-ff08c512/) | PDF · 1 文件 · 10.1 MB | [官网](https://pan.fullday.cn/r/1500-ff08c512/) | [夸克网盘](https://pan.quark.cn/s/7cde314dec6e) |
-| 145 | [15000情境英语单词](https://pan.fullday.cn/r/15000-48b8970a/) | PDF · 1 文件 · 12.1 MB | [官网](https://pan.fullday.cn/r/15000-48b8970a/) | [夸克网盘](https://pan.quark.cn/s/d8b8e2e50e70) |
-| 146 | [100个句子搞定英语语法](https://pan.fullday.cn/r/100-fda1a1c4/) | PDF · 1 文件 · 10.1 MB | [官网](https://pan.fullday.cn/r/100-fda1a1c4/) | [夸克网盘](https://pan.quark.cn/s/8b7047c6a0e0) |
-| 147 | [30小时牢记3年英语单词 打1](https://pan.fullday.cn/r/30-3-1-499ebdb2/) | PDF · 1 文件 · 23.3 MB | [官网](https://pan.fullday.cn/r/30-3-1-499ebdb2/) | [夸克网盘](https://pan.quark.cn/s/e6c6ad16d3e0) |
-| 148 | [30天突破商务英语口语](https://pan.fullday.cn/r/30-468c1d38/) | PDF · 1 文件 · 6.06 MB | [官网](https://pan.fullday.cn/r/30-468c1d38/) | [夸克网盘](https://pan.quark.cn/s/2d7f6a9eda99) |
-| 149 | [30天突破情景英语口语](https://pan.fullday.cn/r/30-55e6c366/) | PDF · 1 文件 · 4.09 MB | [官网](https://pan.fullday.cn/r/30-55e6c366/) | [夸克网盘](https://pan.quark.cn/s/b3116463519e) |
-| 150 | [30天突破面试英语口语](https://pan.fullday.cn/r/30-110cc1ca/) | PDF · 1 文件 · 4.08 MB | [官网](https://pan.fullday.cn/r/30-110cc1ca/) | [夸克网盘](https://pan.quark.cn/s/264a3e0b7fa4) |
-| 151 | [22天搞定剑桥商务英语_中级词汇](https://pan.fullday.cn/r/22-05defe72/) | PDF · 1 文件 · 5.15 MB | [官网](https://pan.fullday.cn/r/22-05defe72/) | [夸克网盘](https://pan.quark.cn/s/fd4ed058aaa8) |
-| 152 | [22天搞定剑桥商务英语_高级词汇](https://pan.fullday.cn/r/22-42b609b9/) | PDF · 1 文件 · 5.97 MB | [官网](https://pan.fullday.cn/r/22-42b609b9/) | [夸克网盘](https://pan.quark.cn/s/39565f238d0b) |
-| 153 | [22天搞定剑桥商务英语_初级词汇](https://pan.fullday.cn/r/22-dd4f6461/) | PDF · 1 文件 · 5.19 MB | [官网](https://pan.fullday.cn/r/22-dd4f6461/) | [夸克网盘](https://pan.quark.cn/s/e82f974f86cc) |
-| 154 | [8种练口语的方法](https://pan.fullday.cn/r/8-c35819f9/) | PDF · 1 文件 · 267 KB | [官网](https://pan.fullday.cn/r/8-c35819f9/) | [夸克网盘](https://pan.quark.cn/s/b2fdf12c9b11) |
-| 155 | [六级词汇词根+联想记忆法【2008】乱序版](https://pan.fullday.cn/r/2008-dea4b120/) | PDF · 1 文件 · 91.9 MB | [官网](https://pan.fullday.cn/r/2008-dea4b120/) | [夸克网盘](https://pan.quark.cn/s/3b9c8a14c03a) |
-| 156 | [3大误区:和native speaker交流才能学好英语?NO!](https://pan.fullday.cn/r/3-native-speaker-no-5f5ae49f/) | PDF · 1 文件 · 229 KB | [官网](https://pan.fullday.cn/r/3-native-speaker-no-5f5ae49f/) | [夸克网盘](https://pan.quark.cn/s/06a0e712d0d9) |
-| 157 | [英语听力口语易混词](https://pan.fullday.cn/r/res-ac5776b0/) | PDF · 1 文件 · 208 KB | [官网](https://pan.fullday.cn/r/res-ac5776b0/) | [夸克网盘](https://pan.quark.cn/s/0627bb024562) |
-| 158 | [英语不规则动词表通用版](https://pan.fullday.cn/r/res-eb344772/) | PDF · 1 文件 · 1.68 MB | [官网](https://pan.fullday.cn/r/res-eb344772/) | [夸克网盘](https://pan.quark.cn/s/9e3fa338b872) |
-| 159 | [秒杀7000单词谐音记忆法(网上买来的)](https://pan.fullday.cn/r/7000-c0e2ff85/) | DOC · 1 文件 · 23.9 MB | [官网](https://pan.fullday.cn/r/7000-c0e2ff85/) | [夸克网盘](https://pan.quark.cn/s/58e3e1c4b684) |
-| 160 | [李阳疯狂英语](https://pan.fullday.cn/r/res-9f3fa1b4/) | EPUB · 1 文件 · 295 KB | [官网](https://pan.fullday.cn/r/res-9f3fa1b4/) | [夸克网盘](https://pan.quark.cn/s/9fbfd01ddd3e) |
-| 161 | [电子书:黑英语](https://pan.fullday.cn/r/res-8928c18e/) | EPUB · 1 文件 · 203 KB | [官网](https://pan.fullday.cn/r/res-8928c18e/) | [夸克网盘](https://pan.quark.cn/s/cae896d51eb3) |
-| 162 | [新东方100个句子记完7000个雅思单词(高清扫描版)](https://pan.fullday.cn/r/100-7000-585b1cf0/) | PDF · 1 文件 · 79.8 MB | [官网](https://pan.fullday.cn/r/100-7000-585b1cf0/) | [夸克网盘](https://pan.quark.cn/s/740134bfc2ab) |
-| 163 | [100句记完7000个雅思词汇](https://pan.fullday.cn/r/100-7000-770b6079/) | DOCX · 1 文件 · 60.7 KB | [官网](https://pan.fullday.cn/r/100-7000-770b6079/) | [夸克网盘](https://pan.quark.cn/s/f753a26da552) |
-| 164 | [100个句子记完7000个雅思单词](https://pan.fullday.cn/r/100-7000-210e1b88/) | PDF · 1 文件 · 79.3 MB | [官网](https://pan.fullday.cn/r/100-7000-210e1b88/) | [夸克网盘](https://pan.quark.cn/s/6ad8d19b26d6) |
-| 165 | [20个单词走天下-王建南 著](https://pan.fullday.cn/r/20-9a808e4d/) | EPUB · 1 文件 · 2.49 MB | [官网](https://pan.fullday.cn/r/20-9a808e4d/) | [夸克网盘](https://pan.quark.cn/s/ff6e972f87dc) |
-| 166 | [China Daily-2020-09-24(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-24-pdf-259dd70e/) | PDF · 1 文件 · 10.7 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-24-pdf-259dd70e/) | [夸克网盘](https://pan.quark.cn/s/2225370bf139) |
-| 167 | [China Daily-2019-12-18(报刊PDF)](https://pan.fullday.cn/r/china-daily-2019-12-18-pdf-48dfa2a1/) | PDF · 1 文件 · 6.95 MB | [官网](https://pan.fullday.cn/r/china-daily-2019-12-18-pdf-48dfa2a1/) | [夸克网盘](https://pan.quark.cn/s/aa120534e5d0) |
-| 168 | [ChinaDaily英语精读·2022·大宗商品价格的持续上涨,将如何影响中国的经济?(上下篇)](https://pan.fullday.cn/r/chinadaily-2022-a85453b0/) | DOCX · 8 文件 | [官网](https://pan.fullday.cn/r/chinadaily-2022-a85453b0/) | [夸克网盘](https://pan.quark.cn/s/29087c23c0d1) |
-| 169 | [ChinaDaily英语精读·2022·0318 理解中国“动态清零”背后的逻辑](https://pan.fullday.cn/r/chinadaily-2022-0318-267e0b97/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/chinadaily-2022-0318-267e0b97/) | [夸克网盘](https://pan.quark.cn/s/41fa696d14aa) |
-| 170 | [ChinaDaily英语精读·2021·1210 沉睡3000多年的美女,背后藏着什么秘密?](https://pan.fullday.cn/r/chinadaily-2021-1210-3000-33ff211d/) | DOCX · 6 文件 | [官网](https://pan.fullday.cn/r/chinadaily-2021-1210-3000-33ff211d/) | [夸克网盘](https://pan.quark.cn/s/d6c07aeff97d) |
-| 171 | [汉语言文学专业知识(DOCX)](https://pan.fullday.cn/r/docx-f8590864/) | DOCX · 1 文件 · 28.4 KB | [官网](https://pan.fullday.cn/r/docx-f8590864/) | [夸克网盘](https://pan.quark.cn/s/291546bf60f4) |
-| 172 | [汉语言文学专业基础知识(TXT)](https://pan.fullday.cn/r/txt-a3bdc279/) | TXT · 1 文件 · 29.1 KB | [官网](https://pan.fullday.cn/r/txt-a3bdc279/) | [夸克网盘](https://pan.quark.cn/s/86f09d1cd5a8) |
-| 173 | [汉语言文学名词解释(TXT)](https://pan.fullday.cn/r/txt-ef23fd4c/) | TXT · 1 文件 · 12.3 KB | [官网](https://pan.fullday.cn/r/txt-ef23fd4c/) | [夸克网盘](https://pan.quark.cn/s/a8c35c09bab1) |
-| 174 | [汉语言文学基本常识(DOC)](https://pan.fullday.cn/r/doc-32e9f5ea/) | DOC · 1 文件 · 33.0 KB | [官网](https://pan.fullday.cn/r/doc-32e9f5ea/) | [夸克网盘](https://pan.quark.cn/s/dee0629a6184) |
-| 175 | [汉语言文学-论文选题(DOC)](https://pan.fullday.cn/r/doc-b9ac64f6/) | DOC · 1 文件 · 318 KB | [官网](https://pan.fullday.cn/r/doc-b9ac64f6/) | [夸克网盘](https://pan.quark.cn/s/96aade6c26a3) |
-| 176 | [中国少数民族语言(PDF)](https://pan.fullday.cn/r/pdf-0354b3de/) | PDF · 1 文件 · 18.1 MB | [官网](https://pan.fullday.cn/r/pdf-0354b3de/) | [夸克网盘](https://pan.quark.cn/s/bbac1e42c6d0) |
-| 177 | [中国京语词典(PDF)](https://pan.fullday.cn/r/pdf-e13a0c95/) | PDF · 1 文件 · 166 MB | [官网](https://pan.fullday.cn/r/pdf-e13a0c95/) | [夸克网盘](https://pan.quark.cn/s/cc6d3982ae82) |
-| 178 | [中国的多种民族文字与文献(魏忠)(PDF)](https://pan.fullday.cn/r/pdf-ac6244d7/) | PDF · 1 文件 · 38.7 MB | [官网](https://pan.fullday.cn/r/pdf-ac6244d7/) | [夸克网盘](https://pan.quark.cn/s/492d6b4b148b) |
-| 179 | [云南规范彝文彝汉词典(PDF)](https://pan.fullday.cn/r/pdf-d43f9c0f/) | PDF · 1 文件 · 230 MB | [官网](https://pan.fullday.cn/r/pdf-d43f9c0f/) | [夸克网盘](https://pan.quark.cn/s/ae9ff19e5001) |
-| 180 | [西夏文汉文字典(PDF)](https://pan.fullday.cn/r/pdf-fec60426/) | PDF · 1 文件 · 173 MB | [官网](https://pan.fullday.cn/r/pdf-fec60426/) | [夸克网盘](https://pan.quark.cn/s/db71511b4df9) |
-| 181 | [新满汉大词典(PDF)](https://pan.fullday.cn/r/pdf-3547927f/) | PDF · 1 文件 · 42.3 MB | [官网](https://pan.fullday.cn/r/pdf-3547927f/) | [夸克网盘](https://pan.quark.cn/s/b25360efa1e0) |
-| 182 | [锡汉教学词典(PDF)](https://pan.fullday.cn/r/pdf-70e6fb17/) | PDF · 1 文件 · 3.08 MB | [官网](https://pan.fullday.cn/r/pdf-70e6fb17/) | [夸克网盘](https://pan.quark.cn/s/6e40861f3a75) |
-| 183 | [水书常用字典(PDF)](https://pan.fullday.cn/r/pdf-d5e2fdc7/) | PDF · 1 文件 · 12.0 MB | [官网](https://pan.fullday.cn/r/pdf-d5e2fdc7/) | [夸克网盘](https://pan.quark.cn/s/844652b7d0a9) |
-| 184 | [女真文辞典(PDF)](https://pan.fullday.cn/r/pdf-90f58ea9/) | PDF · 1 文件 · 7.57 MB | [官网](https://pan.fullday.cn/r/pdf-90f58ea9/) | [夸克网盘](https://pan.quark.cn/s/2d1d3af83202) |
-| 185 | [纳西族象形标音文字字典(PDF)](https://pan.fullday.cn/r/pdf-5a395360/) | PDF · 1 文件 · 21.8 MB | [官网](https://pan.fullday.cn/r/pdf-5a395360/) | [夸克网盘](https://pan.quark.cn/s/4a8888d2f5f6) |
-| 186 | [布依-汉词典(PDF)](https://pan.fullday.cn/r/pdf-adec076d/) | PDF · 1 文件 · 183 MB | [官网](https://pan.fullday.cn/r/pdf-adec076d/) | [夸克网盘](https://pan.quark.cn/s/286e9230a4d8) |
-| 187 | [保安语常用词汉英词典(莫超)(PDF)](https://pan.fullday.cn/r/pdf-4dfae423/) | PDF · 1 文件 · 10.1 MB | [官网](https://pan.fullday.cn/r/pdf-4dfae423/) | [夸克网盘](https://pan.quark.cn/s/1d7b0584ee10) |
-| 188 | [状语通论(PDF)](https://pan.fullday.cn/r/pdf-87705344/) | PDF · 1 文件 · 9.15 MB | [官网](https://pan.fullday.cn/r/pdf-87705344/) | [夸克网盘](https://pan.quark.cn/s/36cbc463b3dc) |
-| 189 | [壮语简志(PDF)](https://pan.fullday.cn/r/pdf-ebfe4599/) | PDF · 1 文件 · 3.16 MB | [官网](https://pan.fullday.cn/r/pdf-ebfe4599/) | [夸克网盘](https://pan.quark.cn/s/0d21ca152c64) |
-| 190 | [壮语方言研究(PDF)](https://pan.fullday.cn/r/pdf-acf0ba4c/) | PDF · 1 文件 · 12.6 MB | [官网](https://pan.fullday.cn/r/pdf-acf0ba4c/) | [夸克网盘](https://pan.quark.cn/s/db6e78752611) |
-| 191 | [壮语900句(PDF)](https://pan.fullday.cn/r/900-pdf-07ccccb5/) | PDF · 1 文件 · 10.2 MB | [官网](https://pan.fullday.cn/r/900-pdf-07ccccb5/) | [夸克网盘](https://pan.quark.cn/s/448813671352) |
-| 192 | [维吾尔语英语简明词典(PDF)](https://pan.fullday.cn/r/pdf-7fcd8049/) | PDF · 1 文件 · 65.3 MB | [官网](https://pan.fullday.cn/r/pdf-7fcd8049/) | [夸克网盘](https://pan.quark.cn/s/abe9429aa374) |
-| 193 | [维吾尔语方言词典(PDF)](https://pan.fullday.cn/r/pdf-38bfcf97/) | PDF · 1 文件 · 4.15 MB | [官网](https://pan.fullday.cn/r/pdf-38bfcf97/) | [夸克网盘](https://pan.quark.cn/s/09553b9f5869) |
-| 194 | [维汉大词典(PDF)](https://pan.fullday.cn/r/pdf-465f68fe/) | PDF · 1 文件 · 98.6 MB | [官网](https://pan.fullday.cn/r/pdf-465f68fe/) | [夸克网盘](https://pan.quark.cn/s/f5fdbfc9dd3a) |
-| 195 | [突厥语大词典 第3卷(PDF)](https://pan.fullday.cn/r/3-pdf-97b274f4/) | PDF · 1 文件 · 8.69 MB | [官网](https://pan.fullday.cn/r/3-pdf-97b274f4/) | [夸克网盘](https://pan.quark.cn/s/2f181ce21920) |
-| 196 | [突厥语大词典 第2卷(PDF)](https://pan.fullday.cn/r/2-pdf-e150eb43/) | PDF · 1 文件 · 8.32 MB | [官网](https://pan.fullday.cn/r/2-pdf-e150eb43/) | [夸克网盘](https://pan.quark.cn/s/ae0694d38190) |
-| 197 | [突厥语大词典 第1卷(PDF)](https://pan.fullday.cn/r/1-pdf-bd296f67/) | PDF · 1 文件 · 10.9 MB | [官网](https://pan.fullday.cn/r/1-pdf-bd296f67/) | [夸克网盘](https://pan.quark.cn/s/43d4cfdb3c7e) |
-| 198 | [土家语汉语词典(PDF)](https://pan.fullday.cn/r/pdf-e5c08ac7/) | PDF · 1 文件 · 9.80 MB | [官网](https://pan.fullday.cn/r/pdf-e5c08ac7/) | [夸克网盘](https://pan.quark.cn/s/bbe812838769) |
-| 199 | [汉语土家语词典(PDF)](https://pan.fullday.cn/r/pdf-c1f53c6d/) | PDF · 1 文件 · 12.9 MB | [官网](https://pan.fullday.cn/r/pdf-c1f53c6d/) | [夸克网盘](https://pan.quark.cn/s/03175ccf5e65) |
-| 200 | [蒙汉词典(PDF)](https://pan.fullday.cn/r/pdf-e398f237/) | PDF · 1 文件 · 44.6 MB | [官网](https://pan.fullday.cn/r/pdf-e398f237/) | [夸克网盘](https://pan.quark.cn/s/dac6f83c6ea6) |
+| 122 | [【英语词源趣谈】.庄和诚.扫描版](https://pan.fullday.cn/r/res-8f87fcd1/) | PDF · 1 文件 · 18.7 MB | [官网](https://pan.fullday.cn/r/res-8f87fcd1/) | [夸克网盘](https://pan.quark.cn/s/a42dc71ea4df) |
+| 123 | [【连老外都在用的图解英语单词词根】.彭明玮.扫描版【](https://pan.fullday.cn/r/res-9309eb95/) | PDF · 1 文件 · 24.8 MB | [官网](https://pan.fullday.cn/r/res-9309eb95/) | [夸克网盘](https://pan.quark.cn/s/d22aca1580cc) |
+| 124 | [【看漫画学英语:学英语先学介词(54个介词完全图解)】.Jason.扫描版](https://pan.fullday.cn/r/54-jason-9f772853/) | PDF · 1 文件 · 41.2 MB | [官网](https://pan.fullday.cn/r/54-jason-9f772853/) | [夸克网盘](https://pan.quark.cn/s/ca639f820a40) · [迅雷云盘](https://pan.xunlei.com/s/VP8dDM-IAx25NIF2UVJSK8MSA1)（码:mk74） |
+| 125 | [【结束蹦单词时代.外教教你用连词】.Raffaela.S.A.Buonocore.扫描版【电子书](https://pan.fullday.cn/r/raffaela-s-a-buonocore-4f8e3cd4/) | PDF · 1 文件 · 10.0 MB | [官网](https://pan.fullday.cn/r/raffaela-s-a-buonocore-4f8e3cd4/) | [夸克网盘](https://pan.quark.cn/s/6028ed202a93) |
+| 126 | [【金牌英语单词王13000】.金利.扫描版](https://pan.fullday.cn/r/13000-399d9b52/) | PDF · 1 文件 · 76.7 MB | [官网](https://pan.fullday.cn/r/13000-399d9b52/) | [夸克网盘](https://pan.quark.cn/s/80623e6210bc) |
+| 127 | [【解密英语学外语从零点到绝顶的最速路径】.谢国芳.扫描版](https://pan.fullday.cn/r/res-13ef7416/) | PDF · 1 文件 · 19.8 MB | [官网](https://pan.fullday.cn/r/res-13ef7416/) | [夸克网盘](https://pan.quark.cn/s/9992964c19a8) |
+| 128 | [【愤怒的英语:英语这样说才不会出洋相】.(美)Jeremy.Webb著.扫描版【学习库](https://pan.fullday.cn/r/jeremy-webb-ec4d9fe1/) | PDF · 1 文件 · 20.0 MB | [官网](https://pan.fullday.cn/r/jeremy-webb-ec4d9fe1/) | [夸克网盘](https://pan.quark.cn/s/df9bc859fb88) |
+| 129 | [【把你的英语用起来】.伍君仪.刘晓光.扫描版【电子书](https://pan.fullday.cn/r/res-c96703fd/) | PDF · 1 文件 · 50.8 MB | [官网](https://pan.fullday.cn/r/res-c96703fd/) | [夸克网盘](https://pan.quark.cn/s/f6e016c72b3a) |
+| 130 | [【100个句子搞定英语语法】.苑涛等.影印版](https://pan.fullday.cn/r/100-a6815672/) | PDF · 1 文件 · 10.1 MB | [官网](https://pan.fullday.cn/r/100-a6815672/) | [夸克网盘](https://pan.quark.cn/s/0b92cb08b64d) |
+| 131 | [【1分钟英语:小学生1000单词一学就会】扫描版](https://pan.fullday.cn/r/1-1000-f7bd486d/) | PDF · 1 文件 · 37.3 MB | [官网](https://pan.fullday.cn/r/1-1000-f7bd486d/) | [夸克网盘](https://pan.quark.cn/s/0e0810480632) |
+| 132 | [15000情境英语单词](https://pan.fullday.cn/r/15000-48b8970a/) | PDF · 1 文件 · 12.1 MB | [官网](https://pan.fullday.cn/r/15000-48b8970a/) | [夸克网盘](https://pan.quark.cn/s/d8b8e2e50e70) |
+| 133 | [100个句子搞定英语语法](https://pan.fullday.cn/r/100-fda1a1c4/) | PDF · 1 文件 · 10.1 MB | [官网](https://pan.fullday.cn/r/100-fda1a1c4/) | [夸克网盘](https://pan.quark.cn/s/8b7047c6a0e0) |
+| 134 | [30天突破商务英语口语](https://pan.fullday.cn/r/30-468c1d38/) | PDF · 1 文件 · 6.06 MB | [官网](https://pan.fullday.cn/r/30-468c1d38/) | [夸克网盘](https://pan.quark.cn/s/2d7f6a9eda99) |
+| 135 | [六级词汇词根+联想记忆法【2008】乱序版](https://pan.fullday.cn/r/2008-dea4b120/) | PDF · 1 文件 · 91.9 MB | [官网](https://pan.fullday.cn/r/2008-dea4b120/) | [夸克网盘](https://pan.quark.cn/s/3b9c8a14c03a) |
+| 136 | [英语听力口语易混词](https://pan.fullday.cn/r/res-ac5776b0/) | PDF · 1 文件 · 208 KB | [官网](https://pan.fullday.cn/r/res-ac5776b0/) | [夸克网盘](https://pan.quark.cn/s/0627bb024562) |
+| 137 | [英语不规则动词表通用版](https://pan.fullday.cn/r/res-eb344772/) | PDF · 1 文件 · 1.68 MB | [官网](https://pan.fullday.cn/r/res-eb344772/) | [夸克网盘](https://pan.quark.cn/s/9e3fa338b872) |
+| 138 | [秒杀7000单词谐音记忆法(网上买来的)](https://pan.fullday.cn/r/7000-c0e2ff85/) | DOC · 1 文件 · 23.9 MB | [官网](https://pan.fullday.cn/r/7000-c0e2ff85/) | [夸克网盘](https://pan.quark.cn/s/58e3e1c4b684) |
+| 139 | [李阳疯狂英语](https://pan.fullday.cn/r/res-9f3fa1b4/) | EPUB · 1 文件 · 295 KB | [官网](https://pan.fullday.cn/r/res-9f3fa1b4/) | [夸克网盘](https://pan.quark.cn/s/9fbfd01ddd3e) |
+| 140 | [电子书:黑英语](https://pan.fullday.cn/r/res-8928c18e/) | EPUB · 1 文件 · 203 KB | [官网](https://pan.fullday.cn/r/res-8928c18e/) | [夸克网盘](https://pan.quark.cn/s/cae896d51eb3) |
+| 141 | [新东方100个句子记完7000个雅思单词(高清扫描版)](https://pan.fullday.cn/r/100-7000-585b1cf0/) | PDF · 1 文件 · 79.8 MB | [官网](https://pan.fullday.cn/r/100-7000-585b1cf0/) | [夸克网盘](https://pan.quark.cn/s/740134bfc2ab) |
+| 142 | [100句记完7000个雅思词汇](https://pan.fullday.cn/r/100-7000-770b6079/) | DOCX · 1 文件 · 60.7 KB | [官网](https://pan.fullday.cn/r/100-7000-770b6079/) | [夸克网盘](https://pan.quark.cn/s/f753a26da552) |
+| 143 | [100个句子记完7000个雅思单词](https://pan.fullday.cn/r/100-7000-210e1b88/) | PDF · 1 文件 · 79.3 MB | [官网](https://pan.fullday.cn/r/100-7000-210e1b88/) | [夸克网盘](https://pan.quark.cn/s/6ad8d19b26d6) |
+| 144 | [20个单词走天下-王建南 著](https://pan.fullday.cn/r/20-9a808e4d/) | EPUB · 1 文件 · 2.49 MB | [官网](https://pan.fullday.cn/r/20-9a808e4d/) | [夸克网盘](https://pan.quark.cn/s/ff6e972f87dc) |
+| 145 | [China Daily-2020-09-24(报刊PDF)](https://pan.fullday.cn/r/china-daily-2020-09-24-pdf-259dd70e/) | PDF · 1 文件 · 10.7 MB | [官网](https://pan.fullday.cn/r/china-daily-2020-09-24-pdf-259dd70e/) | [夸克网盘](https://pan.quark.cn/s/2225370bf139) |
+| 146 | [China Daily-2019-12-18(报刊PDF)](https://pan.fullday.cn/r/china-daily-2019-12-18-pdf-48dfa2a1/) | PDF · 1 文件 · 6.95 MB | [官网](https://pan.fullday.cn/r/china-daily-2019-12-18-pdf-48dfa2a1/) | [夸克网盘](https://pan.quark.cn/s/aa120534e5d0) |
+| 147 | [ChinaDaily英语精读·2022·大宗商品价格的持续上涨,将如何影响中国的经济?(上下篇)](https://pan.fullday.cn/r/chinadaily-2022-a85453b0/) | DOCX · 8 文件 | [官网](https://pan.fullday.cn/r/chinadaily-2022-a85453b0/) | [夸克网盘](https://pan.quark.cn/s/29087c23c0d1) |
+| 148 | [ChinaDaily英语精读·2022·0318 理解中国“动态清零”背后的逻辑](https://pan.fullday.cn/r/chinadaily-2022-0318-267e0b97/) | DOCX · 4 文件 | [官网](https://pan.fullday.cn/r/chinadaily-2022-0318-267e0b97/) | [夸克网盘](https://pan.quark.cn/s/41fa696d14aa) |
+| 149 | [ChinaDaily英语精读·2021·1210 沉睡3000多年的美女,背后藏着什么秘密?](https://pan.fullday.cn/r/chinadaily-2021-1210-3000-33ff211d/) | DOCX · 6 文件 | [官网](https://pan.fullday.cn/r/chinadaily-2021-1210-3000-33ff211d/) | [夸克网盘](https://pan.quark.cn/s/d6c07aeff97d) |
+| 150 | [汉语言文学专业知识(DOCX)](https://pan.fullday.cn/r/docx-f8590864/) | DOCX · 1 文件 · 28.4 KB | [官网](https://pan.fullday.cn/r/docx-f8590864/) | [夸克网盘](https://pan.quark.cn/s/291546bf60f4) |
+| 151 | [汉语言文学专业基础知识(TXT)](https://pan.fullday.cn/r/txt-a3bdc279/) | TXT · 1 文件 · 29.1 KB | [官网](https://pan.fullday.cn/r/txt-a3bdc279/) | [夸克网盘](https://pan.quark.cn/s/86f09d1cd5a8) |
+| 152 | [汉语言文学名词解释(TXT)](https://pan.fullday.cn/r/txt-ef23fd4c/) | TXT · 1 文件 · 12.3 KB | [官网](https://pan.fullday.cn/r/txt-ef23fd4c/) | [夸克网盘](https://pan.quark.cn/s/a8c35c09bab1) |
+| 153 | [汉语言文学基本常识(DOC)](https://pan.fullday.cn/r/doc-32e9f5ea/) | DOC · 1 文件 · 33.0 KB | [官网](https://pan.fullday.cn/r/doc-32e9f5ea/) | [夸克网盘](https://pan.quark.cn/s/dee0629a6184) |
+| 154 | [汉语言文学-论文选题(DOC)](https://pan.fullday.cn/r/doc-b9ac64f6/) | DOC · 1 文件 · 318 KB | [官网](https://pan.fullday.cn/r/doc-b9ac64f6/) | [夸克网盘](https://pan.quark.cn/s/96aade6c26a3) |
+| 155 | [中国少数民族语言(PDF)](https://pan.fullday.cn/r/pdf-0354b3de/) | PDF · 1 文件 · 18.1 MB | [官网](https://pan.fullday.cn/r/pdf-0354b3de/) | [夸克网盘](https://pan.quark.cn/s/bbac1e42c6d0) |
+| 156 | [中国京语词典(PDF)](https://pan.fullday.cn/r/pdf-e13a0c95/) | PDF · 1 文件 · 166 MB | [官网](https://pan.fullday.cn/r/pdf-e13a0c95/) | [夸克网盘](https://pan.quark.cn/s/cc6d3982ae82) |
+| 157 | [中国的多种民族文字与文献(魏忠)(PDF)](https://pan.fullday.cn/r/pdf-ac6244d7/) | PDF · 1 文件 · 38.7 MB | [官网](https://pan.fullday.cn/r/pdf-ac6244d7/) | [夸克网盘](https://pan.quark.cn/s/492d6b4b148b) |
+| 158 | [云南规范彝文彝汉词典(PDF)](https://pan.fullday.cn/r/pdf-d43f9c0f/) | PDF · 1 文件 · 230 MB | [官网](https://pan.fullday.cn/r/pdf-d43f9c0f/) | [夸克网盘](https://pan.quark.cn/s/ae9ff19e5001) |
+| 159 | [西夏文汉文字典(PDF)](https://pan.fullday.cn/r/pdf-fec60426/) | PDF · 1 文件 · 173 MB | [官网](https://pan.fullday.cn/r/pdf-fec60426/) | [夸克网盘](https://pan.quark.cn/s/db71511b4df9) |
+| 160 | [新满汉大词典(PDF)](https://pan.fullday.cn/r/pdf-3547927f/) | PDF · 1 文件 · 42.3 MB | [官网](https://pan.fullday.cn/r/pdf-3547927f/) | [夸克网盘](https://pan.quark.cn/s/b25360efa1e0) |
+| 161 | [锡汉教学词典(PDF)](https://pan.fullday.cn/r/pdf-70e6fb17/) | PDF · 1 文件 · 3.08 MB | [官网](https://pan.fullday.cn/r/pdf-70e6fb17/) | [夸克网盘](https://pan.quark.cn/s/6e40861f3a75) |
+| 162 | [水书常用字典(PDF)](https://pan.fullday.cn/r/pdf-d5e2fdc7/) | PDF · 1 文件 · 12.0 MB | [官网](https://pan.fullday.cn/r/pdf-d5e2fdc7/) | [夸克网盘](https://pan.quark.cn/s/844652b7d0a9) |
+| 163 | [女真文辞典(PDF)](https://pan.fullday.cn/r/pdf-90f58ea9/) | PDF · 1 文件 · 7.57 MB | [官网](https://pan.fullday.cn/r/pdf-90f58ea9/) | [夸克网盘](https://pan.quark.cn/s/2d1d3af83202) |
+| 164 | [纳西族象形标音文字字典(PDF)](https://pan.fullday.cn/r/pdf-5a395360/) | PDF · 1 文件 · 21.8 MB | [官网](https://pan.fullday.cn/r/pdf-5a395360/) | [夸克网盘](https://pan.quark.cn/s/4a8888d2f5f6) |
+| 165 | [布依-汉词典(PDF)](https://pan.fullday.cn/r/pdf-adec076d/) | PDF · 1 文件 · 183 MB | [官网](https://pan.fullday.cn/r/pdf-adec076d/) | [夸克网盘](https://pan.quark.cn/s/286e9230a4d8) |
+| 166 | [保安语常用词汉英词典(莫超)(PDF)](https://pan.fullday.cn/r/pdf-4dfae423/) | PDF · 1 文件 · 10.1 MB | [官网](https://pan.fullday.cn/r/pdf-4dfae423/) | [夸克网盘](https://pan.quark.cn/s/1d7b0584ee10) |
+| 167 | [状语通论(PDF)](https://pan.fullday.cn/r/pdf-87705344/) | PDF · 1 文件 · 9.15 MB | [官网](https://pan.fullday.cn/r/pdf-87705344/) | [夸克网盘](https://pan.quark.cn/s/36cbc463b3dc) |
+| 168 | [壮语简志(PDF)](https://pan.fullday.cn/r/pdf-ebfe4599/) | PDF · 1 文件 · 3.16 MB | [官网](https://pan.fullday.cn/r/pdf-ebfe4599/) | [夸克网盘](https://pan.quark.cn/s/0d21ca152c64) |
+| 169 | [壮语方言研究(PDF)](https://pan.fullday.cn/r/pdf-acf0ba4c/) | PDF · 1 文件 · 12.6 MB | [官网](https://pan.fullday.cn/r/pdf-acf0ba4c/) | [夸克网盘](https://pan.quark.cn/s/db6e78752611) |
+| 170 | [壮语900句(PDF)](https://pan.fullday.cn/r/900-pdf-07ccccb5/) | PDF · 1 文件 · 10.2 MB | [官网](https://pan.fullday.cn/r/900-pdf-07ccccb5/) | [夸克网盘](https://pan.quark.cn/s/448813671352) |
+| 171 | [维吾尔语英语简明词典(PDF)](https://pan.fullday.cn/r/pdf-7fcd8049/) | PDF · 1 文件 · 65.3 MB | [官网](https://pan.fullday.cn/r/pdf-7fcd8049/) | [夸克网盘](https://pan.quark.cn/s/abe9429aa374) |
+| 172 | [维吾尔语方言词典(PDF)](https://pan.fullday.cn/r/pdf-38bfcf97/) | PDF · 1 文件 · 4.15 MB | [官网](https://pan.fullday.cn/r/pdf-38bfcf97/) | [夸克网盘](https://pan.quark.cn/s/09553b9f5869) |
+| 173 | [维汉大词典(PDF)](https://pan.fullday.cn/r/pdf-465f68fe/) | PDF · 1 文件 · 98.6 MB | [官网](https://pan.fullday.cn/r/pdf-465f68fe/) | [夸克网盘](https://pan.quark.cn/s/f5fdbfc9dd3a) |
+| 174 | [突厥语大词典 第3卷(PDF)](https://pan.fullday.cn/r/3-pdf-97b274f4/) | PDF · 1 文件 · 8.69 MB | [官网](https://pan.fullday.cn/r/3-pdf-97b274f4/) | [夸克网盘](https://pan.quark.cn/s/2f181ce21920) |
+| 175 | [突厥语大词典 第2卷(PDF)](https://pan.fullday.cn/r/2-pdf-e150eb43/) | PDF · 1 文件 · 8.32 MB | [官网](https://pan.fullday.cn/r/2-pdf-e150eb43/) | [夸克网盘](https://pan.quark.cn/s/ae0694d38190) |
+| 176 | [突厥语大词典 第1卷(PDF)](https://pan.fullday.cn/r/1-pdf-bd296f67/) | PDF · 1 文件 · 10.9 MB | [官网](https://pan.fullday.cn/r/1-pdf-bd296f67/) | [夸克网盘](https://pan.quark.cn/s/43d4cfdb3c7e) |
+| 177 | [土家语汉语词典(PDF)](https://pan.fullday.cn/r/pdf-e5c08ac7/) | PDF · 1 文件 · 9.80 MB | [官网](https://pan.fullday.cn/r/pdf-e5c08ac7/) | [夸克网盘](https://pan.quark.cn/s/bbe812838769) |
+| 178 | [汉语土家语词典(PDF)](https://pan.fullday.cn/r/pdf-c1f53c6d/) | PDF · 1 文件 · 12.9 MB | [官网](https://pan.fullday.cn/r/pdf-c1f53c6d/) | [夸克网盘](https://pan.quark.cn/s/03175ccf5e65) |
+| 179 | [蒙汉词典(PDF)](https://pan.fullday.cn/r/pdf-e398f237/) | PDF · 1 文件 · 44.6 MB | [官网](https://pan.fullday.cn/r/pdf-e398f237/) | [夸克网盘](https://pan.quark.cn/s/dac6f83c6ea6) |
+| 180 | [汉蒙学生词典(PDF)](https://pan.fullday.cn/r/pdf-f1ce6728/) | PDF · 1 文件 · 8.59 MB | [官网](https://pan.fullday.cn/r/pdf-f1ce6728/) | [夸克网盘](https://pan.quark.cn/s/32103259d1ff) |
+| 181 | [现代哈萨克语语法(PDF)](https://pan.fullday.cn/r/pdf-8c0d580f/) | PDF · 1 文件 · 2.85 MB | [官网](https://pan.fullday.cn/r/pdf-8c0d580f/) | [夸克网盘](https://pan.quark.cn/s/024f97bceffc) |
+| 182 | [哈萨克语简志(PDF)](https://pan.fullday.cn/r/pdf-2f3f531a/) | PDF · 1 文件 · 7.88 MB | [官网](https://pan.fullday.cn/r/pdf-2f3f531a/) | [夸克网盘](https://pan.quark.cn/s/bd3c12514089) |
+| 183 | [哈萨克语会话速成(PDF)](https://pan.fullday.cn/r/pdf-beba46af/) | PDF · 1 文件 · 5.74 MB | [官网](https://pan.fullday.cn/r/pdf-beba46af/) | [夸克网盘](https://pan.quark.cn/s/4ed0d74e7ffc) |
+| 184 | [哈汉辞典(PDF)](https://pan.fullday.cn/r/pdf-07ed54e3/) | PDF · 1 文件 · 141 MB | [官网](https://pan.fullday.cn/r/pdf-07ed54e3/) | [夸克网盘](https://pan.quark.cn/s/3ee47aae515c) |
+| 185 | [中国语言学论文集(PDF)](https://pan.fullday.cn/r/pdf-087f6335/) | PDF · 1 文件 · 15.0 MB | [官网](https://pan.fullday.cn/r/pdf-087f6335/) | [夸克网盘](https://pan.quark.cn/s/5302f1aa3f86) |
+| 186 | [中国读本:汉语史话(PDF)](https://pan.fullday.cn/r/pdf-b88b3d01/) | PDF · 1 文件 · 4.94 MB | [官网](https://pan.fullday.cn/r/pdf-b88b3d01/) | [夸克网盘](https://pan.quark.cn/s/3c5bcd9c9e41) |
+| 187 | [语文知识大全集(PDF)](https://pan.fullday.cn/r/pdf-3a2f2b16/) | PDF · 1 文件 · 189 MB | [官网](https://pan.fullday.cn/r/pdf-3a2f2b16/) | [夸克网盘](https://pan.quark.cn/s/6701981cd3f0) |
+| 188 | [现代汉语语法讲话(PDF)](https://pan.fullday.cn/r/pdf-6c749daa/) | PDF · 1 文件 · 7.47 MB | [官网](https://pan.fullday.cn/r/pdf-6c749daa/) | [夸克网盘](https://pan.quark.cn/s/3d288d3ecc0f) |
+| 189 | [现代汉语辅导及习题集(曾常年)(PDF)](https://pan.fullday.cn/r/pdf-c3483bc5/) | PDF · 1 文件 · 11.2 MB | [官网](https://pan.fullday.cn/r/pdf-c3483bc5/) | [夸克网盘](https://pan.quark.cn/s/14dd58f652a4) |
+| 190 | [现代汉语通论-下(邵敬敏)(PDF)](https://pan.fullday.cn/r/pdf-2309812d/) | PDF · 1 文件 · 83.3 MB | [官网](https://pan.fullday.cn/r/pdf-2309812d/) | [夸克网盘](https://pan.quark.cn/s/33c3e2fe2a53) |
+| 191 | [现代汉语通论-上(邵敬敏)(PDF)](https://pan.fullday.cn/r/pdf-f716d8e0/) | PDF · 1 文件 · 81.4 MB | [官网](https://pan.fullday.cn/r/pdf-f716d8e0/) | [夸克网盘](https://pan.quark.cn/s/846ff21796b7) |
+| 192 | [现代汉语2(邢福义)(PDF)](https://pan.fullday.cn/r/2-pdf-463c657d/) | PDF · 1 文件 · 72.0 MB | [官网](https://pan.fullday.cn/r/2-pdf-463c657d/) | [夸克网盘](https://pan.quark.cn/s/b3c3da650577) |
+| 193 | [现代汉语1(邢福义)(PDF)](https://pan.fullday.cn/r/1-pdf-eae3fbcb/) | PDF · 1 文件 · 19.6 MB | [官网](https://pan.fullday.cn/r/1-pdf-eae3fbcb/) | [夸克网盘](https://pan.quark.cn/s/32fd53dc53f0) |
+| 194 | [现代汉语-增订四版同步辅导(PDF)](https://pan.fullday.cn/r/pdf-a63f6ae7/) | PDF · 1 文件 · 18.6 MB | [官网](https://pan.fullday.cn/r/pdf-a63f6ae7/) | [夸克网盘](https://pan.quark.cn/s/e2478fa1d6f2) |
+| 195 | [现代汉语-下册(黄伯荣)(PDF)](https://pan.fullday.cn/r/pdf-6de9b1f8/) | PDF · 1 文件 · 8.73 MB | [官网](https://pan.fullday.cn/r/pdf-6de9b1f8/) | [夸克网盘](https://pan.quark.cn/s/9838cc5ec5d5) |
+| 196 | [现代汉语(杨文全)(PDF)](https://pan.fullday.cn/r/pdf-aea0a61f/) | PDF · 1 文件 · 31.8 MB | [官网](https://pan.fullday.cn/r/pdf-aea0a61f/) | [夸克网盘](https://pan.quark.cn/s/717067c24575) |
+| 197 | [现代汉语(邢福义)(PDF)](https://pan.fullday.cn/r/pdf-8357fc65/) | PDF · 1 文件 · 17.0 MB | [官网](https://pan.fullday.cn/r/pdf-8357fc65/) | [夸克网盘](https://pan.quark.cn/s/2f9138c93020) |
+| 198 | [现代汉语(钱乃荣)(PDF)](https://pan.fullday.cn/r/pdf-608341dc/) | PDF · 1 文件 · 33.2 MB | [官网](https://pan.fullday.cn/r/pdf-608341dc/) | [夸克网盘](https://pan.quark.cn/s/04b3580410c1) |
+| 199 | [现代汉语(林祥楣)(PDF)](https://pan.fullday.cn/r/pdf-caa276e6/) | PDF · 1 文件 · 19.4 MB | [官网](https://pan.fullday.cn/r/pdf-caa276e6/) | [夸克网盘](https://pan.quark.cn/s/b8bdcce49fe7) |
+| 200 | [实用方言词典(PDF)](https://pan.fullday.cn/r/pdf-05c1c63b/) | PDF · 1 文件 · 6.81 MB | [官网](https://pan.fullday.cn/r/pdf-05c1c63b/) | [夸克网盘](https://pan.quark.cn/s/33eba64b398a) |
 
 分页：**第 1 页** · [2](./page-2.md) · [3](./page-3.md) · [4](./page-4.md) · [5](./page-5.md) · [下一页 →](./page-2.md)

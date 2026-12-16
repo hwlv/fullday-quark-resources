@@ -135,4 +135,4 @@
 | 127 | [相府鱼美人1 4人开放](https://pan.fullday.cn/r/1-4-96faf78c/) | DOC · 2 文件 | [官网](https://pan.fullday.cn/r/1-4-96faf78c/) | [夸克网盘](https://pan.quark.cn/s/dfc9e07591fb) |
 | 128 | [西游记降魔之莲花精 4人封闭](https://pan.fullday.cn/r/4-56290c75/) | DOCX · 2 文件 | [官网](https://pan.fullday.cn/r/4-56290c75/) | [夸克网盘](https://pan.quark.cn/s/e315d0a30623) |
 | 129 | [大明星最后的演出 2人半开放](https://pan.fullday.cn/r/2-5537df8f/) | TXT · 5 文件 | [官网](https://pan.fullday.cn/r/2-5537df8f/) | [夸克网盘](https://pan.quark.cn/s/f572d497dbdc) |
-| 130 | [剧本杀剧本 100 套](https://pan.fullday.cn/r/100-1e024c6e/) | 1 文件 | [官网](https://pan.fullday.cn/r/100-1e024c6e/) | [夸克网盘](https://pan.quark.cn/s/924e2aefb1b2) |
+| 130 | [剧本杀剧本 100 套](../../items/games-party/%E5%89%A7%E6%9C%AC%E6%9D%80%E5%89%A7%E6%9C%AC-100-%E5%A5%97-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | 1 文件 | [官网](https://pan.fullday.cn/r/100-1e024c6e/) | [夸克网盘](https://pan.quark.cn/s/924e2aefb1b2) |
