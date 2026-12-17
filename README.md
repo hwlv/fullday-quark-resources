@@ -1,6 +1,6 @@
 # 天天资源 · 夸克网盘分模块资源索引库
 
-> 收录 **4,244** 条有效归档索引（最近更新：**2026-12-15**） · 主站检索：**[pan.fullday.cn](https://pan.fullday.cn/)** · [全站搜索](https://pan.fullday.cn/search/) · [RSS 订阅](https://pan.fullday.cn/rss.xml)
+> 收录 **4,245** 条有效归档索引（最近更新：**2026-12-17**） · 主站检索：**[pan.fullday.cn](https://pan.fullday.cn/)** · [全站搜索](https://pan.fullday.cn/search/) · [RSS 订阅](https://pan.fullday.cn/rss.xml)
 
 本仓库为 **[天天资源（pan.fullday.cn）](https://pan.fullday.cn/)** 的 GitHub 分模块纯静态索引镜像，每日自动增量同步有效 **夸克网盘 / 迅雷云盘** 分享链接与目录摘要：
 
@@ -21,7 +21,7 @@
 | **教程考证** | 243 | 职业资格考证、考研真题、建筑财会与系统技术学习资料 | [浏览全部](./modules/courses/README.md) | [主站](https://pan.fullday.cn/c/courses/) · [天天技库](https://pan-tech.fullday.cn/) |
 | **电子资料** | 554 | 行业报告、办公模板、学习笔记与实用文档合集 | [浏览全部](./modules/docs/README.md) | [主站](https://pan.fullday.cn/c/docs/) |
 | **设计素材** | 172 | 字体图标、UI/平面模板、剪辑音效与创意设计素材 | [浏览全部](./modules/design-media/README.md) | [主站](https://pan.fullday.cn/c/design-media/) |
-| **电影与纪录片** | 236 | 高分电影、纪录片与非美剧剧集目录索引（已按规则自动排除全部美剧） | [浏览全部](./modules/movies/README.md) | [主站](https://pan.fullday.cn/c/movies/) · [天天视听](https://pan-media.fullday.cn/) |
+| **电影与纪录片** | 237 | 高分电影、纪录片与非美剧剧集目录索引（已按规则自动排除全部美剧） | [浏览全部](./modules/movies/README.md) | [主站](https://pan.fullday.cn/c/movies/) · [天天视听](https://pan-media.fullday.cn/) |
 | **动漫漫画** | 178 | 国漫番剧、剧场版动画、少儿启蒙动画与漫画合集索引 | [浏览全部](./modules/anime/README.md) | [主站](https://pan.fullday.cn/c/anime/) · [天天视听](https://pan-media.fullday.cn/) |
 | **音乐有声** | 333 | 无损音乐合辑、车载热歌歌单、经典专辑与有声读物 | [浏览全部](./modules/music/README.md) | [主站](https://pan.fullday.cn/c/music/) |
 | **游戏桌游** | 130 | 经典单机资源、桌游聚会玩法资料与攻略合集 | [浏览全部](./modules/games-party/README.md) | [主站](https://pan.fullday.cn/c/games-party/) |
@@ -31,6 +31,7 @@
 
 > 完整归档见 [daily/README.md](./daily/README.md)
 
+- **2026-12-17**（+1 条）：[查看当日夸克清单](./daily/2026-12-17.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-17/)
 - **2026-12-15**（+7 条）：[查看当日夸克清单](./daily/2026-12-15.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-15/)
 - **2026-12-12**（+3 条）：[查看当日夸克清单](./daily/2026-12-12.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-12/)
 - **2026-12-10**（+8 条）：[查看当日夸克清单](./daily/2026-12-10.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-10/)
@@ -44,7 +45,6 @@
 - **2026-12-02**（+77 条）：[查看当日夸克清单](./daily/2026-12-02.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-02/)
 - **2026-12-01**（+97 条）：[查看当日夸克清单](./daily/2026-12-01.md) · [官网当日页](https://pan.fullday.cn/daily/2026-12-01/)
 - **2026-11-30**（+82 条）：[查看当日夸克清单](./daily/2026-11-30.md) · [官网当日页](https://pan.fullday.cn/daily/2026-11-30/)
-- **2026-11-29**（+99 条）：[查看当日夸克清单](./daily/2026-11-29.md) · [官网当日页](https://pan.fullday.cn/daily/2026-11-29/)
 
 ## 精选单品目录页（每日匀速增补）
 
