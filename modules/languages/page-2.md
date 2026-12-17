@@ -73,7 +73,7 @@
 | 263 | [汉语大字典(PDF)](https://pan.fullday.cn/r/pdf-27ce7188/) | PDF · 1 文件 · 527 MB | [官网](https://pan.fullday.cn/r/pdf-27ce7188/) | [夸克网盘](https://pan.quark.cn/s/2c16f81fb8cd) |
 | 264 | [成语辞海(PDF)](https://pan.fullday.cn/r/pdf-cd2b6f16/) | PDF · 1 文件 · 602 MB | [官网](https://pan.fullday.cn/r/pdf-cd2b6f16/) | [夸克网盘](https://pan.quark.cn/s/8d3d8e9f665e) |
 | 265 | [辞源(PDF)](https://pan.fullday.cn/r/pdf-e7007b17/) | PDF · 1 文件 · 460 MB | [官网](https://pan.fullday.cn/r/pdf-e7007b17/) | [夸克网盘](https://pan.quark.cn/s/9d523a7f5298) |
-| 266 | [现代汉语大词典-上册(PDF)](https://pan.fullday.cn/r/pdf-7b931311/) | PDF · 1 文件 · 196 MB | [官网](https://pan.fullday.cn/r/pdf-7b931311/) | [夸克网盘](https://pan.quark.cn/s/7b81e2b30291) |
+| 266 | [现代汉语大词典-上册(PDF)](../../items/languages/%E7%8E%B0%E4%BB%A3%E6%B1%89%E8%AF%AD%E5%A4%A7%E8%AF%8D%E5%85%B8-%E4%B8%8A%E5%86%8C-PDF-%E5%A4%B8%E5%85%8B%E7%BD%91%E7%9B%98.md) | PDF · 1 文件 · 196 MB | [官网](https://pan.fullday.cn/r/pdf-7b931311/) | [夸克网盘](https://pan.quark.cn/s/7b81e2b30291) |
 | 267 | [现代汉语大词典 下册(PDF)](https://pan.fullday.cn/r/pdf-9a47bd46/) | PDF · 1 文件 · 182 MB | [官网](https://pan.fullday.cn/r/pdf-9a47bd46/) | [夸克网盘](https://pan.quark.cn/s/d8660c8d6bee) |
 | 268 | [章太炎说文解字授课笔记(PDF)](https://pan.fullday.cn/r/pdf-c7c72ca1/) | PDF · 1 文件 · 6.94 MB | [官网](https://pan.fullday.cn/r/pdf-c7c72ca1/) | [夸克网盘](https://pan.quark.cn/s/200b227c033b) |
 | 269 | [说文解字篆韵谱(二)(PDF)](https://pan.fullday.cn/r/pdf-900b21ea/) | PDF · 1 文件 · 8.84 MB | [官网](https://pan.fullday.cn/r/pdf-900b21ea/) | [夸克网盘](https://pan.quark.cn/s/9fa10ada0fb4) |
